@@ -3,10 +3,50 @@
 <channel>
 <title>무료서식 다운로드 — 최근 추가 서식</title>
 <link>https://freeforms.kr/</link>
-<description>회원가입 없이 내려받는 무료 문서 양식 564종. 새로 추가된 서식을 알려드립니다.</description>
+<description>회원가입 없이 내려받는 무료 문서 양식 569종. 새로 추가된 서식을 알려드립니다.</description>
 <language>ko</language>
 <atom:link href="https://freeforms.kr/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0900</lastBuildDate>
+<item>
+<title>룸메이트 생활 규칙 합의서</title>
+<link>https://freeforms.kr/form/roommate-living-agreement/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/roommate-living-agreement/</guid>
+<category>개인 · 생활·가정</category>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+<description>함께 사는 룸메이트와 청소·소음·비용 분담 같은 생활 규칙을 미리 정해 적어 두는 합의서 양식입니다.</description>
+</item>
+<item>
+<title>발기인 총회 의사록</title>
+<link>https://freeforms.kr/form/promoter-meeting-minutes/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/promoter-meeting-minutes/</guid>
+<category>기업 · 창업·법인</category>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+<description>주식회사를 설립할 때 발기인이 모여 정관 승인·이사 선임 등을 결의한 내용을 기록하는 발기인 총회 의사록 양식입니다.</description>
+</item>
+<item>
+<title>소규모 공사 도급계약서</title>
+<link>https://freeforms.kr/form/construction-contract-simple/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/construction-contract-simple/</guid>
+<category>법률 · 계약</category>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+<description>인테리어·보수 같은 소규모 공사를 맡길 때 공사 범위·대금·기간·하자 보수를 정리하는 도급계약서 양식입니다.</description>
+</item>
+<item>
+<title>소송위임장 (민사)</title>
+<link>https://freeforms.kr/form/litigation-attorney-poa/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/litigation-attorney-poa/</guid>
+<category>법률 · 소송·민원</category>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+<description>민사소송에서 변호사 등 소송대리인에게 소송 수행을 맡길 때 쓰는 소송위임장 양식입니다.</description>
+</item>
+<item>
+<title>연말정산 한부모 공제 확인서</title>
+<link>https://freeforms.kr/form/year-end-single-parent-deduction-confirmation/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/year-end-single-parent-deduction-confirmation/</guid>
+<category>공공 · 신청·동의</category>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+<description>연말정산에서 한부모 추가공제를 신청할 때 부양 자녀와 양육 현황을 적어 회사에 내는 확인서 양식입니다.</description>
+</item>
 <item>
 <title>전학 신청서</title>
 <link>https://freeforms.kr/form/school-transfer-request/</link>
@@ -206,46 +246,6 @@
 <category>공공 · 민원·신고</category>
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
 <description>간판·창문·전선을 가리거나 보행에 불편을 주는 가로수 가지의 정비를 관할 지자체에 요청할 때 쓰는 요청서 양식입니다.</description>
-</item>
-<item>
-<title>조부모 손자녀 양육 사실 확인서</title>
-<link>https://freeforms.kr/form/grandparent-childcare-fact-confirmation/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/grandparent-childcare-fact-confirmation/</guid>
-<category>공공 · 가족·주민등록</category>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-<description>조부모가 손자녀를 실제로 돌보고 있는 기간과 양육 상황을 확인해 제출처에 내는 조부모 손자녀 양육 사실 확인서 양식입니다.</description>
-</item>
-<item>
-<title>영업 상호 변경 사실 확인서</title>
-<link>https://freeforms.kr/form/business-name-change-confirmation/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/business-name-change-confirmation/</guid>
-<category>공공 · 인허가·영업신고</category>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-<description>영업장의 상호가 바뀐 사실과 변경 전후 상호·변경일을 확인해 제출처에 내는 영업 상호 변경 사실 확인서 양식입니다.</description>
-</item>
-<item>
-<title>계약 기간 연장 합의서</title>
-<link>https://freeforms.kr/form/contract-period-extension-agreement/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/contract-period-extension-agreement/</guid>
-<category>법률 · 계약</category>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-<description>계약 만료 전에 기존 계약의 종료일을 늘리고 연장 기간의 대금·조건을 확인하는 계약 기간 연장 합의서 양식입니다.</description>
-</item>
-<item>
-<title>계약금 반환 합의서</title>
-<link>https://freeforms.kr/form/contract-down-payment-refund-agreement/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/contract-down-payment-refund-agreement/</guid>
-<category>법률 · 계약</category>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-<description>계약이 이행되지 않게 되었을 때 이미 받은 계약금을 돌려주는 금액·기한·방법을 당사자끼리 정리하는 계약금 반환 합의서 양식입니다.</description>
-</item>
-<item>
-<title>연말정산 안경·콘택트렌즈 구입비 제출서</title>
-<link>https://freeforms.kr/form/year-end-eyeglasses-purchase-submission/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/year-end-eyeglasses-purchase-submission/</guid>
-<category>기업 · 회계·세무</category>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-<description>연말정산을 위해 근로자와 부양가족의 안경·콘택트렌즈 구입 내역과 영수증을 회사에 제출할 때 쓰는 구입비 제출서 양식입니다.</description>
 </item>
 </channel>
 </rss>

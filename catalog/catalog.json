@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T13:41:34+09:00",
-  "count": 564,
+  "generated_at": "2026-11-29T12:39:49+09:00",
+  "count": 569,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -13157,6 +13157,104 @@
         "loan-agreement"
       ],
       "seal": true
+    },
+    {
+      "id": "construction-contract-simple",
+      "title": "소규모 공사 도급계약서",
+      "category": "legal",
+      "subcategory": "contract",
+      "tags": [
+        "공사계약서",
+        "도급계약서",
+        "인테리어계약",
+        "소규모공사",
+        "시공계약"
+      ],
+      "summary": "인테리어·보수 같은 소규모 공사를 맡길 때 공사 범위·대금·기간·하자 보수를 정리하는 도급계약서 양식입니다.",
+      "usage": "집·상가의 인테리어나 보수 공사처럼 규모가 크지 않은 공사를 시공업체나 기술자에게 맡길 때 쓰는 계약서입니다. 공사 장소와 범위, 도급 금액, 대금 지급 방식, 공사 기간을 먼저 정하고 하자 보수 조건을 함께 적어 둡니다. 추가 공사가 생기면 서면으로 합의하는 것이 분쟁을 줄입니다. 건설업 등록이나 공사 규모에 따른 규정은 별도이므로 해당 여부는 관련 기관 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 80672,
+        "docx": 39311,
+        "hwpx": 10595
+      },
+      "pages": 2,
+      "previews": [
+        "preview-1.webp",
+        "preview-2.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "도급인과 수급인의 인적사항을 적습니다.",
+        "공사 장소와 공사 내용, 기간을 적습니다.",
+        "도급 금액과 대금 지급 일정을 정합니다.",
+        "하자 보수 조건을 확인하고 날짜를 적어 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "추가 공사 비용은 어떻게 정하나요?",
+          "a": "추가 공사는 시작 전에 범위와 금액을 서면으로 합의해 두는 것이 안전합니다."
+        },
+        {
+          "q": "계약금은 얼마가 적당한가요?",
+          "a": "정해진 비율은 없습니다. 당사자가 합의해 적고, 지급 방식은 대금 항목에 남깁니다."
+        },
+        {
+          "q": "하자 보수 기간은 어떻게 적나요?",
+          "a": "당사자가 합의한 기간을 적습니다. 공사 종류별 기준은 관련 기관 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "",
+          "items": [
+            "도급인(갑)",
+            "연락처",
+            "수급인(을)",
+            "공사 장소",
+            "공사 기간",
+            "도급 금액",
+            "제1조 (목적)",
+            "제2조 (공사 범위)",
+            "제3조 (대금 지급)",
+            "지급 시기",
+            "금액(원)",
+            "제4조 (공사 기간과 지연)",
+            "제5조 (하자 보수)",
+            "제6조 (계약 해제와 분쟁)"
+          ],
+          "note": "공사 내용(철거·도배·전기 등 작업 항목)을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "construction-work-order",
+        "contract-amendment-agreement",
+        "contract-performance-demand-notice",
+        "neighbor-renovation-notice"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-11-29T12:38:59+09:00",
+      "updated_at": "2026-11-29T12:39:49+09:00",
+      "downloads": 0
     },
     {
       "id": "construction-work-order",
@@ -31347,6 +31445,113 @@
       "downloads": 0
     },
     {
+      "id": "litigation-attorney-poa",
+      "title": "소송위임장 (민사)",
+      "category": "legal",
+      "subcategory": "litigation",
+      "tags": [
+        "소송위임장",
+        "소송대리",
+        "민사소송",
+        "위임장",
+        "대리인"
+      ],
+      "summary": "민사소송에서 변호사 등 소송대리인에게 소송 수행을 맡길 때 쓰는 소송위임장 양식입니다.",
+      "usage": "민사 사건의 당사자가 소송대리인에게 소송 수행을 맡길 때 법원에 내는 서식입니다. 사건 번호와 사건명, 당사자, 대리인 정보를 적고 위임하는 권한 범위를 확인한 뒤 위임인이 서명합니다. 특별 권한(소 취하, 화해 등)을 맡길 때는 해당 항목을 따로 표시해야 하므로 법원 안내를 확인하십시오. 주민등록번호는 적지 않고 생년월일만 적습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 58682,
+        "docx": 38727,
+        "hwpx": 9836
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "사건 번호와 사건명을 적습니다.",
+        "위임인과 소송대리인의 인적사항을 적습니다.",
+        "맡기는 권한 범위를 확인하고 해당 항목을 표시합니다.",
+        "날짜를 적고 위임인이 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "사건 번호를 모르면 어떻게 하나요?",
+          "a": "소장을 내기 전이면 비워 두고, 접수 후 받은 사건 번호를 법원 안내에 따라 보완합니다."
+        },
+        {
+          "q": "위임 범위는 어디까지 적나요?",
+          "a": "일반 소송행위는 기본 범위이고, 소 취하·화해 같은 특별 권한은 따로 표시합니다. 법원 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 사건 표시",
+          "items": [
+            "사건 번호",
+            "사건명",
+            "관할 법원"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 위임인(당사자)",
+          "items": [
+            "성명",
+            "생년월일",
+            "주소",
+            "연락처",
+            "소송상 지위"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 소송대리인",
+          "items": [
+            "소속",
+            "사무실 주소",
+            "이메일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 위임 권한",
+          "items": [],
+          "note": "소 취하·화해·청구 포기 등 특별 권한을 맡기는 경우 구체적으로 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "case-record-inspection-request",
+        "evidence-submission-list",
+        "small-claims-complaint",
+        "hearing-date-change-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-11-29T12:38:57+09:00",
+      "updated_at": "2026-11-29T12:39:31+09:00",
+      "downloads": 0
+    },
+    {
       "id": "living-cost-sharing-agreement",
       "title": "생활비 분담 약정서",
       "category": "personal",
@@ -39202,6 +39407,106 @@
       "downloads": 0
     },
     {
+      "id": "promoter-meeting-minutes",
+      "title": "발기인 총회 의사록",
+      "category": "corp",
+      "subcategory": "startup",
+      "tags": [
+        "발기인총회",
+        "의사록",
+        "주식회사설립",
+        "법인설립",
+        "창립총회"
+      ],
+      "summary": "주식회사를 설립할 때 발기인이 모여 정관 승인·이사 선임 등을 결의한 내용을 기록하는 발기인 총회 의사록 양식입니다.",
+      "usage": "주식회사를 세우는 과정에서 발기인들이 모여 설립에 필요한 사항을 결의한 내용을 남기는 서식입니다. 개최 일시와 장소, 참석 발기인, 결의 안건과 결과를 적고 참석자가 서명 또는 날인합니다. 설립 방식과 필요한 서류는 법인 설립 절차에 따라 다르므로 등기 관련 기관 안내를 확인하십시오. 주민등록번호는 적지 않습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 58668,
+        "docx": 38782,
+        "hwpx": 10092
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "회사 이름과 개최 일시, 장소를 적습니다.",
+        "참석한 발기인의 이름과 인수 주식 수를 표에 적습니다.",
+        "안건별로 결의 내용과 결과를 적습니다.",
+        "날짜를 적고 참석 발기인이 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "발기인이 한 명이어도 쓰나요?",
+          "a": "설립 방식에 따라 필요 여부가 다릅니다. 등기 관련 기관 안내를 확인하십시오."
+        },
+        {
+          "q": "어떤 안건을 넣나요?",
+          "a": "정관 승인, 임원 선임, 설립 사항 확인처럼 설립에 필요한 안건을 넣습니다. 구성은 회사 사정에 맞춥니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 개최 개요",
+          "items": [
+            "회사명(예정)",
+            "개최 일시",
+            "개최 장소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 참석 발기인",
+          "items": [
+            "성명",
+            "인수 주식 수",
+            "인수 금액(원)"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 결의 사항",
+          "items": [
+            "안건",
+            "결의 내용",
+            "결과"
+          ],
+          "note": "기타 논의 사항이나 특이사항이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "articles-of-incorporation",
+        "stock-subscription-form",
+        "capital-contribution-receipt",
+        "founding-expense-statement"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-11-29T12:39:03+09:00",
+      "updated_at": "2026-11-29T12:39:24+09:00",
+      "downloads": 0
+    },
+    {
       "id": "property-viewing-log",
       "title": "부동산 임장 기록표",
       "category": "estate",
@@ -43512,6 +43817,106 @@
         "administrative-objection"
       ],
       "seal": true
+    },
+    {
+      "id": "roommate-living-agreement",
+      "title": "룸메이트 생활 규칙 합의서",
+      "category": "personal",
+      "subcategory": "life",
+      "tags": [
+        "룸메이트",
+        "생활규칙",
+        "합의서",
+        "공동생활",
+        "쉐어하우스"
+      ],
+      "summary": "함께 사는 룸메이트와 청소·소음·비용 분담 같은 생활 규칙을 미리 정해 적어 두는 합의서 양식입니다.",
+      "usage": "자취방이나 쉐어하우스에서 함께 사는 사람끼리 생활 규칙을 문서로 남기는 서식입니다. 청소 당번, 소음·방문객 규칙, 공용 물품과 비용 분담, 퇴실 통보 기간을 적고 서로 서명합니다. 임대차 계약 자체의 조건은 별도이므로 집주인과의 계약 내용을 먼저 확인하십시오. 개인정보는 연락처 정도만 적습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 57658,
+        "docx": 38757,
+        "hwpx": 10064
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "거주지 주소와 함께 사는 사람의 이름을 적습니다.",
+        "청소·소음·방문객 같은 생활 규칙을 표에 적습니다.",
+        "공용 비용을 누가 얼마씩 내는지 적습니다.",
+        "날짜를 적고 모두 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "규칙을 어기면 어떻게 하나요?",
+          "a": "먼저 서로 이야기해 조정하고, 반복되면 합의서 내용을 기준으로 다시 협의하는 것이 좋습니다."
+        },
+        {
+          "q": "집주인 동의도 필요한가요?",
+          "a": "임대차 계약 조건에 따라 다릅니다. 계약서를 확인하고 필요하면 집주인과 상의하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 거주 정보",
+          "items": [
+            "거주지 주소",
+            "룸메이트 1",
+            "연락처",
+            "룸메이트 2"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 생활 규칙",
+          "items": [
+            "항목",
+            "합의 내용"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 공용 비용 분담",
+          "items": [
+            "월 금액(원)",
+            "분담 방식",
+            "납부일"
+          ],
+          "note": "퇴실 통보 기간 등 그 밖에 합의한 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "living-cost-sharing-agreement",
+        "move-in-checklist",
+        "move-out-checklist",
+        "household-member-move-in-consent"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-11-29T12:39:08+09:00",
+      "updated_at": "2026-11-29T12:39:42+09:00",
+      "downloads": 0
     },
     {
       "id": "sales-commission-statement",
@@ -59290,6 +59695,107 @@
       "warnings": [],
       "created_at": "2026-11-06T12:21:43+09:00",
       "updated_at": "2026-11-06T12:22:24+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-single-parent-deduction-confirmation",
+      "title": "연말정산 한부모 공제 확인서",
+      "category": "public",
+      "subcategory": "consent",
+      "tags": [
+        "연말정산",
+        "한부모공제",
+        "한부모",
+        "인적공제",
+        "부양자녀"
+      ],
+      "summary": "연말정산에서 한부모 추가공제를 신청할 때 부양 자녀와 양육 현황을 적어 회사에 내는 확인서 양식입니다.",
+      "usage": "혼자 자녀를 키우는 근로자가 연말정산에서 한부모 공제를 받으려고 회사 담당자에게 내는 서식입니다. 근로자 정보와 부양 자녀의 성명·생년월일, 함께 사는 기간을 적고 서명합니다. 공제 요건은 배우자 유무와 자녀 나이 등에 따라 달라지므로 국세청 기준과 회사 안내를 먼저 확인하십시오. 주민등록번호는 적지 않고 생년월일만 적습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 55712,
+        "docx": 38698,
+        "hwpx": 9897
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "근로자의 성명과 소속 부서를 적습니다.",
+        "부양 자녀의 성명과 생년월일을 표에 적습니다.",
+        "자녀와 함께 사는 기간과 양육 상황을 적습니다.",
+        "날짜를 적고 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "이 서식만 내면 공제가 되나요?",
+          "a": "아닙니다. 공제 여부는 요건에 따라 정해지니 국세청 기준과 회사 안내를 확인하십시오."
+        },
+        {
+          "q": "자녀가 여러 명이면 어떻게 적나요?",
+          "a": "표에 자녀별로 한 줄씩 적습니다. 칸이 모자라면 한 장 더 작성합니다."
+        },
+        {
+          "q": "주민등록번호도 적어야 하나요?",
+          "a": "이 서식에는 생년월일만 적습니다. 별도 서류가 필요하면 회사 안내를 따르십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 근로자 정보",
+          "items": [
+            "근로자 성명",
+            "소속 부서",
+            "연락처",
+            "공제 연도"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 부양 자녀",
+          "items": [
+            "자녀 성명",
+            "생년월일",
+            "함께 산 기간"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 양육 현황",
+          "items": [],
+          "note": "배우자 유무와 자녀를 직접 키우는 상황을 간단히 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-dependent-change-notice",
+        "year-end-child-tax-credit-confirmation",
+        "year-end-tax-checklist",
+        "year-end-dependent-duplicate-check"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-11-29T12:38:52+09:00",
+      "updated_at": "2026-11-29T12:38:52+09:00",
       "downloads": 0
     },
     {

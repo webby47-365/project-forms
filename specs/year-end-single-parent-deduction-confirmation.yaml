@@ -1,0 +1,70 @@
+id: year-end-single-parent-deduction-confirmation
+title: 연말정산 한부모 공제 확인서
+category: public
+subcategory: consent
+tags: [연말정산, 한부모공제, 한부모, 인적공제, 부양자녀]
+summary: 연말정산에서 한부모 추가공제를 신청할 때 부양 자녀와 양육 현황을 적어 회사에 내는 확인서 양식입니다.
+usage: >
+  혼자 자녀를 키우는 근로자가 연말정산에서 한부모 공제를 받으려고 회사 담당자에게 내는 서식입니다.
+  근로자 정보와 부양 자녀의 성명·생년월일, 함께 사는 기간을 적고 서명합니다.
+  공제 요건은 배우자 유무와 자녀 나이 등에 따라 달라지므로 국세청 기준과 회사 안내를 먼저 확인하십시오.
+  주민등록번호는 적지 않고 생년월일만 적습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 근로자의 성명과 소속 부서를 적습니다.
+  - 부양 자녀의 성명과 생년월일을 표에 적습니다.
+  - 자녀와 함께 사는 기간과 양육 상황을 적습니다.
+  - 날짜를 적고 서명합니다.
+faq:
+  - q: 이 서식만 내면 공제가 되나요?
+    a: 아닙니다. 공제 여부는 요건에 따라 정해지니 국세청 기준과 회사 안내를 확인하십시오.
+  - q: 자녀가 여러 명이면 어떻게 적나요?
+    a: 표에 자녀별로 한 줄씩 적습니다. 칸이 모자라면 한 장 더 작성합니다.
+  - q: 주민등록번호도 적어야 하나요?
+    a: 이 서식에는 생년월일만 적습니다. 별도 서류가 필요하면 회사 안내를 따르십시오.
+related: [year-end-dependent-change-notice, year-end-child-tax-credit-confirmation, year-end-tax-checklist, year-end-dependent-duplicate-check]
+blocks:
+  - type: doc_title
+    text: 연말정산 한부모 공제 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 근로자 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["근로자 성명", "", "소속 부서", ""]
+      - ["연락처", "", "공제 연도", ""]
+    sample_rows:
+      - ["", "이수현", "", "총무팀"]
+      - ["", "010-1234-5678", "", "2026년"]
+  - type: subtitle
+    text: 2. 부양 자녀
+  - type: table
+    widths: [8, 22, 24, 24, 22]
+    header: ["No", 자녀 성명, 생년월일, 함께 산 기간, 비고]
+    empty_rows: 4
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "홍하준", "2015-03-02", "2026.1~12", "초등학생"]
+      - ["2", "홍서윤", "2018-09-15", "2026.1~12", ""]
+  - type: subtitle
+    text: 3. 양육 현황
+  - type: textbox
+    hint: "배우자 유무와 자녀를 직접 키우는 상황을 간단히 적으십시오."
+    height_mm: 22
+    sample_text: "배우자 없이 자녀 2명과 함께 거주하며 직접 양육하고 있습니다."
+  - type: para
+    text: 위 내용이 사실과 다름이 없음을 확인하며 한부모 공제 적용을 신청합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   11 월   29 일
+  - type: sign_line
+    label: 근로자
+    sample_names: [이수현]
+  - type: notice
+    text: 공제 요건과 제출 서류는 국세청 기준과 회사 안내를 확인하십시오.

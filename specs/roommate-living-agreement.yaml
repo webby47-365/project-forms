@@ -1,0 +1,80 @@
+id: roommate-living-agreement
+title: 룸메이트 생활 규칙 합의서
+category: personal
+subcategory: life
+tags: [룸메이트, 생활규칙, 합의서, 공동생활, 쉐어하우스]
+summary: 함께 사는 룸메이트와 청소·소음·비용 분담 같은 생활 규칙을 미리 정해 적어 두는 합의서 양식입니다.
+usage: >
+  자취방이나 쉐어하우스에서 함께 사는 사람끼리 생활 규칙을 문서로 남기는 서식입니다.
+  청소 당번, 소음·방문객 규칙, 공용 물품과 비용 분담, 퇴실 통보 기간을 적고 서로 서명합니다.
+  임대차 계약 자체의 조건은 별도이므로 집주인과의 계약 내용을 먼저 확인하십시오.
+  개인정보는 연락처 정도만 적습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 거주지 주소와 함께 사는 사람의 이름을 적습니다.
+  - 청소·소음·방문객 같은 생활 규칙을 표에 적습니다.
+  - 공용 비용을 누가 얼마씩 내는지 적습니다.
+  - 날짜를 적고 모두 서명합니다.
+faq:
+  - q: 규칙을 어기면 어떻게 하나요?
+    a: 먼저 서로 이야기해 조정하고, 반복되면 합의서 내용을 기준으로 다시 협의하는 것이 좋습니다.
+  - q: 집주인 동의도 필요한가요?
+    a: 임대차 계약 조건에 따라 다릅니다. 계약서를 확인하고 필요하면 집주인과 상의하십시오.
+related: [living-cost-sharing-agreement, move-in-checklist, move-out-checklist, household-member-move-in-consent]
+blocks:
+  - type: doc_title
+    text: 룸메이트 생활 규칙 합의서
+    spaced: false
+  - type: subtitle
+    text: 1. 거주 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 8
+    merges:
+      - [0, 1, 0, 3]
+    rows:
+      - ["거주지 주소", "", "", ""]
+      - ["룸메이트 1", "", "연락처", ""]
+      - ["룸메이트 2", "", "연락처", ""]
+    sample_rows:
+      - ["", "서울시 관악구 관악로 0, 202호", "", ""]
+      - ["", "이수현", "", "010-1234-5678"]
+      - ["", "박민준", "", "010-2345-6789"]
+  - type: subtitle
+    text: 2. 생활 규칙
+  - type: table
+    widths: [8, 22, 50, 20]
+    header: ["No", 항목, 합의 내용, 비고]
+    empty_rows: 3
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "청소", "주 1회 번갈아 청소", ""]
+      - ["2", "소음", "밤 11시 이후 조용히 생활", ""]
+  - type: subtitle
+    text: 3. 공용 비용 분담
+  - type: table
+    widths: [8, 28, 22, 22, 20]
+    header: ["No", 항목, 월 금액(원), 분담 방식, 납부일]
+    empty_rows: 2
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "관리비·인터넷", "90,000", "1/2씩", "매월 25일"]
+  - type: textbox
+    hint: "퇴실 통보 기간 등 그 밖에 합의한 내용을 적으십시오."
+    height_mm: 10
+    sample_text: "퇴실하려면 최소 한 달 전에 서로에게 알린다."
+  - type: para
+    text: 위 내용을 서로 지키기로 합의합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   11 월   29 일
+  - type: sign_line
+    labels: ["룸메이트 1", "룸메이트 2"]
+    sample_names: [이수현, 박민준]
+  - type: notice
+    text: 임대차 계약 조건은 계약서와 집주인 안내를 확인하십시오.
