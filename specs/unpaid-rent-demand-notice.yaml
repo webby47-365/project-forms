@@ -1,0 +1,92 @@
+id: unpaid-rent-demand-notice
+title: 월세 연체 납부 요청서
+category: estate
+subcategory: lease
+tags: [월세연체, 월세독촉, 차임연체, 납부요청, 임대인통지]
+summary: 임대인이 임차인에게 밀린 월세와 관리비의 납부를 기한을 정해 문서로 요청할 때 쓰는 월세 연체 납부 요청서 양식입니다.
+usage: >
+  월세가 밀렸을 때 말이나 문자 대신 문서로 남겨 두려는 임대인이 쓰는 서식입니다.
+  임대 목적물, 계약 조건, 연체 회차별 금액을 적고 납부 기한과 입금 계좌를 밝힙니다.
+  감정적인 표현 없이 사실과 금액 위주로 쓰는 편이 좋습니다.
+  계약 해지 여부 등 법률 판단은 이 서식에 쓰지 않으며, 필요하면 전문가와 상담하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 임대인과 임차인, 임대 목적물을 적습니다.
+  - 월세 금액과 납부일 등 계약 조건을 적습니다.
+  - 연체한 회차별 금액과 합계를 적습니다.
+  - 납부 기한과 입금 계좌를 적어 전달하고 사본을 보관합니다.
+faq:
+  - q: 문자나 카톡으로 보내도 되나요?
+    a: 보낼 수는 있지만 전달 사실을 남기려면 서면과 함께 보내고 발송 기록을 보관하는 편이 좋습니다.
+  - q: 이 서식으로 계약이 해지되나요?
+    a: 아닙니다. 납부를 요청하는 서식일 뿐이며, 해지 같은 판단은 계약 내용에 따라 달라집니다.
+related: [certified-notice, lease-termination-notice, rent-due-date-change-agreement, monthly-rent-receipt]
+blocks:
+  - type: doc_title
+    text: 월세 연체 납부 요청서
+    spaced: false
+  - type: subtitle
+    text: 1. 당사자 및 목적물
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [2, 1, 2, 3]
+    rows:
+      - ["임대인", "", "연락처", ""]
+      - ["임차인", "", "연락처", ""]
+      - ["임대 목적물", "", "", ""]
+    sample_rows:
+      - ["", "박민준", "", "010-1111-2222"]
+      - ["", "김서연", "", "010-3333-4444"]
+      - ["", "서울특별시 마포구 예시로 10, 202호", "", ""]
+  - type: subtitle
+    text: 2. 계약 조건
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["보증금", "", "월세", ""]
+      - ["관리비", "", "매월 납부일", ""]
+    sample_rows:
+      - ["", "10,000,000원", "", "600,000원"]
+      - ["", "50,000원", "", "매월 5일"]
+  - type: subtitle
+    text: 3. 연체 내역
+  - type: table
+    widths: [10, 22, 22, 22, 24]
+    header: ["No", 해당 월, 월세(원), 관리비(원), 납부 현황]
+    empty_rows: 3
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "2026년 9월", "600,000", "50,000", "미납"]
+      - ["2", "2026년 10월", "600,000", "50,000", "미납"]
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["연체 합계", "", "납부 기한", ""]
+      - ["입금 계좌", "", "", ""]
+    merges:
+      - [1, 1, 1, 3]
+    sample_rows:
+      - ["", "1,300,000원", "", "2026-12-10"]
+      - ["", "○○은행 000-000-000000 (예금주 박민준)", "", ""]
+  - type: subtitle
+    text: 4. 요청 내용
+  - type: textbox
+    hint: "연체 경위와 납부를 요청하는 내용을 사실 위주로 적으십시오."
+    height_mm: 16
+    sample_text: "위와 같이 2회분 월세와 관리비가 납부되지 않아 기한 내 납부를 요청드립니다. 사정이 있으시면 기한 전에 연락 주시기 바랍니다."
+  - type: date_line
+    sample_text: 2026 년   11 월   30 일
+  - type: sign_line
+    label: 임대인
+    sample_names: [박민준]
+  - type: notice
+    text: 계약 해지 등 법률 판단이 필요하면 전문가와 상담하십시오. 발송 기록과 사본을 보관하십시오.

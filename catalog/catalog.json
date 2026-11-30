@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T12:39:49+09:00",
-  "count": 569,
+  "generated_at": "2026-11-30T13:06:59+09:00",
+  "count": 574,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -13157,6 +13157,110 @@
         "loan-agreement"
       ],
       "seal": true
+    },
+    {
+      "id": "consignment-sales-settlement",
+      "title": "위탁판매 정산서",
+      "category": "corp",
+      "subcategory": "sales",
+      "tags": [
+        "위탁판매",
+        "정산서",
+        "위탁매출",
+        "판매수수료",
+        "재고정산"
+      ],
+      "summary": "위탁판매 거래에서 기간 동안의 판매 수량·판매액과 수수료, 반품·재고를 정리해 지급액을 정하는 위탁판매 정산서 양식입니다.",
+      "usage": "제품을 맡기고 판매를 대행시키는 위탁판매에서 정산 기간이 끝났을 때 쓰는 서식입니다. 품목별 판매 수량과 판매액, 수수료율을 적어 수수료와 정산 금액을 계산하고 반품·잔여 재고도 함께 남깁니다. 양쪽이 같은 내용을 확인했다는 서명을 받아 두면 이후 분쟁을 줄일 수 있습니다. 세금계산서 발행 등 세무 처리는 별도로 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 63519,
+        "docx": 38921,
+        "hwpx": 10339
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "정산 기간과 위탁자·수탁자를 적습니다.",
+        "품목별 판매 수량과 판매액을 적습니다.",
+        "수수료율로 수수료와 정산액을 계산합니다.",
+        "반품·잔여 재고를 적고 양쪽이 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "수수료는 어떻게 계산하나요?",
+          "a": "판매액에 계약서의 수수료율을 곱해 구합니다. 율과 기준은 위탁판매 계약서를 따릅니다."
+        },
+        {
+          "q": "반품된 물건은 어떻게 처리하나요?",
+          "a": "반품 수량은 판매 수량에서 빼고 비고에 적어 두면 정산 때 다툼을 줄일 수 있습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 정산 개요",
+          "items": [
+            "위탁자",
+            "수탁자",
+            "정산 기간",
+            "작성일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 품목별 판매 내역",
+          "items": [
+            "품목",
+            "판매수량",
+            "반품수량",
+            "판매액(원)",
+            "판매액 합계",
+            "수수료율(%)",
+            "수수료(원)",
+            "정산액(원)",
+            "지급 계좌",
+            "지급 예정일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 잔여 재고 및 특이사항",
+          "items": [],
+          "note": "잔여 재고 수량, 반품·파손 내용, 정산 조정 사항을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "sales-commission-statement",
+        "transaction-statement",
+        "tax-invoice",
+        "product-inventory-ledger"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-11-30T13:06:35+09:00",
+      "updated_at": "2026-11-30T13:06:57+09:00",
+      "downloads": 0
     },
     {
       "id": "construction-contract-simple",
@@ -50303,6 +50407,113 @@
       "downloads": 0
     },
     {
+      "id": "traffic-safety-facility-request",
+      "title": "교통안전시설 설치 요청 민원",
+      "category": "public",
+      "subcategory": "civil",
+      "tags": [
+        "교통안전시설",
+        "과속방지턱",
+        "횡단보도설치",
+        "신호등설치",
+        "안전표지요청"
+      ],
+      "summary": "횡단보도·과속방지턱·안전표지 등 교통안전시설의 설치나 개선을 관할 기관에 요청하는 민원 서식입니다.",
+      "usage": "통학로나 이면도로처럼 사고 위험이 느껴지는 곳에 교통안전시설을 설치해 달라고 요청할 때 쓰는 서식입니다. 요청 위치와 현재 상황, 원하는 시설 종류를 구체적으로 적고 현장 사진을 붙이면 검토에 도움이 됩니다. 설치 여부는 현장 조사와 관련 기준, 예산에 따라 관할 기관이 판단합니다. 제출처(구청 교통과·경찰서 등)는 시설 종류에 따라 다르니 먼저 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 55560,
+        "docx": 38701,
+        "hwpx": 9858
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "신청인 성명과 연락처를 적습니다.",
+        "요청 위치를 도로명주소와 주변 건물로 적습니다.",
+        "원하는 시설 종류와 필요한 이유를 적습니다.",
+        "현장 사진을 붙여 관할 기관에 제출합니다."
+      ],
+      "faq": [
+        {
+          "q": "어느 기관에 내야 하나요?",
+          "a": "시설 종류에 따라 구청 교통과나 경찰서로 나뉩니다. 먼저 전화로 담당 부서를 확인하는 편이 좋습니다."
+        },
+        {
+          "q": "요청하면 반드시 설치되나요?",
+          "a": "아닙니다. 현장 조사와 기준, 예산에 따라 관할 기관이 판단하며 결과를 안내받을 수 있습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 신청인",
+          "items": [
+            "성명",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 요청 위치",
+          "items": [
+            "도로명주소",
+            "주변 건물",
+            "도로 구분",
+            "제한속도"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 요청 시설",
+          "items": [
+            "시설 종류",
+            "요청 이유",
+            "희망 위치"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 현재 상황",
+          "items": [
+            "제출처"
+          ],
+          "note": "사고 위험이 있는 상황과 시간대, 이용하는 사람들을 구체적으로 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "civil-petition",
+        "road-repair-request",
+        "streetlight-malfunction-report",
+        "info-disclosure-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-11-30T13:06:27+09:00",
+      "updated_at": "2026-11-30T13:06:59+09:00",
+      "downloads": 0
+    },
+    {
       "id": "traffic-violation-driver-confirmation",
       "title": "교통법규 위반 운전자 확인서",
       "category": "public",
@@ -51153,6 +51364,117 @@
       "warnings": [],
       "created_at": "2026-10-18T09:49:41+09:00",
       "updated_at": "2026-10-18T09:49:41+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "unpaid-rent-demand-notice",
+      "title": "월세 연체 납부 요청서",
+      "category": "estate",
+      "subcategory": "lease",
+      "tags": [
+        "월세연체",
+        "월세독촉",
+        "차임연체",
+        "납부요청",
+        "임대인통지"
+      ],
+      "summary": "임대인이 임차인에게 밀린 월세와 관리비의 납부를 기한을 정해 문서로 요청할 때 쓰는 월세 연체 납부 요청서 양식입니다.",
+      "usage": "월세가 밀렸을 때 말이나 문자 대신 문서로 남겨 두려는 임대인이 쓰는 서식입니다. 임대 목적물, 계약 조건, 연체 회차별 금액을 적고 납부 기한과 입금 계좌를 밝힙니다. 감정적인 표현 없이 사실과 금액 위주로 쓰는 편이 좋습니다. 계약 해지 여부 등 법률 판단은 이 서식에 쓰지 않으며, 필요하면 전문가와 상담하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 63213,
+        "docx": 38839,
+        "hwpx": 10177
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "임대인과 임차인, 임대 목적물을 적습니다.",
+        "월세 금액과 납부일 등 계약 조건을 적습니다.",
+        "연체한 회차별 금액과 합계를 적습니다.",
+        "납부 기한과 입금 계좌를 적어 전달하고 사본을 보관합니다."
+      ],
+      "faq": [
+        {
+          "q": "문자나 카톡으로 보내도 되나요?",
+          "a": "보낼 수는 있지만 전달 사실을 남기려면 서면과 함께 보내고 발송 기록을 보관하는 편이 좋습니다."
+        },
+        {
+          "q": "이 서식으로 계약이 해지되나요?",
+          "a": "아닙니다. 납부를 요청하는 서식일 뿐이며, 해지 같은 판단은 계약 내용에 따라 달라집니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 당사자 및 목적물",
+          "items": [
+            "임대인",
+            "연락처",
+            "임차인",
+            "임대 목적물"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 계약 조건",
+          "items": [
+            "보증금",
+            "월세",
+            "관리비",
+            "매월 납부일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 연체 내역",
+          "items": [
+            "해당 월",
+            "월세(원)",
+            "관리비(원)",
+            "납부 현황",
+            "연체 합계",
+            "납부 기한",
+            "입금 계좌"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 요청 내용",
+          "items": [],
+          "note": "연체 경위와 납부를 요청하는 내용을 사실 위주로 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "certified-notice",
+        "lease-termination-notice",
+        "rent-due-date-change-agreement",
+        "monthly-rent-receipt"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-11-30T13:06:25+09:00",
+      "updated_at": "2026-11-30T13:06:40+09:00",
       "downloads": 0
     },
     {
@@ -54468,6 +54790,105 @@
         "daily-planner"
       ],
       "seal": false
+    },
+    {
+      "id": "welfare-benefit-agent-poa",
+      "title": "복지급여 신청 대리 위임장",
+      "category": "welfare",
+      "subcategory": "consent",
+      "tags": [
+        "복지급여신청",
+        "대리신청",
+        "위임장",
+        "복지서비스",
+        "신청대행"
+      ],
+      "summary": "본인이 직접 방문하기 어려울 때 가족이나 지인에게 복지급여·복지서비스 신청 절차를 맡기는 대리 신청 위임장 양식입니다.",
+      "usage": "거동이 불편하거나 시간이 없어 복지급여·서비스 신청을 다른 사람에게 맡길 때 쓰는 위임장입니다. 위임인과 수임인의 인적사항, 위임할 신청 업무와 제출처, 위임 기간을 적고 서명합니다. 신분증 사본 등 첨부 서류는 접수 기관마다 다르므로 미리 확인하십시오. 건강 상태나 소득 같은 민감한 내용은 이 서식에 적지 않습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 49234,
+        "docx": 38536,
+        "hwpx": 9561
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "위임인과 수임인의 성명·연락처를 적습니다.",
+        "두 사람의 관계를 적습니다.",
+        "맡기는 신청 업무와 제출처, 위임 기간을 적습니다.",
+        "위임인이 서명하고 접수 기관 요구 서류를 붙입니다."
+      ],
+      "faq": [
+        {
+          "q": "수임인은 가족이어야 하나요?",
+          "a": "접수 기관에 따라 요구가 다릅니다. 가족 관계 증빙이 필요한지 미리 문의하는 편이 좋습니다."
+        },
+        {
+          "q": "신분증 사본도 내야 하나요?",
+          "a": "기관마다 다릅니다. 위임인·수임인 신분증이나 인감 여부를 접수 기관에 먼저 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 위임인(신청 당사자)",
+          "items": [
+            "성명",
+            "생년월일",
+            "주소",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 수임인(대리인)",
+          "items": [
+            "위임인과의 관계"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 위임 내용",
+          "items": [
+            "신청 업무",
+            "제출처",
+            "위임 기간"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "power-of-attorney",
+        "long-term-care-application",
+        "care-service-application",
+        "welfare-service-change-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-11-30T13:06:30+09:00",
+      "updated_at": "2026-11-30T13:06:54+09:00",
+      "downloads": 0
     },
     {
       "id": "welfare-facility-application",
@@ -59896,6 +60317,107 @@
       "warnings": [],
       "created_at": "2026-11-28T13:41:29+09:00",
       "updated_at": "2026-11-28T13:41:29+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-student-loan-repayment-submission",
+      "title": "연말정산 학자금대출 상환 자료 제출서",
+      "category": "corp",
+      "subcategory": "finance",
+      "tags": [
+        "연말정산",
+        "학자금대출",
+        "원리금상환",
+        "상환증명",
+        "소득공제"
+      ],
+      "summary": "연말정산을 위해 근로자가 한 해 동안 갚은 학자금대출 원리금 상환 내역과 증명서류를 회사에 제출할 때 쓰는 제출서 양식입니다.",
+      "usage": "학자금대출을 갚고 있는 근로자가 연말정산 때 상환 내역을 회사에 알리고 증빙을 내는 서식입니다. 대출 기관과 상환 구분, 상환 기간, 상환액을 한 줄씩 적고 기관에서 받은 상환 내역 증명서를 붙입니다. 간소화 자료에 이미 조회되는 내역은 다시 적지 않아도 되는 경우가 많습니다. 공제 대상과 한도는 세법과 회사 안내에 따라 달라지므로 담당 부서와 국세청 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 61175,
+        "docx": 38782,
+        "hwpx": 10141
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "제출자의 성명과 소속, 제출일을 적습니다.",
+        "대출 기관과 상환 구분을 한 줄씩 적습니다.",
+        "상환 기간과 상환액을 적고 합계를 냅니다.",
+        "상환 내역 증명서를 붙여 담당 부서에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "간소화 자료에 있으면 또 내야 하나요?",
+          "a": "이미 조회되는 내역은 보통 다시 내지 않습니다. 빠진 내역만 적는 편이 좋습니다."
+        },
+        {
+          "q": "대출 계좌번호도 적어야 하나요?",
+          "a": "이 서식에는 적지 않습니다. 필요하면 증명서에 나온 정보로 담당 부서가 확인합니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "소속",
+            "직위",
+            "제출일",
+            "귀속 연도",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 학자금대출 상환 내역",
+          "items": [
+            "대출 기관",
+            "상환 구분",
+            "상환 기간",
+            "상환액(원)",
+            "상환 합계",
+            "증빙 첨부"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 참고 사항",
+          "items": [],
+          "note": "간소화 자료에 없는 이유나 연말까지 추가 상환할 예정이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-tax-checklist",
+        "year-end-education-expense-submission",
+        "year-end-document-receipt-ledger"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-11-30T13:06:21+09:00",
+      "updated_at": "2026-11-30T13:06:21+09:00",
       "downloads": 0
     },
     {

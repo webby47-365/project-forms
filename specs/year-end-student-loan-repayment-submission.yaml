@@ -1,0 +1,74 @@
+id: year-end-student-loan-repayment-submission
+title: 연말정산 학자금대출 상환 자료 제출서
+category: corp
+subcategory: finance
+tags: [연말정산, 학자금대출, 원리금상환, 상환증명, 소득공제]
+summary: 연말정산을 위해 근로자가 한 해 동안 갚은 학자금대출 원리금 상환 내역과 증명서류를 회사에 제출할 때 쓰는 제출서 양식입니다.
+usage: >
+  학자금대출을 갚고 있는 근로자가 연말정산 때 상환 내역을 회사에 알리고 증빙을 내는 서식입니다.
+  대출 기관과 상환 구분, 상환 기간, 상환액을 한 줄씩 적고 기관에서 받은 상환 내역 증명서를 붙입니다.
+  간소화 자료에 이미 조회되는 내역은 다시 적지 않아도 되는 경우가 많습니다.
+  공제 대상과 한도는 세법과 회사 안내에 따라 달라지므로 담당 부서와 국세청 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 제출자의 성명과 소속, 제출일을 적습니다.
+  - 대출 기관과 상환 구분을 한 줄씩 적습니다.
+  - 상환 기간과 상환액을 적고 합계를 냅니다.
+  - 상환 내역 증명서를 붙여 담당 부서에 냅니다.
+faq:
+  - q: 간소화 자료에 있으면 또 내야 하나요?
+    a: 이미 조회되는 내역은 보통 다시 내지 않습니다. 빠진 내역만 적는 편이 좋습니다.
+  - q: 대출 계좌번호도 적어야 하나요?
+    a: 이 서식에는 적지 않습니다. 필요하면 증명서에 나온 정보로 담당 부서가 확인합니다.
+related: [year-end-tax-checklist, year-end-education-expense-submission, year-end-document-receipt-ledger]
+blocks:
+  - type: doc_title
+    text: 연말정산 학자금대출 상환 자료 제출서
+    spaced: false
+  - type: subtitle
+    text: 1. 제출자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속", ""]
+      - ["직위", "", "제출일", ""]
+      - ["귀속 연도", "", "연락처", ""]
+    sample_rows:
+      - ["", "홍길동", "", "(주)한빛커머스 영업팀"]
+      - ["", "대리", "", "2026-11-20"]
+      - ["", "2026년", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 학자금대출 상환 내역
+  - type: table
+    widths: [7, 25, 18, 28, 22]
+    header: ["No", 대출 기관, 상환 구분, 상환 기간, 상환액(원)]
+    empty_rows: 5
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "한국장학재단", "원리금", "2026-01 ~ 2026-10", "1,200,000"]
+      - ["2", "○○은행", "원금", "2026-03 ~ 2026-10", "800,000"]
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["상환 합계", "", "증빙 첨부", ""]
+    sample_rows:
+      - ["", "2,000,000원", "", "상환 내역 증명서 2부"]
+  - type: subtitle
+    text: 3. 참고 사항
+  - type: textbox
+    hint: "간소화 자료에 없는 이유나 연말까지 추가 상환할 예정이 있으면 적으십시오."
+    height_mm: 24
+    sample_text: "11~12월에 월 상환액 100,000원이 추가로 나갈 예정입니다. 12월 상환분 증명서는 1월 중 제출하겠습니다."
+  - type: date_line
+    sample_text: 2026 년   11 월   20 일
+  - type: sign_line
+    label: 제출자
+    sample_names: [홍길동]
+  - type: notice
+    text: 공제 가능 여부와 한도는 세법과 회사 안내를 확인하십시오.
