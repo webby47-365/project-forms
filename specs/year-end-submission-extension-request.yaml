@@ -1,0 +1,69 @@
+id: year-end-submission-extension-request
+title: 연말정산 서류 제출 기한 연장 요청서
+category: corp
+subcategory: finance
+tags: [연말정산기한연장, 서류제출연장, 연말정산서류, 제출기한연장, 증빙지연]
+summary: 연말정산 증빙 서류를 회사 마감일까지 내지 못할 때 제출 기한 연장을 요청하는 연말정산 서류 제출 기한 연장 요청서 양식입니다.
+usage: >
+  병원·학원·기부처 등에서 증빙을 아직 받지 못해 회사가 정한 마감일까지 낼 수 없을 때 급여 담당자에게 기한 연장을 부탁하는 서식입니다.
+  지연되는 서류의 종류와 사유, 제출 가능한 날짜를 적고 서명합니다.
+  연장 가능 여부와 최종 마감은 회사 정산 일정에 따르므로 담당 부서에 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 성명과 소속 부서, 사번을 적습니다.
+  - 아직 내지 못한 서류의 종류를 적습니다.
+  - 지연 사유와 제출 가능한 날짜를 적습니다.
+  - 날짜를 적고 서명해 급여 담당자에게 냅니다.
+faq:
+  - q: 연장 요청하면 꼭 받아주나요?
+    a: 회사 일정과 국세 신고 일정에 따라 다릅니다. 가능 여부는 급여 담당자에게 확인하십시오.
+  - q: 서류를 못 내면 공제를 못 받나요?
+    a: 회사 마감 후에도 본인이 직접 정정하는 방법이 있을 수 있으니 담당 부서에 문의하십시오.
+  - q: 서류가 여러 종류면 따로 써야 하나요?
+    a: 한 장에 종류별로 나누어 적으면 됩니다. 칸이 모자라면 비고란에 이어 적으십시오.
+related: [year-end-tax-checklist, year-end-correction-request, year-end-document-receipt-ledger, year-end-simplified-data-consent]
+blocks:
+  - type: doc_title
+    text: 연말정산 서류 제출 기한 연장 요청서
+    spaced: false
+  - type: subtitle
+    text: 1. 요청자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "사번", ""]
+      - ["소속 부서", "", "연락처", ""]
+    sample_rows:
+      - ["", "박민준", "", "A-20315"]
+      - ["", "영업지원팀", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 지연되는 서류
+  - type: table
+    widths: [10, 30, 36, 24]
+    header: ["No", 서류 종류, 지연 사유, 제출 가능일]
+    empty_rows: 4
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "의료비 납입 증명", "병원 발급 대기", "2026-12-20"]
+      - ["2", "기부금 영수증", "기부처 발급 대기", "2026-12-22"]
+  - type: subtitle
+    text: 3. 요청 내용
+  - type: textbox
+    hint: "연장을 요청하는 이유와 회사에 전할 내용을 적으십시오."
+    height_mm: 18
+    sample_text: 위 서류는 발급 기관에서 처리 중이어서 마감일까지 낼 수 없습니다. 발급되는 대로 바로 제출하겠습니다.
+  - type: para
+    text: 위와 같이 제출 기한 연장을 요청합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    1 일
+  - type: sign_line
+    label: 요청자
+    sample_names: [박민준]
+  - type: notice
+    text: 연장 가능 여부와 최종 마감일은 회사 급여 담당 부서의 안내를 확인하십시오.

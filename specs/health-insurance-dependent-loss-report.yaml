@@ -1,0 +1,73 @@
+id: health-insurance-dependent-loss-report
+title: 건강보험 피부양자 자격 상실 신고서
+category: public
+subcategory: insurance
+tags: [피부양자상실, 건강보험피부양자, 자격상실신고, 피부양자제외, 건강보험신고]
+summary: 건강보험 피부양자 자격이 없어진 사실을 직장가입자가 정리해 신고하는 피부양자 자격 상실 신고서 양식입니다.
+usage: >
+  피부양자가 취업하거나 사망·이혼 등으로 자격 요건을 더 이상 채우지 못할 때 직장가입자가 신고 내용을 정리하는 서식입니다.
+  가입자 정보와 피부양자 정보, 상실 사유와 발생일을 적고 서명합니다.
+  실제 신고 방법과 서식은 건강보험 기관의 안내를 따르므로 제출 전에 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 직장가입자의 성명과 근무처를 적습니다.
+  - 피부양자의 성명과 가입자와의 관계를 적습니다.
+  - 자격이 없어진 사유와 발생일을 적습니다.
+  - 날짜를 적고 서명해 제출처에 냅니다.
+faq:
+  - q: 언제까지 신고해야 하나요?
+    a: 신고 기한은 기관 안내를 따릅니다. 사유가 생기면 가능한 한 빨리 제출처에 확인하십시오.
+  - q: 상실 사유가 여러 개면 어떻게 적나요?
+    a: 가장 먼저 생긴 사유와 날짜를 적고, 나머지는 기타란에 덧붙이면 됩니다.
+  - q: 이 서식으로 신고가 끝나나요?
+    a: 정리용 양식입니다. 실제 접수 방법은 건강보험 기관의 안내를 확인하십시오.
+related: [health-insurance-dependent-poa, health-insurance-eligibility-history-poa, social-insurance-correction-request, health-insurance-premium-refund-request]
+blocks:
+  - type: doc_title
+    text: 건강보험 피부양자 자격 상실 신고서
+    spaced: false
+  - type: subtitle
+    text: 1. 직장가입자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "연락처", ""]
+      - ["근무처", "", "부서", ""]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "(주)한빛커머스", "", "경영지원팀"]
+  - type: subtitle
+    text: 2. 피부양자와 상실 사유
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["피부양자 성명", "", "가입자와의 관계", ""]
+      - ["상실 사유", "", "사유 발생일", ""]
+      - ["제출처", "", "첨부 서류", ""]
+    sample_rows:
+      - ["", "김서연", "", "배우자"]
+      - ["", "취업", "", "2026-11-01"]
+      - ["", "건강보험 담당 기관", "", "재직증명서"]
+  - type: subtitle
+    text: 3. 신고 내용
+  - type: kv_list
+    items:
+      - "위 피부양자는 위 사유로 피부양자 자격을 더 이상 유지하지 못하므로 신고합니다."
+      - "사유를 확인할 수 있는 서류가 있으면 이 신고서에 붙여 제출합니다."
+  - type: textbox
+    hint: "추가로 알릴 내용이 있으면 적으십시오."
+    height_mm: 16
+    sample_text: 피부양자가 2026년 11월 1일부터 직장에 다니게 되어 자격 상실을 신고합니다.
+  - type: date_line
+    sample_text: 2026 년   11 월   28 일
+  - type: sign_line
+    label: 직장가입자
+    sample_names: [홍길동]
+  - type: notice
+    text: 신고 방법과 기한은 건강보험 기관의 안내를 확인하십시오.

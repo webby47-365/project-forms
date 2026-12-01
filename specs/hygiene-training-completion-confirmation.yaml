@@ -1,0 +1,81 @@
+id: hygiene-training-completion-confirmation
+title: 위생교육 이수 확인서
+category: public
+subcategory: permit
+tags: [위생교육이수, 위생교육확인서, 식품위생교육, 영업자교육, 교육이수확인]
+summary: 영업자가 위생교육을 받았음을 영업 신고·허가 제출처에 확인해 주는 위생교육 이수 확인서 양식입니다.
+usage: >
+  음식점·식품 영업을 시작하거나 영업자 지위를 넘겨받을 때 위생교육을 받았다는 사실을 정리해 제출처에 내는 서식입니다.
+  교육 종류와 교육기관, 이수 일자, 교육 시간을 적고 영업자가 서명합니다.
+  이 서식은 내용을 정리하는 틀이며 공식 이수증을 대신하지 않으므로 제출처가 요구하는 이수증을 함께 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 영업자 성명과 영업소 이름을 적습니다.
+  - 받은 교육의 종류와 교육기관을 적습니다.
+  - 이수 일자와 교육 시간을 적습니다.
+  - 날짜를 적고 서명해 제출처에 냅니다.
+faq:
+  - q: 이 확인서가 교육 이수증을 대신하나요?
+    a: 아닙니다. 내용을 정리하는 서식이므로 제출처가 요구하는 공식 이수증이 있는지 먼저 확인하십시오.
+  - q: 교육을 대신 받아도 되나요?
+    a: 대리 이수가 허용되는지는 제출처 규정에 따릅니다. 해당 기관에 문의하십시오.
+  - q: 교육 시간은 어디서 확인하나요?
+    a: 교육기관에서 받은 이수증이나 수료 안내문에 적힌 시간을 그대로 적습니다.
+related: [business-license-reissue-request, business-transfer-contract, business-report-agent-poa, business-self-inspection-checklist]
+blocks:
+  - type: doc_title
+    text: 위생교육 이수 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 영업자 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["영업자 성명", "", "연락처", ""]
+      - ["영업소 이름", "", "업종", ""]
+      - ["영업소 소재지", "", "", ""]
+    merges:
+      - [2, 1, 2, 3]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "한빛식당", "", "일반음식점"]
+      - ["", "서울특별시 마포구 월드컵북로 100", "", ""]
+  - type: subtitle
+    text: 2. 교육 이수 내용
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["교육 종류", "", "교육기관", ""]
+      - ["이수 일자", "", "교육 시간", ""]
+      - ["이수증 번호", "", "제출처", ""]
+    sample_rows:
+      - ["", "신규 영업자 위생교육", "", "한빛식품위생협회"]
+      - ["", "2026-11-20", "", "6시간"]
+      - ["", "000-0000", "", "마포구청 위생과"]
+  - type: subtitle
+    text: 3. 확인 내용
+  - type: kv_list
+    items:
+      - "위 영업자는 위 교육을 받았음을 확인합니다."
+      - "이수증 사본이 있으면 이 확인서에 붙여 제출합니다."
+  - type: textbox
+    hint: "추가로 알릴 내용이 있으면 적으십시오."
+    height_mm: 16
+    sample_text: 이수증 사본을 함께 제출합니다.
+  - type: para
+    text: 위 내용이 사실임을 확인합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   11 월   28 일
+  - type: sign_line
+    label: 영업자
+    sample_names: [홍길동]
+  - type: notice
+    text: 제출처가 요구하는 이수증과 서류를 먼저 확인하십시오.

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T16:41:49+09:00",
-  "count": 575,
+  "generated_at": "2026-12-01T20:44:26+09:00",
+  "count": 580,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -25325,6 +25325,110 @@
       "seal": true
     },
     {
+      "id": "health-insurance-dependent-loss-report",
+      "title": "건강보험 피부양자 자격 상실 신고서",
+      "category": "public",
+      "subcategory": "insurance",
+      "tags": [
+        "피부양자상실",
+        "건강보험피부양자",
+        "자격상실신고",
+        "피부양자제외",
+        "건강보험신고"
+      ],
+      "summary": "건강보험 피부양자 자격이 없어진 사실을 직장가입자가 정리해 신고하는 피부양자 자격 상실 신고서 양식입니다.",
+      "usage": "피부양자가 취업하거나 사망·이혼 등으로 자격 요건을 더 이상 채우지 못할 때 직장가입자가 신고 내용을 정리하는 서식입니다. 가입자 정보와 피부양자 정보, 상실 사유와 발생일을 적고 서명합니다. 실제 신고 방법과 서식은 건강보험 기관의 안내를 따르므로 제출 전에 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 52116,
+        "docx": 38589,
+        "hwpx": 9563
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "직장가입자의 성명과 근무처를 적습니다.",
+        "피부양자의 성명과 가입자와의 관계를 적습니다.",
+        "자격이 없어진 사유와 발생일을 적습니다.",
+        "날짜를 적고 서명해 제출처에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "언제까지 신고해야 하나요?",
+          "a": "신고 기한은 기관 안내를 따릅니다. 사유가 생기면 가능한 한 빨리 제출처에 확인하십시오."
+        },
+        {
+          "q": "상실 사유가 여러 개면 어떻게 적나요?",
+          "a": "가장 먼저 생긴 사유와 날짜를 적고, 나머지는 기타란에 덧붙이면 됩니다."
+        },
+        {
+          "q": "이 서식으로 신고가 끝나나요?",
+          "a": "정리용 양식입니다. 실제 접수 방법은 건강보험 기관의 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 직장가입자",
+          "items": [
+            "성명",
+            "연락처",
+            "근무처",
+            "부서"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 피부양자와 상실 사유",
+          "items": [
+            "피부양자 성명",
+            "가입자와의 관계",
+            "상실 사유",
+            "사유 발생일",
+            "제출처",
+            "첨부 서류"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 신고 내용",
+          "items": [],
+          "note": "추가로 알릴 내용이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "health-insurance-dependent-poa",
+        "health-insurance-eligibility-history-poa",
+        "social-insurance-correction-request",
+        "health-insurance-premium-refund-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-01T20:44:21+09:00",
+      "updated_at": "2026-12-01T20:44:21+09:00",
+      "downloads": 0
+    },
+    {
       "id": "health-insurance-dependent-poa",
       "title": "건강보험 피부양자 신고 위임장",
       "category": "public",
@@ -27248,6 +27352,111 @@
         "deposit-return-notice"
       ],
       "seal": true
+    },
+    {
+      "id": "hygiene-training-completion-confirmation",
+      "title": "위생교육 이수 확인서",
+      "category": "public",
+      "subcategory": "permit",
+      "tags": [
+        "위생교육이수",
+        "위생교육확인서",
+        "식품위생교육",
+        "영업자교육",
+        "교육이수확인"
+      ],
+      "summary": "영업자가 위생교육을 받았음을 영업 신고·허가 제출처에 확인해 주는 위생교육 이수 확인서 양식입니다.",
+      "usage": "음식점·식품 영업을 시작하거나 영업자 지위를 넘겨받을 때 위생교육을 받았다는 사실을 정리해 제출처에 내는 서식입니다. 교육 종류와 교육기관, 이수 일자, 교육 시간을 적고 영업자가 서명합니다. 이 서식은 내용을 정리하는 틀이며 공식 이수증을 대신하지 않으므로 제출처가 요구하는 이수증을 함께 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 49541,
+        "docx": 38577,
+        "hwpx": 9583
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "영업자 성명과 영업소 이름을 적습니다.",
+        "받은 교육의 종류와 교육기관을 적습니다.",
+        "이수 일자와 교육 시간을 적습니다.",
+        "날짜를 적고 서명해 제출처에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "이 확인서가 교육 이수증을 대신하나요?",
+          "a": "아닙니다. 내용을 정리하는 서식이므로 제출처가 요구하는 공식 이수증이 있는지 먼저 확인하십시오."
+        },
+        {
+          "q": "교육을 대신 받아도 되나요?",
+          "a": "대리 이수가 허용되는지는 제출처 규정에 따릅니다. 해당 기관에 문의하십시오."
+        },
+        {
+          "q": "교육 시간은 어디서 확인하나요?",
+          "a": "교육기관에서 받은 이수증이나 수료 안내문에 적힌 시간을 그대로 적습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 영업자 정보",
+          "items": [
+            "영업자 성명",
+            "연락처",
+            "영업소 이름",
+            "업종",
+            "영업소 소재지"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 교육 이수 내용",
+          "items": [
+            "교육 종류",
+            "교육기관",
+            "이수 일자",
+            "교육 시간",
+            "이수증 번호",
+            "제출처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 확인 내용",
+          "items": [],
+          "note": "추가로 알릴 내용이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "business-license-reissue-request",
+        "business-transfer-contract",
+        "business-report-agent-poa",
+        "business-self-inspection-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-01T20:44:14+09:00",
+      "updated_at": "2026-12-01T20:44:14+09:00",
+      "downloads": 0
     },
     {
       "id": "illegal-advertisement-report",
@@ -30670,6 +30879,109 @@
         "deposit-return-notice"
       ],
       "seal": true
+    },
+    {
+      "id": "lease-renewal-demand-notice",
+      "title": "임대차 계약갱신 요구 통지서",
+      "category": "legal",
+      "subcategory": "notice",
+      "tags": [
+        "계약갱신요구",
+        "갱신요구통지",
+        "임대차갱신",
+        "임차인통지",
+        "계약갱신청구"
+      ],
+      "summary": "임차인이 임대차 계약 만료 전에 임대인에게 계약 갱신을 요구하는 뜻을 알리는 계약갱신 요구 통지서 양식입니다.",
+      "usage": "임대차 계약이 끝나기 전에 임차인이 계속 살거나 영업하겠다는 뜻을 임대인에게 문서로 알릴 때 쓰는 통지서입니다. 목적물과 현재 계약 내용, 갱신을 요구하는 뜻을 적고 보낸 날짜를 남깁니다. 통지 기한과 갱신 조건은 계약 종류와 법령에 따라 다르므로 보내기 전에 확인하십시오. 내용증명으로 보내면 발송 사실을 남기기 좋습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 55556,
+        "docx": 38689,
+        "hwpx": 9712
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "보내는 사람과 받는 사람의 이름·주소를 적습니다.",
+        "임대차 목적물과 현재 보증금·차임·계약 기간을 적습니다.",
+        "갱신을 요구하는 뜻과 희망 조건을 적습니다.",
+        "날짜를 적고 서명해 보낸 기록을 남깁니다."
+      ],
+      "faq": [
+        {
+          "q": "언제까지 보내야 하나요?",
+          "a": "계약 종류에 따라 기한이 다릅니다. 만료일을 기준으로 법령과 계약서를 확인한 뒤 여유 있게 보내십시오."
+        },
+        {
+          "q": "구두로 말하면 안 되나요?",
+          "a": "구두는 나중에 입증하기 어렵습니다. 통지서를 보내고 발송 기록을 남기는 편이 안전합니다."
+        },
+        {
+          "q": "조건을 바꿔 달라고 적어도 되나요?",
+          "a": "희망 조건란에 적을 수 있습니다. 다만 합의 여부는 상대방 답변에 따릅니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 보내는 사람 / 받는 사람",
+          "items": [
+            "보내는 사람(임차인)",
+            "연락처",
+            "주소",
+            "받는 사람(임대인)"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 임대차 계약 내용",
+          "items": [
+            "목적물 소재지",
+            "보증금(원)",
+            "월 차임(원)",
+            "계약 시작일",
+            "계약 만료일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 통지 내용",
+          "items": [],
+          "note": "갱신 후 희망하는 조건이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "certified-notice",
+        "lease-renewal-contract",
+        "rent-increase-notice",
+        "lease-renewal-refusal-notice"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-01T20:44:19+09:00",
+      "updated_at": "2026-12-01T20:44:19+09:00",
+      "downloads": 0
     },
     {
       "id": "lease-renewal-refusal-notice",
@@ -60525,6 +60837,107 @@
       "downloads": 0
     },
     {
+      "id": "year-end-submission-extension-request",
+      "title": "연말정산 서류 제출 기한 연장 요청서",
+      "category": "corp",
+      "subcategory": "finance",
+      "tags": [
+        "연말정산기한연장",
+        "서류제출연장",
+        "연말정산서류",
+        "제출기한연장",
+        "증빙지연"
+      ],
+      "summary": "연말정산 증빙 서류를 회사 마감일까지 내지 못할 때 제출 기한 연장을 요청하는 연말정산 서류 제출 기한 연장 요청서 양식입니다.",
+      "usage": "병원·학원·기부처 등에서 증빙을 아직 받지 못해 회사가 정한 마감일까지 낼 수 없을 때 급여 담당자에게 기한 연장을 부탁하는 서식입니다. 지연되는 서류의 종류와 사유, 제출 가능한 날짜를 적고 서명합니다. 연장 가능 여부와 최종 마감은 회사 정산 일정에 따르므로 담당 부서에 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 51146,
+        "docx": 38592,
+        "hwpx": 9689
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "성명과 소속 부서, 사번을 적습니다.",
+        "아직 내지 못한 서류의 종류를 적습니다.",
+        "지연 사유와 제출 가능한 날짜를 적습니다.",
+        "날짜를 적고 서명해 급여 담당자에게 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "연장 요청하면 꼭 받아주나요?",
+          "a": "회사 일정과 국세 신고 일정에 따라 다릅니다. 가능 여부는 급여 담당자에게 확인하십시오."
+        },
+        {
+          "q": "서류를 못 내면 공제를 못 받나요?",
+          "a": "회사 마감 후에도 본인이 직접 정정하는 방법이 있을 수 있으니 담당 부서에 문의하십시오."
+        },
+        {
+          "q": "서류가 여러 종류면 따로 써야 하나요?",
+          "a": "한 장에 종류별로 나누어 적으면 됩니다. 칸이 모자라면 비고란에 이어 적으십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 요청자",
+          "items": [
+            "성명",
+            "사번",
+            "소속 부서",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 지연되는 서류",
+          "items": [
+            "서류 종류",
+            "지연 사유",
+            "제출 가능일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 요청 내용",
+          "items": [],
+          "note": "연장을 요청하는 이유와 회사에 전할 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-tax-checklist",
+        "year-end-correction-request",
+        "year-end-document-receipt-ledger",
+        "year-end-simplified-data-consent"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-01T20:44:24+09:00",
+      "updated_at": "2026-12-01T20:44:24+09:00",
+      "downloads": 0
+    },
+    {
       "id": "year-end-tax-checklist",
       "title": "연말정산 서류 점검표",
       "category": "corp",
@@ -60613,6 +61026,108 @@
         "employment-certificate"
       ],
       "seal": true
+    },
+    {
+      "id": "year-end-withholding-rate-change-request",
+      "title": "원천징수세율 선택 변경 요청서",
+      "category": "corp",
+      "subcategory": "finance",
+      "tags": [
+        "원천징수세율",
+        "세율선택",
+        "연말정산",
+        "급여원천징수",
+        "세율변경"
+      ],
+      "summary": "매월 급여에서 떼는 소득세 원천징수 비율을 바꾸고 싶을 때 회사에 요청하는 원천징수세율 선택 변경 요청서 양식입니다.",
+      "usage": "연말정산에서 많이 더 내거나 많이 돌려받는 일을 줄이려고 월급에서 떼는 소득세 비율을 조정해 달라고 요청하는 서식입니다. 현재 적용 비율과 바꾸려는 비율, 적용을 시작할 달을 적고 서명합니다. 선택할 수 있는 비율과 적용 시기는 회사와 세법 기준에 따르므로 급여 담당 부서에 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 46974,
+        "docx": 38456,
+        "hwpx": 9398
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "성명과 소속 부서, 사번을 적습니다.",
+        "현재 적용 중인 비율을 적습니다.",
+        "바꾸려는 비율과 적용을 시작할 달을 적습니다.",
+        "날짜를 적고 서명해 급여 담당자에게 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "어떤 비율을 고를 수 있나요?",
+          "a": "회사 급여 기준과 세법에 따라 선택 범위가 정해집니다. 급여 담당 부서에 가능한 비율을 확인하십시오."
+        },
+        {
+          "q": "바꾸면 세금이 줄어드나요?",
+          "a": "매달 떼는 금액만 달라지고 최종 세금은 연말정산에서 정해집니다. 정산 때 차이가 생길 수 있습니다."
+        },
+        {
+          "q": "언제부터 적용되나요?",
+          "a": "회사 급여 마감 일정에 따라 다릅니다. 적용 시작 달을 담당 부서와 맞추십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 요청자",
+          "items": [
+            "성명",
+            "사번",
+            "소속 부서",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 변경 내용",
+          "items": [
+            "현재 적용 비율",
+            "변경 희망 비율",
+            "적용 시작 달",
+            "요청 사유"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 요청 내용",
+          "items": [],
+          "note": "회사에 전달할 내용이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "withholding-request",
+        "year-end-tax-checklist",
+        "year-end-refund-account-notice",
+        "payslip"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-01T20:44:26+09:00",
+      "updated_at": "2026-12-01T20:44:26+09:00",
+      "downloads": 0
     }
   ]
 }
