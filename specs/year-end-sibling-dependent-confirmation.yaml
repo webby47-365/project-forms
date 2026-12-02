@@ -1,0 +1,84 @@
+id: year-end-sibling-dependent-confirmation
+title: 연말정산 형제자매 부양가족 확인서
+category: public
+subcategory: family
+tags: [연말정산형제자매, 형제자매부양가족, 부양가족확인서, 연말정산부양가족, 기본공제확인]
+summary: 연말정산에서 형제자매를 부양가족으로 올릴 때 관계·동거 여부·연간 소득·생계 부양 사실을 적어 회사에 내는 연말정산 형제자매 부양가족 확인서 양식입니다.
+usage: >
+  형제자매를 부양가족 공제 대상으로 신고하려면 회사가 요청하는 자료와 별도로 부양 사실을 적은 확인서를 요구받는 경우가 있습니다.
+  신고인과 형제자매의 인적사항, 같이 사는지 여부, 연간 소득과 생활비 지원 내역을 적고 서명합니다.
+  공제 가능 여부는 나이·소득·동거 요건에 따라 달라지므로 회사 급여 담당자나 국세청 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 신고인의 성명과 소속, 연락처를 적습니다.
+  - 형제자매의 성명, 생년월일, 관계를 적습니다.
+  - 동거 여부와 연간 소득금액을 적습니다.
+  - 생활비를 지원한 내역을 적습니다.
+  - 날짜를 적고 서명해 급여 담당자에게 냅니다.
+faq:
+  - q: 형제자매는 누구나 공제되나요?
+    a: 나이와 연간 소득 등 요건을 충족해야 합니다. 해당 여부는 회사 급여 담당자나 국세청 안내로 확인하십시오.
+  - q: 같이 살지 않아도 적을 수 있나요?
+    a: 거주 형편에 따라 인정되는 경우가 있습니다. 별거 사유를 비고란에 적고 담당 부서에 문의하십시오.
+  - q: 다른 가족이 이미 공제받으면 어떻게 되나요?
+    a: 한 사람은 한 명의 공제 대상자로만 올릴 수 있습니다. 중복 여부를 먼저 가족과 확인하십시오.
+related: [year-end-dependent-duplicate-check, year-end-dependent-income-statement, year-end-dependent-info-consent, year-end-tax-checklist]
+blocks:
+  - type: doc_title
+    text: 연말정산 형제자매 부양가족 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 신고인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속 부서", ""]
+      - ["사번", "", "연락처", ""]
+    sample_rows:
+      - ["", "홍길동", "", "경영지원팀"]
+      - ["", "A-10442", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 형제자매 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "생년월일", ""]
+      - ["관계", "", "동거 여부", ""]
+      - ["연간 소득금액", "", "소득 종류", ""]
+    sample_rows:
+      - ["", "홍길순", "", "1998-04-12"]
+      - ["", "여동생", "", "동거"]
+      - ["", "0원", "", "해당 없음"]
+  - type: subtitle
+    text: 3. 생활비 지원 내역
+  - type: table
+    widths: [10, 30, 30, 30]
+    header: ["No", 지원 기간, 지원 항목, 월 평균 금액]
+    empty_rows: 3
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "2026-01~2026-12", "주거비·식비", "400,000원"]
+      - ["2", "2026-03~2026-12", "학비 보조", "150,000원"]
+  - type: subtitle
+    text: 4. 비고
+  - type: textbox
+    hint: "별거 사유나 추가로 알릴 사항이 있으면 적으십시오."
+    height_mm: 16
+    sample_text: 형제자매는 학업을 위해 같은 주소지에서 함께 생활하고 있으며 별도 소득이 없습니다.
+  - type: para
+    text: 위 내용은 사실과 다름이 없음을 확인합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    3 일
+  - type: sign_line
+    label: 신고인
+    sample_names: [홍길동]
+  - type: notice
+    text: 공제 대상 여부는 나이·소득·동거 요건에 따라 달라지므로 회사 급여 담당 부서와 국세청 안내를 확인하십시오.

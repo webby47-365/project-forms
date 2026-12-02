@@ -1,0 +1,73 @@
+id: field-trip-result-report
+title: 교외체험학습 결과보고서
+category: edu
+subcategory: school
+tags: [체험학습결과보고서, 교외체험학습, 체험학습보고서, 학생체험학습, 결과보고]
+summary: 교외체험학습을 마친 뒤 일정·활동 내용·느낀 점을 정리해 학교에 내는 교외체험학습 결과보고서 양식입니다.
+usage: >
+  체험학습 신청서를 낸 뒤 활동을 마치고 정해진 기한 안에 학교에 제출하는 결과 보고 서식입니다.
+  체험 기간과 장소, 일자별 활동, 배우고 느낀 점을 적고 학생과 보호자가 서명합니다.
+  학교마다 제출 기한과 증빙 자료(사진·영수증 등) 기준이 다르므로 학교 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 학년·반·번호와 학생 이름을 적습니다.
+  - 체험 기간과 장소, 동행자를 적습니다.
+  - 일자별로 한 활동을 간단히 적습니다.
+  - 배우고 느낀 점을 직접 적습니다.
+  - 학생과 보호자가 서명해 담임교사에게 냅니다.
+faq:
+  - q: 증빙 사진은 꼭 붙여야 하나요?
+    a: 학교마다 다릅니다. 담임교사나 학교 안내문에서 증빙 자료 기준을 확인하십시오.
+  - q: 제출 기한을 넘기면 어떻게 되나요?
+    a: 출석 인정 여부는 학교 규정에 따릅니다. 늦었다면 먼저 담임교사에게 알리십시오.
+  - q: 활동 내용은 얼마나 자세히 쓰나요?
+    a: 일자별로 한두 줄이면 충분합니다. 장소와 한 일이 드러나게 적으면 됩니다.
+related: [field-trip-application, field-trip-consent, student-absence-notice, reading-log]
+blocks:
+  - type: doc_title
+    text: 교외체험학습 결과보고서
+    spaced: false
+  - type: subtitle
+    text: 1. 학생 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["학년·반·번호", "", "성명", ""]
+      - ["체험 기간", "", "체험 장소", ""]
+      - ["동행자", "", "학습 유형", ""]
+    sample_rows:
+      - ["", "2학년 3반 12번", "", "이수현"]
+      - ["", "2026-11-24~2026-11-26", "", "강원도 ○○시"]
+      - ["", "부모 동행", "", "가족 여행형"]
+  - type: subtitle
+    text: 2. 일자별 활동
+  - type: table
+    widths: [10, 20, 40, 30]
+    header: ["No", 날짜, 활동 내용, 장소]
+    empty_rows: 4
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "11-24", "박물관 관람, 전시 해설", "○○박물관"]
+      - ["2", "11-25", "지역 전통시장 둘러보기", "○○시장"]
+      - ["3", "11-26", "해안 생태 탐방", "○○해변"]
+  - type: subtitle
+    text: 3. 배우고 느낀 점
+  - type: textbox
+    hint: "체험을 통해 새로 알게 된 점과 느낀 점을 직접 적으십시오."
+    height_mm: 28
+    sample_text: 박물관에서 지역의 옛 생활 도구를 직접 보고 설명을 들으며 우리 지역의 역사를 더 잘 알게 되었습니다. 다음에는 관련 책도 찾아 읽어 보고 싶습니다.
+  - type: para
+    text: 위와 같이 교외체험학습 결과를 보고합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   11 월   30 일
+  - type: sign_line
+    labels: ["학생", "보호자"]
+    sample_names: [이수현, 이정훈]
+  - type: notice
+    text: 제출 기한과 증빙 자료 기준은 학교 안내를 확인하십시오.

@@ -1,0 +1,82 @@
+id: vehicle-license-plate-reissue-request
+title: 자동차 번호판 재발급 신청서
+category: public
+subcategory: vehicle
+tags: [자동차번호판재발급, 번호판분실, 번호판훼손, 번호판재교부, 차량번호판신청]
+summary: 자동차 번호판을 분실하거나 훼손했을 때 차량 정보와 사유를 적어 재발급을 신청하는 자동차 번호판 재발급 신청서 양식입니다.
+usage: >
+  번호판이 분실·도난·파손·변형되어 다시 받아야 할 때 신청 내용을 정리해 두는 서식입니다.
+  차량번호와 차종, 소유자 정보, 재발급 사유와 발생 경위를 적고 서명합니다.
+  실제 재발급은 관할 관청이나 지정 번호판 발급 대행 기관의 절차와 구비서류에 따르므로 접수처 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 차량번호와 차종, 차대번호를 적습니다.
+  - 소유자의 성명과 연락처, 주소를 적습니다.
+  - 재발급 사유에 해당하는 칸을 고릅니다.
+  - 분실·훼손된 경위를 적습니다.
+  - 날짜를 적고 서명해 접수처에 냅니다.
+faq:
+  - q: 번호판을 도난당했으면 어떻게 하나요?
+    a: 도난 신고가 필요할 수 있습니다. 접수처가 요구하는 서류를 먼저 확인하십시오.
+  - q: 대리인이 신청해도 되나요?
+    a: 대리 신청은 위임장과 신분 확인 서류가 필요할 수 있습니다. 접수처 안내에 따르십시오.
+  - q: 훼손된 번호판은 어떻게 하나요?
+    a: 기존 번호판 반납 여부는 접수처 기준이 다릅니다. 신청 전에 문의하십시오.
+related: [vehicle-registration-reissue-poa, vehicle-inspection-poa, traffic-accident-confirmation, vehicle-use-consent]
+blocks:
+  - type: doc_title
+    text: 자동차 번호판 재발급 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 차량 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["차량번호", "", "차종", ""]
+      - ["차대번호", "", "번호판 종류", ""]
+    sample_rows:
+      - ["", "00가0000", "", "승용"]
+      - ["", "KMH00000000000000", "", "자가용 앞뒤"]
+  - type: subtitle
+    text: 2. 소유자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [1, 1, 1, 3]
+    rows:
+      - ["성명", "", "연락처", ""]
+      - ["주소", "", "", ""]
+    sample_rows:
+      - ["", "박민준", "", "010-1234-5678"]
+      - ["", "서울특별시 ○○구 ○○로 00", "", ""]
+  - type: subtitle
+    text: 3. 재발급 사유
+  - type: grid
+    widths: [20, 80]
+    label_cols: [0]
+    row_height_mm: 9
+    rows:
+      - ["사유 구분", "□ 분실   □ 도난   □ 파손   □ 변형·부식   □ 기타"]
+    sample_rows:
+      - ["", "■ 분실   □ 도난   □ 파손   □ 변형·부식   □ 기타"]
+  - type: textbox
+    hint: "분실·훼손이 발생한 일시와 장소, 경위를 적으십시오."
+    height_mm: 24
+    sample_text: 2026-11-28 주차 후 다음 날 확인하니 뒷번호판이 없었습니다. 주차장 안팎을 찾았으나 발견하지 못했습니다.
+  - type: para
+    text: 위와 같이 자동차 번호판의 재발급을 신청합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    3 일
+  - type: sign_line
+    label: 신청인
+    sample_names: [박민준]
+  - type: notice
+    text: 구비서류와 수수료는 접수처마다 다를 수 있으니 제출 전에 확인하십시오.

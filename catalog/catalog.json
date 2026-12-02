@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T20:44:26+09:00",
-  "count": 580,
+  "generated_at": "2026-12-03T03:07:59+09:00",
+  "count": 585,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -16740,6 +16740,107 @@
       "downloads": 0
     },
     {
+      "id": "defendant-address-correction-statement",
+      "title": "주소보정서 (피고 주소 보정)",
+      "category": "legal",
+      "subcategory": "litigation",
+      "tags": [
+        "주소보정서",
+        "피고주소보정",
+        "송달불능",
+        "소장주소보정",
+        "주소보정"
+      ],
+      "summary": "소장 부본이 송달되지 않았을 때 법원의 보정 명령에 따라 피고의 정확한 주소를 알려 제출하는 주소보정서 양식입니다.",
+      "usage": "피고 주소로 소장이 송달되지 않아 법원에서 주소를 보정하라는 명령을 받았을 때 쓰는 서식입니다. 사건번호와 당사자, 기존 주소와 보정할 주소, 주소를 알게 된 경위를 적고 서명합니다. 제출 기한과 방식은 법원의 보정명령서 내용에 따르므로 반드시 그 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 41996,
+        "docx": 38424,
+        "hwpx": 9320
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "보정명령서에 적힌 사건번호와 사건명을 적습니다.",
+        "원고와 피고의 이름을 적습니다.",
+        "기존 주소와 새로 알게 된 주소를 적습니다.",
+        "새 주소를 알게 된 경위를 적습니다.",
+        "날짜를 적고 서명해 법원에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "주소를 모르면 어떻게 하나요?",
+          "a": "주소를 확인하는 방법은 사건에 따라 다릅니다. 법원 안내나 전문가의 조언을 확인하십시오."
+        },
+        {
+          "q": "제출 기한이 있나요?",
+          "a": "보정명령서에 기한이 적혀 있습니다. 그 기한 안에 내야 하므로 명령서를 먼저 확인하십시오."
+        },
+        {
+          "q": "보정서에 첨부할 자료가 있나요?",
+          "a": "새 주소를 알게 된 근거 자료가 있으면 첨부하는 경우가 많습니다. 법원 안내를 따르십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "",
+          "items": [
+            "사건",
+            "원고",
+            "피고"
+          ],
+          "note": ""
+        },
+        {
+          "title": "1. 주소 보정 내용",
+          "items": [
+            "기존 주소",
+            "보정할 주소",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 주소를 알게 된 경위",
+          "items": [],
+          "note": "새 주소를 어떻게 알게 되었는지 사실대로 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "service-address-change-report",
+        "small-claims-complaint",
+        "evidence-submission-list",
+        "hearing-date-change-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-03T03:07:52+09:00",
+      "updated_at": "2026-12-03T03:07:52+09:00",
+      "downloads": 0
+    },
+    {
       "id": "delegation-revocation",
       "title": "위임 해지 통지서",
       "category": "legal",
@@ -20917,6 +21018,110 @@
         "event-photo-consent"
       ],
       "seal": true
+    },
+    {
+      "id": "field-trip-result-report",
+      "title": "교외체험학습 결과보고서",
+      "category": "edu",
+      "subcategory": "school",
+      "tags": [
+        "체험학습결과보고서",
+        "교외체험학습",
+        "체험학습보고서",
+        "학생체험학습",
+        "결과보고"
+      ],
+      "summary": "교외체험학습을 마친 뒤 일정·활동 내용·느낀 점을 정리해 학교에 내는 교외체험학습 결과보고서 양식입니다.",
+      "usage": "체험학습 신청서를 낸 뒤 활동을 마치고 정해진 기한 안에 학교에 제출하는 결과 보고 서식입니다. 체험 기간과 장소, 일자별 활동, 배우고 느낀 점을 적고 학생과 보호자가 서명합니다. 학교마다 제출 기한과 증빙 자료(사진·영수증 등) 기준이 다르므로 학교 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 55490,
+        "docx": 38666,
+        "hwpx": 9850
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "학년·반·번호와 학생 이름을 적습니다.",
+        "체험 기간과 장소, 동행자를 적습니다.",
+        "일자별로 한 활동을 간단히 적습니다.",
+        "배우고 느낀 점을 직접 적습니다.",
+        "학생과 보호자가 서명해 담임교사에게 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "증빙 사진은 꼭 붙여야 하나요?",
+          "a": "학교마다 다릅니다. 담임교사나 학교 안내문에서 증빙 자료 기준을 확인하십시오."
+        },
+        {
+          "q": "제출 기한을 넘기면 어떻게 되나요?",
+          "a": "출석 인정 여부는 학교 규정에 따릅니다. 늦었다면 먼저 담임교사에게 알리십시오."
+        },
+        {
+          "q": "활동 내용은 얼마나 자세히 쓰나요?",
+          "a": "일자별로 한두 줄이면 충분합니다. 장소와 한 일이 드러나게 적으면 됩니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 학생 정보",
+          "items": [
+            "학년·반·번호",
+            "성명",
+            "체험 기간",
+            "체험 장소",
+            "동행자",
+            "학습 유형"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 일자별 활동",
+          "items": [
+            "날짜",
+            "활동 내용",
+            "장소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 배우고 느낀 점",
+          "items": [],
+          "note": "체험을 통해 새로 알게 된 점과 느낀 점을 직접 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "field-trip-application",
+        "field-trip-consent",
+        "student-absence-notice",
+        "reading-log"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-03T03:07:49+09:00",
+      "updated_at": "2026-12-03T03:07:59+09:00",
+      "downloads": 0
     },
     {
       "id": "fixed-term-labor-contract",
@@ -53483,6 +53688,110 @@
       "downloads": 0
     },
     {
+      "id": "vehicle-license-plate-reissue-request",
+      "title": "자동차 번호판 재발급 신청서",
+      "category": "public",
+      "subcategory": "vehicle",
+      "tags": [
+        "자동차번호판재발급",
+        "번호판분실",
+        "번호판훼손",
+        "번호판재교부",
+        "차량번호판신청"
+      ],
+      "summary": "자동차 번호판을 분실하거나 훼손했을 때 차량 정보와 사유를 적어 재발급을 신청하는 자동차 번호판 재발급 신청서 양식입니다.",
+      "usage": "번호판이 분실·도난·파손·변형되어 다시 받아야 할 때 신청 내용을 정리해 두는 서식입니다. 차량번호와 차종, 소유자 정보, 재발급 사유와 발생 경위를 적고 서명합니다. 실제 재발급은 관할 관청이나 지정 번호판 발급 대행 기관의 절차와 구비서류에 따르므로 접수처 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 47948,
+        "docx": 38545,
+        "hwpx": 9504
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "차량번호와 차종, 차대번호를 적습니다.",
+        "소유자의 성명과 연락처, 주소를 적습니다.",
+        "재발급 사유에 해당하는 칸을 고릅니다.",
+        "분실·훼손된 경위를 적습니다.",
+        "날짜를 적고 서명해 접수처에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "번호판을 도난당했으면 어떻게 하나요?",
+          "a": "도난 신고가 필요할 수 있습니다. 접수처가 요구하는 서류를 먼저 확인하십시오."
+        },
+        {
+          "q": "대리인이 신청해도 되나요?",
+          "a": "대리 신청은 위임장과 신분 확인 서류가 필요할 수 있습니다. 접수처 안내에 따르십시오."
+        },
+        {
+          "q": "훼손된 번호판은 어떻게 하나요?",
+          "a": "기존 번호판 반납 여부는 접수처 기준이 다릅니다. 신청 전에 문의하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 차량 정보",
+          "items": [
+            "차량번호",
+            "차종",
+            "차대번호",
+            "번호판 종류"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 소유자",
+          "items": [
+            "성명",
+            "연락처",
+            "주소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 재발급 사유",
+          "items": [
+            "사유 구분"
+          ],
+          "note": "분실·훼손이 발생한 일시와 장소, 경위를 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "vehicle-registration-reissue-poa",
+        "vehicle-inspection-poa",
+        "traffic-accident-confirmation",
+        "vehicle-use-consent"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-03T03:07:47+09:00",
+      "updated_at": "2026-12-03T03:07:47+09:00",
+      "downloads": 0
+    },
+    {
       "id": "vehicle-log",
       "title": "차량운행일지",
       "category": "corp",
@@ -57678,6 +57987,109 @@
       "seal": true
     },
     {
+      "id": "year-end-additional-tax-installment-request",
+      "title": "연말정산 추가 납부세액 분할 공제 요청서",
+      "category": "public",
+      "subcategory": "tax",
+      "tags": [
+        "연말정산추가납부",
+        "추가납부분납",
+        "분할공제",
+        "연말정산세액분납",
+        "급여공제요청"
+      ],
+      "summary": "연말정산 결과 추가로 내야 할 세액이 클 때 여러 달 급여에서 나누어 공제해 달라고 회사에 요청하는 연말정산 추가 납부세액 분할 공제 요청서 양식입니다.",
+      "usage": "연말정산 결과 추가 납부세액이 생겨 한 번에 급여에서 빠지면 부담이 클 때 분할 공제를 부탁하는 서식입니다. 추가 납부세액과 희망하는 분할 횟수, 사유를 적고 서명합니다. 분할 가능 여부와 횟수는 회사 급여 규정과 세법상 처리 방식에 따르므로 급여 담당자에게 먼저 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 47295,
+        "docx": 38489,
+        "hwpx": 9442
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "성명과 소속 부서, 사번을 적습니다.",
+        "정산 결과 추가로 내야 할 세액을 적습니다.",
+        "희망하는 분할 횟수와 시작 월을 적습니다.",
+        "요청 사유를 간단히 적습니다.",
+        "날짜를 적고 서명해 급여 담당자에게 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "분할 공제는 꼭 해주나요?",
+          "a": "회사 급여 규정과 처리 방식에 따라 다릅니다. 가능 여부와 횟수는 급여 담당자에게 확인하십시오."
+        },
+        {
+          "q": "추가 납부세액은 어디서 확인하나요?",
+          "a": "회사가 안내한 정산 결과표나 근로소득 원천징수영수증에서 확인합니다. 모르면 급여 담당자에게 문의하십시오."
+        },
+        {
+          "q": "퇴사 예정이면 어떻게 되나요?",
+          "a": "남은 급여가 없으면 분할이 어려울 수 있습니다. 퇴사 일정을 함께 알리고 담당 부서와 상의하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 요청자",
+          "items": [
+            "성명",
+            "사번",
+            "소속 부서",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 추가 납부세액과 분할 희망",
+          "items": [
+            "추가 납부세액",
+            "정산 연도",
+            "분할 희망 횟수",
+            "공제 시작 월"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 요청 사유",
+          "items": [],
+          "note": "분할 공제를 요청하는 사유를 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-correction-request",
+        "year-end-refund-account-notice",
+        "tax-payment-extension-reason-statement",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-03T03:07:44+09:00",
+      "updated_at": "2026-12-03T03:07:44+09:00",
+      "downloads": 0
+    },
+    {
       "id": "year-end-birth-adoption-credit-confirmation",
       "title": "연말정산 출생·입양 자녀 공제 확인서",
       "category": "public",
@@ -60427,6 +60839,119 @@
       "warnings": [],
       "created_at": "2026-11-25T14:22:03+09:00",
       "updated_at": "2026-11-25T14:22:03+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-sibling-dependent-confirmation",
+      "title": "연말정산 형제자매 부양가족 확인서",
+      "category": "public",
+      "subcategory": "family",
+      "tags": [
+        "연말정산형제자매",
+        "형제자매부양가족",
+        "부양가족확인서",
+        "연말정산부양가족",
+        "기본공제확인"
+      ],
+      "summary": "연말정산에서 형제자매를 부양가족으로 올릴 때 관계·동거 여부·연간 소득·생계 부양 사실을 적어 회사에 내는 연말정산 형제자매 부양가족 확인서 양식입니다.",
+      "usage": "형제자매를 부양가족 공제 대상으로 신고하려면 회사가 요청하는 자료와 별도로 부양 사실을 적은 확인서를 요구받는 경우가 있습니다. 신고인과 형제자매의 인적사항, 같이 사는지 여부, 연간 소득과 생활비 지원 내역을 적고 서명합니다. 공제 가능 여부는 나이·소득·동거 요건에 따라 달라지므로 회사 급여 담당자나 국세청 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 63606,
+        "docx": 38797,
+        "hwpx": 10046
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "신고인의 성명과 소속, 연락처를 적습니다.",
+        "형제자매의 성명, 생년월일, 관계를 적습니다.",
+        "동거 여부와 연간 소득금액을 적습니다.",
+        "생활비를 지원한 내역을 적습니다.",
+        "날짜를 적고 서명해 급여 담당자에게 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "형제자매는 누구나 공제되나요?",
+          "a": "나이와 연간 소득 등 요건을 충족해야 합니다. 해당 여부는 회사 급여 담당자나 국세청 안내로 확인하십시오."
+        },
+        {
+          "q": "같이 살지 않아도 적을 수 있나요?",
+          "a": "거주 형편에 따라 인정되는 경우가 있습니다. 별거 사유를 비고란에 적고 담당 부서에 문의하십시오."
+        },
+        {
+          "q": "다른 가족이 이미 공제받으면 어떻게 되나요?",
+          "a": "한 사람은 한 명의 공제 대상자로만 올릴 수 있습니다. 중복 여부를 먼저 가족과 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 신고인",
+          "items": [
+            "성명",
+            "소속 부서",
+            "사번",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 형제자매 정보",
+          "items": [
+            "생년월일",
+            "관계",
+            "동거 여부",
+            "연간 소득금액",
+            "소득 종류"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 생활비 지원 내역",
+          "items": [
+            "지원 기간",
+            "지원 항목",
+            "월 평균 금액"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 비고",
+          "items": [],
+          "note": "별거 사유나 추가로 알릴 사항이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-dependent-duplicate-check",
+        "year-end-dependent-income-statement",
+        "year-end-dependent-info-consent",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-03T03:07:41+09:00",
+      "updated_at": "2026-12-03T03:07:41+09:00",
       "downloads": 0
     },
     {

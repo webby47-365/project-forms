@@ -1,0 +1,72 @@
+id: year-end-additional-tax-installment-request
+title: 연말정산 추가 납부세액 분할 공제 요청서
+category: public
+subcategory: tax
+tags: [연말정산추가납부, 추가납부분납, 분할공제, 연말정산세액분납, 급여공제요청]
+summary: 연말정산 결과 추가로 내야 할 세액이 클 때 여러 달 급여에서 나누어 공제해 달라고 회사에 요청하는 연말정산 추가 납부세액 분할 공제 요청서 양식입니다.
+usage: >
+  연말정산 결과 추가 납부세액이 생겨 한 번에 급여에서 빠지면 부담이 클 때 분할 공제를 부탁하는 서식입니다.
+  추가 납부세액과 희망하는 분할 횟수, 사유를 적고 서명합니다.
+  분할 가능 여부와 횟수는 회사 급여 규정과 세법상 처리 방식에 따르므로 급여 담당자에게 먼저 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 성명과 소속 부서, 사번을 적습니다.
+  - 정산 결과 추가로 내야 할 세액을 적습니다.
+  - 희망하는 분할 횟수와 시작 월을 적습니다.
+  - 요청 사유를 간단히 적습니다.
+  - 날짜를 적고 서명해 급여 담당자에게 냅니다.
+faq:
+  - q: 분할 공제는 꼭 해주나요?
+    a: 회사 급여 규정과 처리 방식에 따라 다릅니다. 가능 여부와 횟수는 급여 담당자에게 확인하십시오.
+  - q: 추가 납부세액은 어디서 확인하나요?
+    a: 회사가 안내한 정산 결과표나 근로소득 원천징수영수증에서 확인합니다. 모르면 급여 담당자에게 문의하십시오.
+  - q: 퇴사 예정이면 어떻게 되나요?
+    a: 남은 급여가 없으면 분할이 어려울 수 있습니다. 퇴사 일정을 함께 알리고 담당 부서와 상의하십시오.
+related: [year-end-correction-request, year-end-refund-account-notice, tax-payment-extension-reason-statement, year-end-tax-checklist]
+blocks:
+  - type: doc_title
+    text: 연말정산 추가 납부세액 분할 공제 요청서
+    spaced: false
+  - type: subtitle
+    text: 1. 요청자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "사번", ""]
+      - ["소속 부서", "", "연락처", ""]
+    sample_rows:
+      - ["", "김서연", "", "B-30218"]
+      - ["", "마케팅팀", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 추가 납부세액과 분할 희망
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["추가 납부세액", "", "정산 연도", ""]
+      - ["분할 희망 횟수", "", "공제 시작 월", ""]
+    sample_rows:
+      - ["", "600,000원", "", "2026년 귀속"]
+      - ["", "3회", "", "2027년 3월"]
+  - type: subtitle
+    text: 3. 요청 사유
+  - type: textbox
+    hint: "분할 공제를 요청하는 사유를 적으십시오."
+    height_mm: 22
+    sample_text: 추가 납부세액이 한 달 급여에서 한 번에 공제되면 생활비 부담이 커서 3개월에 나누어 공제해 주시기를 요청합니다.
+  - type: para
+    text: 위와 같이 추가 납부세액의 분할 공제를 요청합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    3 일
+  - type: sign_line
+    label: 요청자
+    sample_names: [김서연]
+  - type: notice
+    text: 분할 가능 여부와 횟수는 회사 급여 규정과 관련 법령에 따르므로 급여 담당 부서에 확인하십시오.
