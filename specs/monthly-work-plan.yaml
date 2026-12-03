@@ -1,0 +1,103 @@
+id: monthly-work-plan
+title: 월간업무계획서
+category: corp
+subcategory: admin
+version: 1
+created_by: agent
+status: published
+tags: [월간업무계획서, 월간계획, 업무계획, 월간업무계획, monthly plan]
+summary: 한 달간 추진할 업무와 목표·일정·담당을 미리 정리해 보고하는 월간업무계획서 양식입니다.
+usage: >
+  매월 초 부서나 개인이 그 달에 추진할 업무를 목표·일정·담당자별로 정리해 상급자에게 보고하는
+  서류입니다. 중점 업무는 달성 여부를 월말에 확인할 수 있도록 수치나 결과물 기준으로 적고,
+  주요 일정은 날짜순으로 정리합니다. 협조가 필요한 사항과 예상되는 위험요인을 함께 적어 두면
+  월말 업무보고서와 비교하기 쉽습니다.
+source: original
+featured: false
+from_request: true
+target_pages: 2
+
+howto:
+  - 계획 대상 월과 부서, 작성자를 적습니다.
+  - 중점 추진 업무를 목표와 완료 기한, 담당자별로 적습니다.
+  - 주요 일정을 날짜순으로 정리합니다.
+  - 협조 요청 사항과 예상되는 위험요인을 적고 결재를 받습니다.
+
+faq:
+  - q: 월간업무보고서와 무엇이 다른가요?
+    a: 계획서는 한 달을 시작하며 할 일을 정하는 문서이고, 보고서는 한 달이 끝난 뒤 실적을 정리하는 문서입니다.
+  - q: 업무 목표는 어느 정도로 구체적으로 적나요?
+    a: 월말에 달성 여부를 판단할 수 있도록 건수·금액·결과물처럼 확인 가능한 기준으로 적습니다.
+  - q: 개인용으로도 쓸 수 있나요?
+    a: 부서명 칸에 소속을 적고 담당 칸에 본인 이름을 적으면 개인 월간 계획으로도 쓸 수 있습니다.
+
+related: [work-report-monthly, mbo-sheet, budget-plan]
+
+blocks:
+  - type: doc_title
+    text: 월간업무계획서
+    spaced: true
+
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 8
+    rows:
+      - ["부서", "", "작성자", ""]
+      - ["계획월", "", "작성일", ""]
+    sample_rows:
+      - ["", "전략기획팀", "", "박민준"]
+      - ["", "2026년 12월", "", "2026-12-01"]
+
+  - type: subtitle
+    text: 1. 이달의 목표
+
+  - type: textbox
+    hint: "이번 달 업무의 핵심 목표를 기재하십시오."
+    height_mm: 16
+    sample_text: 신규 거래처 5곳 발굴과 연말 프로모션 진행으로 4분기 매출 목표를 달성한다.
+
+  - type: subtitle
+    text: 2. 중점 추진 업무
+
+  - type: table
+    widths: [8, 34, 24, 14, 20]
+    header: ["No", "추진 업무", "목표(기준)", 담당, 완료기한]
+    empty_rows: 5
+    row_height_mm: 9
+    sample_rows:
+      - ["1", "신규 거래처 발굴", "5곳 계약", "김서연", "12-20"]
+      - ["2", "연말 프로모션 기획·실행", "참여 고객 300명", "박민준", "12-15"]
+
+  - type: page_break
+
+  - type: subtitle
+    text: 3. 주요 일정
+
+  - type: table
+    widths: [18, 42, 20, 20]
+    header: [일자, 내용, 장소, 비고]
+    empty_rows: 4
+    row_height_mm: 9
+    sample_rows:
+      - ["12-05", "프로모션 최종 점검 회의", "본사 회의실", "전 팀원"]
+      - ["12-27", "연간 실적 마감 보고", "본사", "임원 참석"]
+
+  - type: subtitle
+    text: 4. 협조 요청 및 위험요인
+
+  - type: textbox
+    hint: "타 부서 협조사항과 예상되는 위험요인·대응 방안을 기재하십시오."
+    height_mm: 18
+    sample_text: 디자인팀의 프로모션 시안 지원이 필요합니다. 원자재 가격 변동 시 견적 재산정이 필요할 수 있습니다.
+
+  - type: subtitle
+    text: 결재
+
+  - type: grid
+    widths: [25, 25, 25, 25]
+    label_cols: []
+    row_height_mm: 16
+    rows:
+      - ["담당", "팀장", "임원", "대표"]
+      - ["서명(날인)", "서명(날인)", "서명(날인)", "서명(날인)"]

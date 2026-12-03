@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T03:07:59+09:00",
-  "count": 585,
+  "generated_at": "2026-12-03T17:16:56+09:00",
+  "count": 586,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -34387,6 +34387,130 @@
         "household-budget"
       ],
       "seal": false
+    },
+    {
+      "id": "monthly-work-plan",
+      "title": "월간업무계획서",
+      "category": "corp",
+      "subcategory": "admin",
+      "tags": [
+        "월간업무계획서",
+        "월간계획",
+        "업무계획",
+        "월간업무계획",
+        "monthly plan"
+      ],
+      "summary": "한 달간 추진할 업무와 목표·일정·담당을 미리 정리해 보고하는 월간업무계획서 양식입니다.",
+      "usage": "매월 초 부서나 개인이 그 달에 추진할 업무를 목표·일정·담당자별로 정리해 상급자에게 보고하는 서류입니다. 중점 업무는 달성 여부를 월말에 확인할 수 있도록 수치나 결과물 기준으로 적고, 주요 일정은 날짜순으로 정리합니다. 협조가 필요한 사항과 예상되는 위험요인을 함께 적어 두면 월말 업무보고서와 비교하기 쉽습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 69509,
+        "docx": 39001,
+        "hwpx": 10523
+      },
+      "pages": 2,
+      "previews": [
+        "preview-1.webp",
+        "preview-2.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "계획 대상 월과 부서, 작성자를 적습니다.",
+        "중점 추진 업무를 목표와 완료 기한, 담당자별로 적습니다.",
+        "주요 일정을 날짜순으로 정리합니다.",
+        "협조 요청 사항과 예상되는 위험요인을 적고 결재를 받습니다."
+      ],
+      "faq": [
+        {
+          "q": "월간업무보고서와 무엇이 다른가요?",
+          "a": "계획서는 한 달을 시작하며 할 일을 정하는 문서이고, 보고서는 한 달이 끝난 뒤 실적을 정리하는 문서입니다."
+        },
+        {
+          "q": "업무 목표는 어느 정도로 구체적으로 적나요?",
+          "a": "월말에 달성 여부를 판단할 수 있도록 건수·금액·결과물처럼 확인 가능한 기준으로 적습니다."
+        },
+        {
+          "q": "개인용으로도 쓸 수 있나요?",
+          "a": "부서명 칸에 소속을 적고 담당 칸에 본인 이름을 적으면 개인 월간 계획으로도 쓸 수 있습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "",
+          "items": [
+            "부서",
+            "작성자",
+            "계획월",
+            "작성일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "1. 이달의 목표",
+          "items": [],
+          "note": "이번 달 업무의 핵심 목표를 기재하십시오."
+        },
+        {
+          "title": "2. 중점 추진 업무",
+          "items": [
+            "추진 업무",
+            "목표(기준)",
+            "담당",
+            "완료기한"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 주요 일정",
+          "items": [
+            "일자",
+            "내용",
+            "장소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 협조 요청 및 위험요인",
+          "items": [],
+          "note": "타 부서 협조사항과 예상되는 위험요인·대응 방안을 기재하십시오."
+        },
+        {
+          "title": "결재",
+          "items": [
+            "임원",
+            "서명(날인)"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": true,
+      "related": [
+        "work-report-monthly",
+        "mbo-sheet",
+        "budget-plan"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "agent",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-03T17:16:30+09:00",
+      "updated_at": "2026-12-03T17:16:56+09:00",
+      "downloads": 0
     },
     {
       "id": "motorcycle-sale-contract",
