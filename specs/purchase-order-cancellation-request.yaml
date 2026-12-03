@@ -1,0 +1,72 @@
+id: purchase-order-cancellation-request
+title: 발주 취소 요청서
+category: corp
+subcategory: sales
+tags: [발주취소, 주문취소요청, 발주취소요청서, 거래취소, 주문철회]
+summary: 이미 낸 발주를 취소해야 할 때 발주번호와 품목·취소 사유를 적어 거래처에 요청하는 발주 취소 요청서 양식입니다.
+usage: >
+  발주서를 보낸 뒤 사정이 바뀌어 주문을 취소해야 할 때 거래처에 알리는 서식입니다.
+  발주번호와 발주일, 취소 대상 품목과 수량, 취소 사유를 적고 이미 진행된 생산이나 출고가 있는지 확인합니다.
+  취소 수수료나 재고 처리는 거래 조건에 따라 달라지므로 거래처와 협의하고 합의 내용을 문서로 남기십시오.
+  취소 요청이 늦어질수록 비용이 커질 수 있어 가능한 한 빨리 보내는 편이 좋습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 거래처와 발주번호, 발주일을 적습니다.
+  - 취소할 품목과 수량을 표에 적습니다.
+  - 취소 사유와 진행 상황을 적습니다.
+  - 날짜를 적고 날인해 거래처에 보냅니다.
+faq:
+  - q: 발주를 취소하면 수수료가 드나요?
+    a: 거래 조건과 진행 정도에 따라 다릅니다. 계약서나 발주 조건을 확인하고 거래처와 협의하십시오.
+  - q: 일부 품목만 취소할 수도 있나요?
+    a: 가능합니다. 취소 품목표에 취소할 품목과 수량만 적으면 됩니다. 남은 발주는 그대로 유지됩니다.
+  - q: 이미 출고된 물품은 어떻게 하나요?
+    a: 반품이나 인수 여부를 거래처와 따로 협의해야 합니다. 합의 내용은 문서로 남기십시오.
+related: [return-exchange-request, delivery-confirmation, transaction-statement-correction-request, payment-due-extension-request]
+blocks:
+  - type: doc_title
+    text: 발주 취소 요청서
+    spaced: false
+  - type: subtitle
+    text: 1. 발주 정보
+  - type: grid
+    widths: [18, 32, 18, 32]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["수신(거래처)", "", "담당자", ""]
+      - ["발주번호", "", "발주일", ""]
+      - ["요청 회사", "", "요청 담당자", ""]
+    sample_rows:
+      - ["", "한빛물산", "", "이수현 님"]
+      - ["", "PO-2026-0000", "", "2026-11-20"]
+      - ["", "(주)새길데이터", "", "박민준"]
+  - type: subtitle
+    text: 2. 취소 품목
+  - type: table
+    widths: [10, 40, 20, 30]
+    header: ["No", 품목명, 취소 수량, 비고]
+    empty_rows: 4
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "A4 복사용지 박스", "20", "전량 취소"]
+      - ["2", "라벨 스티커", "5", "일부 취소"]
+  - type: subtitle
+    text: 3. 취소 사유 및 진행 상황
+  - type: textbox
+    hint: "취소 사유와 생산·출고 진행 여부를 적으십시오."
+    height_mm: 26
+    sample_text: 내부 사정으로 사용 계획이 변경되어 발주를 취소하고자 합니다. 아직 출고 전으로 알고 있으며, 진행 상황을 확인해 알려 주시기 바랍니다.
+  - type: para
+    text: 위와 같이 발주 취소를 요청하오니 확인 부탁드립니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    3 일
+  - type: sign_line
+    label: 요청인
+    sample_names: [박민준]
+  - type: notice
+    text: 취소 수수료와 재고 처리는 거래 조건에 따라 달라지므로 거래처와 협의해 문서로 남기십시오.

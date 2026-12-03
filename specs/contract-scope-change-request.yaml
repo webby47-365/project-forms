@@ -1,0 +1,82 @@
+id: contract-scope-change-request
+title: 계약 내용 변경 요청서
+category: public
+subcategory: procure
+tags: [계약내용변경, 과업변경요청, 계약변경요청서, 규격변경, 물량변경]
+summary: 계약 체결 뒤 과업 범위나 수량·규격이 달라져야 할 때 변경 사항과 사유를 적어 발주처에 요청하는 계약 내용 변경 요청서 양식입니다.
+usage: >
+  계약을 맺은 뒤 과업 범위, 수량, 규격 등이 바뀌어야 할 때 발주처에 변경을 요청하는 서식입니다.
+  계약명과 번호, 변경 전후 내용을 표로 나란히 적고 변경이 필요한 사유와 기간·금액에 미치는 영향을 함께 씁니다.
+  변경 여부와 계약금액 조정은 계약 조건과 발주처의 판단에 따르므로 요청 전에 계약서의 변경 규정을 확인하십시오.
+  구두로만 합의하지 말고 문서로 남겨 두는 것이 분쟁 예방에 좋습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 계약명과 계약번호, 발주처를 적습니다.
+  - 변경 전 내용과 변경 후 내용을 항목별로 적습니다.
+  - 변경이 필요한 사유를 적습니다.
+  - 기간·금액 영향을 적고 날인해 제출합니다.
+faq:
+  - q: 요청만 하면 변경이 확정되나요?
+    a: 아닙니다. 발주처가 승인하거나 계약 변경 절차를 거쳐야 확정됩니다. 계약서의 변경 규정을 확인하십시오.
+  - q: 금액도 바꿔 달라고 같이 적나요?
+    a: 금액 조정이 필요하면 영향란에 적되, 별도 조정 신청을 하는 경우도 있습니다. 발주처 절차를 확인하십시오.
+  - q: 변경 전후를 왜 나란히 적나요?
+    a: 무엇이 달라지는지 한눈에 확인되어 협의가 빨라지고 기록도 명확해집니다.
+related: [price-adjustment-request, contract-period-extension-request, goods-inspection-report, work-commencement-report]
+blocks:
+  - type: doc_title
+    text: 계약 내용 변경 요청서
+    spaced: false
+  - type: subtitle
+    text: 1. 계약 정보
+  - type: grid
+    widths: [18, 32, 18, 32]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["계약명", "", "계약번호", ""]
+      - ["발주처", "", "계약상대자", ""]
+    sample_rows:
+      - ["", "사무용 비품 납품", "", "2026-계약-0000"]
+      - ["", "○○시청 총무과", "", "(주)새길데이터"]
+  - type: subtitle
+    text: 2. 변경 내용
+  - type: table
+    widths: [10, 20, 35, 35]
+    header: ["No", 변경 항목, 변경 전, 변경 후]
+    empty_rows: 4
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "수량", "책상 50개", "책상 40개"]
+      - ["2", "규격", "1,400mm", "1,200mm"]
+  - type: subtitle
+    text: 3. 변경 사유
+  - type: textbox
+    hint: "변경이 필요한 사유를 사실대로 구체적으로 적으십시오."
+    height_mm: 26
+    sample_text: 사용 부서의 배치 계획이 바뀌어 책상 규격과 수량을 조정할 필요가 있습니다. 변경 후에도 납품 일정은 유지할 수 있습니다.
+  - type: subtitle
+    text: 4. 기간·금액에 미치는 영향
+  - type: grid
+    widths: [18, 82]
+    label_cols: [0]
+    row_height_mm: 9
+    rows:
+      - ["기간 영향", ""]
+      - ["금액 영향", ""]
+    sample_rows:
+      - ["", "변동 없음"]
+      - ["", "별도 협의 필요"]
+  - type: para
+    text: 위와 같이 계약 내용 변경을 요청합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    3 일
+  - type: sign_line
+    label: 계약상대자
+    sample_names: [(주)새길데이터]
+  - type: notice
+    text: 변경 승인 여부와 금액 조정은 계약 조건과 발주처 판단에 따르므로 계약서의 변경 규정을 확인하십시오.
