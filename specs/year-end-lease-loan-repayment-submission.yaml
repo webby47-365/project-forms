@@ -1,0 +1,86 @@
+id: year-end-lease-loan-repayment-submission
+title: 주택임차차입금 원리금 상환 증빙 제출서
+category: public
+subcategory: consent
+tags: [주택임차차입금, 전세대출상환, 연말정산공제, 원리금상환증명, 대출상환제출]
+summary: 전세·월세 보증금을 대출로 마련한 근로자가 연말정산 때 한 해 동안 갚은 원금과 이자, 임대차 계약 정보를 정리해 회사에 내는 주택임차차입금 원리금 상환 증빙 제출서 양식입니다.
+usage: >
+  전세자금 등 임차 보증금 대출을 갚고 있는 근로자가 연말정산 공제 검토를 위해 회사에 내는 제출서입니다.
+  대출 기관, 대출 실행일, 임대차 계약 기간과 임대인, 올해 상환한 원금과 이자를 적고 상환 내역서를 붙입니다.
+  공제 가능 여부와 한도는 무주택 요건·대출 종류 등에 따라 다르므로 국세청 안내와 회사 급여 담당자 확인을 거치십시오.
+  간소화 자료로 조회되지 않는 항목은 이 서식에 정리해 두면 담당자가 확인하기 쉽습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 제출자의 성명과 연락처를 적습니다.
+  - 대출 기관과 대출 실행일, 임대차 계약 정보를 적습니다.
+  - 올해 상환한 원금과 이자를 월별로 적습니다.
+  - 상환 내역서를 붙이고 서명해 담당자에게 냅니다.
+faq:
+  - q: 이자만 낸 달도 적나요?
+    a: 적습니다. 원금 칸은 0으로 두고 이자 칸에 낸 금액을 적습니다. 공제 대상 범위는 국세청 안내를 확인하십시오.
+  - q: 상환 내역서는 어디서 받나요?
+    a: 대출을 받은 금융기관의 앱이나 창구에서 발급받을 수 있습니다. 발급 방법은 기관마다 다르니 문의하십시오.
+  - q: 모든 대출이 공제되나요?
+    a: 아닙니다. 대출 종류와 무주택 여부 등 요건이 있습니다. 급여 담당 부서나 국세청 안내로 확인하십시오.
+related: [year-end-rent-tax-credit-submission, year-end-housing-loan-submission, year-end-tax-checklist, year-end-document-receipt-ledger]
+blocks:
+  - type: doc_title
+    text: 주택임차차입금 원리금 상환 증빙 제출서
+    spaced: false
+  - type: subtitle
+    text: 1. 제출자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "생년월일", ""]
+      - ["소속 부서", "", "연락처", ""]
+    sample_rows:
+      - ["", "홍길동", "", "1990-03-15"]
+      - ["", "영업팀", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 대출 및 임대차 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [2, 1, 2, 3]
+    rows:
+      - ["대출 기관", "", "대출 실행일", ""]
+      - ["임대인", "", "계약 기간", ""]
+      - ["임차 주소", "", "", ""]
+    sample_rows:
+      - ["", "한빛은행", "", "2025-02-10"]
+      - ["", "김서연", "", "2025-02-10~2027-02-09"]
+      - ["", "서울시 한빛구 새길로 12, 301호", "", ""]
+  - type: subtitle
+    text: 3. 올해 상환 내역
+  - type: table
+    widths: [12, 22, 22, 22, 22]
+    header: ["월", 상환일, 원금, 이자, 합계]
+    empty_rows: 6
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "01-10", "300,000", "250,000", "550,000"]
+      - ["2", "02-10", "300,000", "248,000", "548,000"]
+  - type: subtitle
+    text: 4. 비고
+  - type: textbox
+    hint: "첨부한 서류와 추가로 알릴 사항을 적으십시오."
+    height_mm: 14
+    sample_text: 금융기관 발급 원리금 상환 내역서 1부와 임대차계약서 사본 1부를 첨부합니다.
+  - type: para
+    text: 위 내용이 사실임을 확인하고 제출합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    4 일
+  - type: sign_line
+    label: 제출자
+    sample_names: [홍길동]
+  - type: notice
+    text: 공제 가능 여부와 한도는 대출 종류와 요건에 따라 다르므로 국세청 안내와 회사 급여 담당 부서를 확인하십시오.

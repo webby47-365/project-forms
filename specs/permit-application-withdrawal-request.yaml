@@ -1,0 +1,83 @@
+id: permit-application-withdrawal-request
+title: 인허가 신청 취하서
+category: public
+subcategory: permit
+tags: [인허가취하서, 신청취하, 영업신고취하, 허가신청철회, 민원취하]
+summary: 영업 허가·신고 등 인허가를 신청한 뒤 사정이 바뀌어 접수된 신청을 거두어 달라고 담당 기관에 내는 인허가 신청 취하서 양식으로, 접수번호와 취하 사유를 적습니다.
+usage: >
+  영업 허가나 신고를 접수한 뒤 장소 변경, 사업 계획 변경 등으로 절차를 계속하지 않으려 할 때 쓰는 취하서입니다.
+  신청인 정보와 접수일, 접수번호, 인허가 종류와 취하 사유를 적어 접수한 기관에 냅니다.
+  수수료 환불 여부와 이미 진행된 절차의 처리는 기관마다 다르므로 담당 부서에 확인하십시오.
+  이미 허가가 난 뒤의 폐업·반납은 별도 절차이므로 해당 기관 안내를 따릅니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 신청인의 이름과 연락처를 적습니다.
+  - 취하할 인허가의 종류와 접수일·접수번호를 적습니다.
+  - 취하 사유를 짧게 적습니다.
+  - 날짜를 적고 서명해 접수한 기관에 냅니다.
+faq:
+  - q: 접수번호를 모르면 어떻게 하나요?
+    a: 접수 영수증이나 문자를 확인하십시오. 찾을 수 없으면 신청인 정보와 접수일로 담당 부서에 문의합니다.
+  - q: 낸 수수료는 돌려받나요?
+    a: 기관과 처리 단계에 따라 다릅니다. 환불 여부는 담당 부서에 확인하십시오.
+  - q: 다시 신청할 수 있나요?
+    a: 취하 후 다시 신청하는 것이 일반적으로 가능하지만 기관별 안내를 확인하십시오.
+related: [permit-application-poa, permit-supplement-submission, business-closure-poa, civil-petition-withdrawal]
+blocks:
+  - type: doc_title
+    text: 인허가 신청 취하서
+    spaced: false
+  - type: subtitle
+    text: 1. 신청인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [1, 1, 1, 3]
+    rows:
+      - ["성명(상호)", "", "연락처", ""]
+      - ["주소", "", "", ""]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "서울시 한빛구 새길로 12", "", ""]
+  - type: subtitle
+    text: 2. 취하할 신청 내용
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [2, 1, 2, 3]
+    rows:
+      - ["신청 종류", "", "접수일", ""]
+      - ["접수번호", "", "접수 기관", ""]
+      - ["영업장 소재지", "", "", ""]
+    sample_rows:
+      - ["", "일반음식점 영업신고", "", "2026-11-25"]
+      - ["", "2026-000123", "", "한빛구청"]
+      - ["", "서울시 한빛구 새길로 12, 1층", "", ""]
+  - type: subtitle
+    text: 3. 취하 사유
+  - type: textbox
+    hint: "취하하게 된 이유를 간단히 적으십시오."
+    height_mm: 20
+    sample_text: 임대차 계약 조건이 맞지 않아 해당 장소에서의 영업 계획을 중단하게 되어 신청을 취하합니다.
+  - type: para
+    text: 위와 같이 접수한 신청을 취하하고자 합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    4 일
+  - type: sign_line
+    label: 신청인
+    sample_names: [홍길동]
+  - type: para
+    text: 한빛구청장 귀하
+    align: left
+    size: 11
+    sample_text: 한빛구청장 귀하
+  - type: notice
+    text: 수수료 환불과 처리 절차는 기관마다 다르므로 접수한 담당 부서에 확인하십시오.

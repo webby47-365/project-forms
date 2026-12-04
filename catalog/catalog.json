@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T07:05:26+09:00",
-  "count": 591,
+  "generated_at": "2026-12-04T20:32:40+09:00",
+  "count": 596,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -36199,6 +36199,113 @@
       "seal": true
     },
     {
+      "id": "non-compete-agreement",
+      "title": "경업금지 약정서",
+      "category": "legal",
+      "subcategory": "contract",
+      "tags": [
+        "경업금지약정서",
+        "경업금지",
+        "겸업금지",
+        "전직금지",
+        "영업비밀"
+      ],
+      "summary": "퇴사자나 거래 상대방이 일정 기간·지역·업종에서 경쟁 업무를 하지 않기로 약속하는 경업금지 약정서 양식으로, 금지 범위와 기간, 대가, 위반 시 조치를 한 장에 정리합니다.",
+      "usage": "핵심 인력이 퇴사하거나 사업 일부를 넘길 때 경쟁 업무를 일정 범위에서 제한하기 위해 쓰는 약정서입니다. 금지하는 업종과 지역, 기간을 구체적으로 적고 그 대가가 있다면 함께 적습니다. 범위가 지나치게 넓으면 효력이 인정되지 않을 수 있으므로 필요한 만큼만 정하고, 중요한 계약은 전문가 검토를 받으십시오. 작성 후 양쪽이 각각 한 부씩 보관합니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 62519,
+        "docx": 38853,
+        "hwpx": 9864
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "약정 당사자의 이름과 연락처를 적습니다.",
+        "금지하는 업종과 지역, 기간을 구체적으로 적습니다.",
+        "대가와 위반 시 조치를 합의한 대로 적습니다.",
+        "날짜를 적고 양쪽이 서명해 한 부씩 보관합니다."
+      ],
+      "faq": [
+        {
+          "q": "기간은 얼마가 적당한가요?",
+          "a": "정해진 기간은 없습니다. 보호할 이익에 비해 지나치게 길면 효력이 제한될 수 있으니 필요한 만큼만 정하십시오."
+        },
+        {
+          "q": "대가를 꼭 적어야 하나요?",
+          "a": "대가가 있으면 약정의 균형을 보여 줍니다. 대가가 없다면 없다고 분명히 적어 두는 편이 낫습니다."
+        },
+        {
+          "q": "지역과 업종은 어떻게 적나요?",
+          "a": "막연한 표현보다 구체적으로 적는 것이 좋습니다. 예를 들어 시·군 단위 지역과 구체적인 업무 내용을 적습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 약정 당사자",
+          "items": [
+            "갑 (회사)",
+            "대표자",
+            "주소",
+            "을 (약정자)",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 금지 범위",
+          "items": [
+            "금지 업종",
+            "금지 지역",
+            "금지 기간",
+            "대가"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 약정 내용",
+          "items": [
+            "제1조 (목적)",
+            "제2조 (비밀 유지)",
+            "제3조 (위반 시 조치)"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "nda",
+        "resignation-letter",
+        "handover-report",
+        "settlement-agreement"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-04T20:32:11+09:00",
+      "updated_at": "2026-12-04T20:32:38+09:00",
+      "downloads": 0
+    },
+    {
       "id": "official-letter",
       "title": "공문",
       "category": "corp",
@@ -38312,6 +38419,108 @@
       "downloads": 0
     },
     {
+      "id": "permit-application-withdrawal-request",
+      "title": "인허가 신청 취하서",
+      "category": "public",
+      "subcategory": "permit",
+      "tags": [
+        "인허가취하서",
+        "신청취하",
+        "영업신고취하",
+        "허가신청철회",
+        "민원취하"
+      ],
+      "summary": "영업 허가·신고 등 인허가를 신청한 뒤 사정이 바뀌어 접수된 신청을 거두어 달라고 담당 기관에 내는 인허가 신청 취하서 양식으로, 접수번호와 취하 사유를 적습니다.",
+      "usage": "영업 허가나 신고를 접수한 뒤 장소 변경, 사업 계획 변경 등으로 절차를 계속하지 않으려 할 때 쓰는 취하서입니다. 신청인 정보와 접수일, 접수번호, 인허가 종류와 취하 사유를 적어 접수한 기관에 냅니다. 수수료 환불 여부와 이미 진행된 절차의 처리는 기관마다 다르므로 담당 부서에 확인하십시오. 이미 허가가 난 뒤의 폐업·반납은 별도 절차이므로 해당 기관 안내를 따릅니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 47717,
+        "docx": 38512,
+        "hwpx": 9461
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "신청인의 이름과 연락처를 적습니다.",
+        "취하할 인허가의 종류와 접수일·접수번호를 적습니다.",
+        "취하 사유를 짧게 적습니다.",
+        "날짜를 적고 서명해 접수한 기관에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "접수번호를 모르면 어떻게 하나요?",
+          "a": "접수 영수증이나 문자를 확인하십시오. 찾을 수 없으면 신청인 정보와 접수일로 담당 부서에 문의합니다."
+        },
+        {
+          "q": "낸 수수료는 돌려받나요?",
+          "a": "기관과 처리 단계에 따라 다릅니다. 환불 여부는 담당 부서에 확인하십시오."
+        },
+        {
+          "q": "다시 신청할 수 있나요?",
+          "a": "취하 후 다시 신청하는 것이 일반적으로 가능하지만 기관별 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 신청인",
+          "items": [
+            "성명(상호)",
+            "연락처",
+            "주소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 취하할 신청 내용",
+          "items": [
+            "신청 종류",
+            "접수일",
+            "접수번호",
+            "접수 기관",
+            "영업장 소재지"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 취하 사유",
+          "items": [],
+          "note": "취하하게 된 이유를 간단히 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "permit-application-poa",
+        "permit-supplement-submission",
+        "business-closure-poa",
+        "civil-petition-withdrawal"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-04T20:32:18+09:00",
+      "updated_at": "2026-12-04T20:32:18+09:00",
+      "downloads": 0
+    },
+    {
       "id": "permit-supplement-submission",
       "title": "인허가 보완서류 제출서",
       "category": "public",
@@ -38643,6 +38852,118 @@
         "written-pledge"
       ],
       "seal": true
+    },
+    {
+      "id": "pet-sitting-agreement",
+      "title": "반려동물 돌봄 위탁 약정서",
+      "category": "personal",
+      "subcategory": "life",
+      "tags": [
+        "반려동물돌봄",
+        "펫시터계약서",
+        "반려견위탁",
+        "펫호텔약정서",
+        "돌봄위탁"
+      ],
+      "summary": "여행·출장 중 반려동물을 지인이나 펫시터에게 맡길 때 돌봄 기간과 급여 방식, 건강 이상 시 연락 방법, 비용을 미리 정해 두는 반려동물 돌봄 위탁 약정서 양식입니다.",
+      "usage": "여행이나 출장으로 집을 비울 때 반려동물을 맡기는 경우 사전에 조건을 적어 두면 오해를 막을 수 있습니다. 동물의 이름과 종류, 맡기는 기간, 먹이와 산책 등 돌봄 방법, 응급 시 연락처와 병원, 비용을 적습니다. 동물이 아프거나 다쳤을 때 치료 범위와 비용 부담을 미리 합의해 두는 것이 중요합니다. 전문 업체와 계약할 때는 업체의 약관도 함께 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 60167,
+        "docx": 38717,
+        "hwpx": 9815
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "맡기는 사람과 돌보는 사람의 연락처를 적습니다.",
+        "동물의 이름과 종류, 먹이와 산책 방법을 적습니다.",
+        "맡기는 기간과 비용, 응급 시 병원을 적습니다.",
+        "날짜를 적고 양쪽이 서명해 한 부씩 보관합니다."
+      ],
+      "faq": [
+        {
+          "q": "동물이 아프면 어떻게 하나요?",
+          "a": "응급 연락처와 병원, 치료 비용을 누가 부담할지 미리 적어 두십시오. 연락이 닿지 않을 때의 처리 방법도 함께 정하면 좋습니다."
+        },
+        {
+          "q": "지인에게 맡길 때도 써야 하나요?",
+          "a": "꼭 필요하진 않지만 비용과 응급 상황을 정해 두면 서로 편합니다. 간단히라도 적어 두는 것을 권합니다."
+        },
+        {
+          "q": "돌봄 기간이 늘어나면요?",
+          "a": "변경 기간과 추가 비용을 서로 확인하고 특약란에 적어 두십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 당사자",
+          "items": [
+            "맡기는 사람",
+            "연락처",
+            "돌보는 사람"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 반려동물 정보",
+          "items": [
+            "이름",
+            "종류·품종",
+            "나이",
+            "성별",
+            "먹이·간식",
+            "산책 횟수"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 돌봄 조건",
+          "items": [
+            "돌봄 기간",
+            "비용",
+            "응급 병원"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 특이사항 및 합의 내용",
+          "items": [],
+          "note": "알레르기, 복용 약, 겁이 많은 상황 등 돌보는 사람이 알아야 할 사항과 치료 비용 부담 방법을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "item-loan-confirmation",
+        "pet-adoption-contract",
+        "living-cost-sharing-agreement",
+        "written-pledge"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-04T20:32:16+09:00",
+      "updated_at": "2026-12-04T20:32:16+09:00",
+      "downloads": 0
     },
     {
       "id": "petition-letter",
@@ -47159,6 +47480,115 @@
       "warnings": [],
       "created_at": "2026-10-21T10:27:46+09:00",
       "updated_at": "2026-10-21T10:27:46+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "shareholder-loan-agreement",
+      "title": "주주 대여금 약정서",
+      "category": "corp",
+      "subcategory": "startup",
+      "tags": [
+        "주주대여금",
+        "주주대여금약정서",
+        "가수금",
+        "대표자대여금",
+        "법인자금대여"
+      ],
+      "summary": "주주나 대표자가 법인에 자금을 빌려줄 때 대여 금액과 이자, 상환 방법과 만기를 정해 두는 주주 대여금 약정서 양식으로, 법인 장부 정리와 분쟁 예방에 씁니다.",
+      "usage": "창업 초기나 운영자금이 부족할 때 주주나 대표자가 법인에 돈을 빌려주는 경우가 많습니다. 구두로만 처리하면 나중에 출자금인지 대여금인지, 이자와 상환 시기가 어떻게 되는지 다툼이 생길 수 있어 약정서로 남깁니다. 대여 금액, 이자율, 만기, 상환 방법을 적고 법인의 이사회 또는 주주총회 승인 여부를 확인하십시오. 이자율과 세무 처리는 세무사와 상의하는 것이 안전합니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 62673,
+        "docx": 38860,
+        "hwpx": 9907
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "대여자(주주)와 법인의 정보를 적습니다.",
+        "대여 금액과 입금일, 이자율을 적습니다.",
+        "만기와 상환 방법을 정해 적습니다.",
+        "날짜를 적고 양쪽이 서명하거나 날인합니다."
+      ],
+      "faq": [
+        {
+          "q": "이자를 꼭 정해야 하나요?",
+          "a": "무이자로 할 수도 있지만 세무상 영향이 있을 수 있습니다. 이자 여부는 세무사에게 확인하십시오."
+        },
+        {
+          "q": "출자금과 대여금은 무엇이 다른가요?",
+          "a": "출자금은 지분이 되고 대여금은 갚아야 할 채무입니다. 어느 쪽인지 약정서에 분명히 적어 두십시오."
+        },
+        {
+          "q": "이사회 승인이 필요한가요?",
+          "a": "법인의 정관과 규모에 따라 다릅니다. 정관을 확인하고 필요하면 회의록을 함께 남기십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 당사자",
+          "items": [
+            "대여자 (주주)",
+            "연락처",
+            "주소",
+            "차용자 (법인)",
+            "대표이사"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 대여 조건",
+          "items": [
+            "대여 금액",
+            "입금일",
+            "이자율(연)",
+            "이자 지급일",
+            "만기일",
+            "상환 방법"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 약정 내용",
+          "items": [
+            "제1조 (대여)",
+            "제2조 (상환)",
+            "제3조 (기한의 이익 상실)"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "board-minutes",
+        "shareholder-register",
+        "loan-agreement",
+        "repayment-plan"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-04T20:32:14+09:00",
+      "updated_at": "2026-12-04T20:32:40+09:00",
       "downloads": 0
     },
     {
@@ -60450,6 +60880,119 @@
       "warnings": [],
       "created_at": "2026-11-09T11:33:23+09:00",
       "updated_at": "2026-11-09T11:33:23+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-lease-loan-repayment-submission",
+      "title": "주택임차차입금 원리금 상환 증빙 제출서",
+      "category": "public",
+      "subcategory": "consent",
+      "tags": [
+        "주택임차차입금",
+        "전세대출상환",
+        "연말정산공제",
+        "원리금상환증명",
+        "대출상환제출"
+      ],
+      "summary": "전세·월세 보증금을 대출로 마련한 근로자가 연말정산 때 한 해 동안 갚은 원금과 이자, 임대차 계약 정보를 정리해 회사에 내는 주택임차차입금 원리금 상환 증빙 제출서 양식입니다.",
+      "usage": "전세자금 등 임차 보증금 대출을 갚고 있는 근로자가 연말정산 공제 검토를 위해 회사에 내는 제출서입니다. 대출 기관, 대출 실행일, 임대차 계약 기간과 임대인, 올해 상환한 원금과 이자를 적고 상환 내역서를 붙입니다. 공제 가능 여부와 한도는 무주택 요건·대출 종류 등에 따라 다르므로 국세청 안내와 회사 급여 담당자 확인을 거치십시오. 간소화 자료로 조회되지 않는 항목은 이 서식에 정리해 두면 담당자가 확인하기 쉽습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 66505,
+        "docx": 38910,
+        "hwpx": 10335
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "제출자의 성명과 연락처를 적습니다.",
+        "대출 기관과 대출 실행일, 임대차 계약 정보를 적습니다.",
+        "올해 상환한 원금과 이자를 월별로 적습니다.",
+        "상환 내역서를 붙이고 서명해 담당자에게 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "이자만 낸 달도 적나요?",
+          "a": "적습니다. 원금 칸은 0으로 두고 이자 칸에 낸 금액을 적습니다. 공제 대상 범위는 국세청 안내를 확인하십시오."
+        },
+        {
+          "q": "상환 내역서는 어디서 받나요?",
+          "a": "대출을 받은 금융기관의 앱이나 창구에서 발급받을 수 있습니다. 발급 방법은 기관마다 다르니 문의하십시오."
+        },
+        {
+          "q": "모든 대출이 공제되나요?",
+          "a": "아닙니다. 대출 종류와 무주택 여부 등 요건이 있습니다. 급여 담당 부서나 국세청 안내로 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "생년월일",
+            "소속 부서",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 대출 및 임대차 정보",
+          "items": [
+            "대출 기관",
+            "대출 실행일",
+            "임대인",
+            "계약 기간",
+            "임차 주소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 올해 상환 내역",
+          "items": [
+            "월",
+            "상환일",
+            "원금",
+            "이자"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 비고",
+          "items": [],
+          "note": "첨부한 서류와 추가로 알릴 사항을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-rent-tax-credit-submission",
+        "year-end-housing-loan-submission",
+        "year-end-tax-checklist",
+        "year-end-document-receipt-ledger"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-04T20:32:08+09:00",
+      "updated_at": "2026-12-04T20:32:08+09:00",
       "downloads": 0
     },
     {
