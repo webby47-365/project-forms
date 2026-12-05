@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T13:13:46+09:00",
-  "count": 599,
+  "generated_at": "2026-12-05T14:17:35+09:00",
+  "count": 600,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -17690,6 +17690,113 @@
         "payment-order-application"
       ],
       "seal": true
+    },
+    {
+      "id": "deposit-to-rent-conversion-agreement",
+      "title": "보증금 감액·월세 증액 합의서",
+      "category": "estate",
+      "subcategory": "lease",
+      "tags": [
+        "월세전환",
+        "보증금감액",
+        "월세증액",
+        "임대차변경합의",
+        "보증금월세전환"
+      ],
+      "summary": "임대차 보증금을 줄이고 그만큼 월세를 올리기로 임대인과 임차인이 합의한 내용을 적는 보증금 감액·월세 증액 합의서 양식입니다.",
+      "usage": "계약 기간 중이나 갱신 때 보증금을 낮추고 월세를 올리는 쪽으로 조건을 바꾸기로 했을 때, 기존 계약서에 덧붙여 보관하는 합의서입니다. 계약 대상 물건, 변경 전후의 보증금과 월세, 적용 시작일, 감액된 보증금의 반환 방법을 적고 양쪽이 서명합니다. 전환 비율과 증액 한도는 관련 법령 기준을 확인하십시오. 이 서식은 합의 내용을 기록하는 틀이며 법률 판단을 대신하지 않습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 55405,
+        "docx": 38701,
+        "hwpx": 9900
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "임대인과 임차인의 성명, 연락처를 적습니다.",
+        "계약 대상 물건의 주소와 기존 계약일을 적습니다.",
+        "변경 전후의 보증금과 월세, 적용 시작일을 적습니다.",
+        "줄어드는 보증금을 돌려주는 날짜와 방법을 적습니다.",
+        "양쪽이 날짜를 적고 각자 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "줄어든 보증금은 언제 돌려받나요?",
+          "a": "합의서에 적은 반환일에 받습니다. 날짜와 계좌 방법을 구체적으로 적어 두는 편이 안전합니다."
+        },
+        {
+          "q": "월세를 얼마까지 올릴 수 있나요?",
+          "a": "전환 비율과 증액 한도는 법령 기준이 있으니 관할 기관이나 전문가에게 확인하십시오."
+        },
+        {
+          "q": "등기나 확정일자도 다시 해야 하나요?",
+          "a": "보증금이 바뀌므로 확정일자 등은 관할 주민센터나 전문가에게 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 당사자",
+          "items": [
+            "임대인",
+            "연락처",
+            "임차인"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 계약 대상 물건",
+          "items": [
+            "소재지",
+            "기존 계약일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 변경 내용",
+          "items": [
+            "변경 전",
+            "변경 후",
+            "적용 시작일",
+            "차임 지급일",
+            "보증금 반환일",
+            "반환 금액"
+          ],
+          "note": "반환 계좌, 그 밖의 합의 사항이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": true,
+      "related": [
+        "housing-lease-contract",
+        "rent-increase-notice",
+        "monthly-rent-receipt",
+        "lease-renewal-contract"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-05T14:17:30+09:00",
+      "updated_at": "2026-12-05T14:17:35+09:00",
+      "downloads": 0
     },
     {
       "id": "depreciation-schedule",

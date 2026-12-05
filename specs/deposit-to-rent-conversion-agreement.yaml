@@ -1,0 +1,91 @@
+id: deposit-to-rent-conversion-agreement
+title: 보증금 감액·월세 증액 합의서
+category: estate
+subcategory: lease
+tags: [월세전환, 보증금감액, 월세증액, 임대차변경합의, 보증금월세전환]
+summary: 임대차 보증금을 줄이고 그만큼 월세를 올리기로 임대인과 임차인이 합의한 내용을 적는 보증금 감액·월세 증액 합의서 양식입니다.
+usage: >
+  계약 기간 중이나 갱신 때 보증금을 낮추고 월세를 올리는 쪽으로 조건을 바꾸기로 했을 때, 기존 계약서에 덧붙여
+  보관하는 합의서입니다. 계약 대상 물건, 변경 전후의 보증금과 월세, 적용 시작일, 감액된 보증금의 반환 방법을
+  적고 양쪽이 서명합니다. 전환 비율과 증액 한도는 관련 법령 기준을 확인하십시오. 이 서식은 합의 내용을 기록하는
+  틀이며 법률 판단을 대신하지 않습니다.
+source: original
+featured: false
+target_pages: 1
+from_request: true
+howto:
+  - 임대인과 임차인의 성명, 연락처를 적습니다.
+  - 계약 대상 물건의 주소와 기존 계약일을 적습니다.
+  - 변경 전후의 보증금과 월세, 적용 시작일을 적습니다.
+  - 줄어드는 보증금을 돌려주는 날짜와 방법을 적습니다.
+  - 양쪽이 날짜를 적고 각자 서명합니다.
+faq:
+  - q: 줄어든 보증금은 언제 돌려받나요?
+    a: 합의서에 적은 반환일에 받습니다. 날짜와 계좌 방법을 구체적으로 적어 두는 편이 안전합니다.
+  - q: 월세를 얼마까지 올릴 수 있나요?
+    a: 전환 비율과 증액 한도는 법령 기준이 있으니 관할 기관이나 전문가에게 확인하십시오.
+  - q: 등기나 확정일자도 다시 해야 하나요?
+    a: 보증금이 바뀌므로 확정일자 등은 관할 주민센터나 전문가에게 확인하십시오.
+related: [housing-lease-contract, rent-increase-notice, monthly-rent-receipt, lease-renewal-contract]
+blocks:
+  - type: doc_title
+    text: 보증금 감액·월세 증액 합의서
+    spaced: false
+  - type: subtitle
+    text: 1. 당사자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 8
+    rows:
+      - ["임대인", "", "연락처", ""]
+      - ["임차인", "", "연락처", ""]
+    sample_rows:
+      - ["", "박민준", "", "010-1234-5678"]
+      - ["", "김서연", "", "010-9876-5432"]
+  - type: subtitle
+    text: 2. 계약 대상 물건
+  - type: grid
+    widths: [20, 80]
+    label_cols: [0]
+    row_height_mm: 8
+    rows:
+      - ["소재지", ""]
+      - ["기존 계약일", ""]
+    sample_rows:
+      - ["", "서울특별시 ○○구 ○○로 00, 101동 1001호"]
+      - ["", "2025-03-01"]
+  - type: subtitle
+    text: 3. 변경 내용
+  - type: table
+    widths: [24, 38, 38]
+    header: ["구분", "변경 전", "변경 후"]
+    empty_rows: 2
+    row_height_mm: 8
+    sample_rows:
+      - ["보증금", "50,000,000원", "40,000,000원"]
+      - ["월 차임", "500,000원", "600,000원"]
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 8
+    rows:
+      - ["적용 시작일", "", "차임 지급일", ""]
+      - ["보증금 반환일", "", "반환 금액", ""]
+    sample_rows:
+      - ["", "2026-12-15", "", "매월 25일"]
+      - ["", "2026-12-15", "", "10,000,000원"]
+  - type: textbox
+    hint: "반환 계좌, 그 밖의 합의 사항이 있으면 적으십시오."
+    height_mm: 16
+    sample_text: "위 변경 외 계약 기간과 그 밖의 조건은 기존 임대차계약서를 따른다."
+  - type: para
+    text: 위 내용을 임대인과 임차인이 합의하였음을 확인합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월    5 일
+  - type: sign_line
+    labels: ["임대인", "임차인"]
+    sample_names: [박민준, 김서연]
+  - type: notice
+    text: 전환 비율·증액 한도는 관련 법령 기준을 확인하십시오.
