@@ -3,10 +3,34 @@
 <channel>
 <title>무료서식 다운로드 — 최근 추가 서식</title>
 <link>https://freeforms.kr/</link>
-<description>회원가입 없이 내려받는 무료 문서 양식 596종. 새로 추가된 서식을 알려드립니다.</description>
+<description>회원가입 없이 내려받는 무료 문서 양식 599종. 새로 추가된 서식을 알려드립니다.</description>
 <language>ko</language>
 <atom:link href="https://freeforms.kr/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0900</lastBuildDate>
+<item>
+<title>대형폐기물 배출 신고서</title>
+<link>https://freeforms.kr/form/bulky-waste-disposal-report/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/bulky-waste-disposal-report/</guid>
+<category>공공 · 민원·신고</category>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+<description>가구·가전 등 대형 생활폐기물을 버리기 전에 품목과 수량, 배출 장소와 희망일을 정리해 관할 기관에 알리는 대형폐기물 배출 신고서 양식입니다.</description>
+</item>
+<item>
+<title>복지시설 입소자 소지품 목록 확인서</title>
+<link>https://freeforms.kr/form/welfare-facility-belongings-list/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/welfare-facility-belongings-list/</guid>
+<category>의료·복지 · 동의·신청</category>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+<description>요양원·복지시설에 입소하는 분의 의류·생활용품·보조기구 등 반입 소지품을 품목과 수량으로 적어 시설과 보호자가 함께 확인하는 소지품 목록 확인서 양식입니다.</description>
+</item>
+<item>
+<title>도서·공연·체육시설 사용분 증빙 제출서</title>
+<link>https://freeforms.kr/form/year-end-culture-sports-expense-submission/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/year-end-culture-sports-expense-submission/</guid>
+<category>공공 · 신청·동의</category>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+<description>연말정산에서 도서·공연·박물관·미술관·체육시설 이용 내역을 확인받으려는 근로자가 사용처와 금액을 정리해 회사에 내는 도서·공연·체육시설 사용분 증빙 제출서 양식입니다.</description>
+</item>
 <item>
 <title>인허가 신청 취하서</title>
 <link>https://freeforms.kr/form/permit-application-withdrawal-request/</link>
@@ -222,30 +246,6 @@
 <category>기업 · 회계·세무</category>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
 <description>연말정산을 위해 근로자가 한 해 동안 갚은 학자금대출 원리금 상환 내역과 증명서류를 회사에 제출할 때 쓰는 제출서 양식입니다.</description>
-</item>
-<item>
-<title>룸메이트 생활 규칙 합의서</title>
-<link>https://freeforms.kr/form/roommate-living-agreement/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/roommate-living-agreement/</guid>
-<category>개인 · 생활·가정</category>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
-<description>함께 사는 룸메이트와 청소·소음·비용 분담 같은 생활 규칙을 미리 정해 적어 두는 합의서 양식입니다.</description>
-</item>
-<item>
-<title>발기인 총회 의사록</title>
-<link>https://freeforms.kr/form/promoter-meeting-minutes/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/promoter-meeting-minutes/</guid>
-<category>기업 · 창업·법인</category>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
-<description>주식회사를 설립할 때 발기인이 모여 정관 승인·이사 선임 등을 결의한 내용을 기록하는 발기인 총회 의사록 양식입니다.</description>
-</item>
-<item>
-<title>소규모 공사 도급계약서</title>
-<link>https://freeforms.kr/form/construction-contract-simple/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/construction-contract-simple/</guid>
-<category>법률 · 계약</category>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
-<description>인테리어·보수 같은 소규모 공사를 맡길 때 공사 범위·대금·기간·하자 보수를 정리하는 도급계약서 양식입니다.</description>
 </item>
 </channel>
 </rss>

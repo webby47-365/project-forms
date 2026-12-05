@@ -1,0 +1,87 @@
+id: bulky-waste-disposal-report
+title: 대형폐기물 배출 신고서
+category: public
+subcategory: civil
+tags: [대형폐기물, 폐기물배출신고, 가구폐기, 폐기물스티커, 대형생활폐기물]
+summary: 가구·가전 등 대형 생활폐기물을 버리기 전에 품목과 수량, 배출 장소와 희망일을 정리해 관할 기관에 알리는 대형폐기물 배출 신고서 양식입니다.
+usage: >
+  장롱·침대·소파처럼 일반 쓰레기로 버릴 수 없는 물건을 내놓기 전에 관할 구청이나 대행업체에 알릴 내용을 정리하는 서식입니다.
+  품목과 규격, 수량, 배출 장소와 배출 희망일을 적고 수수료 납부 방식을 표시합니다.
+  신고 방법과 수수료는 지역마다 다르고 온라인·전화 접수만 받는 곳도 있으므로 관할 기관 안내를 먼저 확인하십시오.
+  공동주택은 관리사무소에 배출 위치를 미리 문의하면 수거가 수월합니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 신고인 이름과 연락처, 배출 주소를 적습니다.
+  - 버릴 품목과 규격, 수량을 한 줄씩 적습니다.
+  - 배출 장소와 희망일, 수수료 납부 방식을 표시합니다.
+  - 확인하고 서명해 관할 기관에 냅니다.
+faq:
+  - q: 수수료는 얼마인가요?
+    a: 품목과 크기에 따라 지역별로 다릅니다. 관할 기관 누리집이나 전화로 금액을 확인하십시오.
+  - q: 이 서식을 꼭 내야 하나요?
+    a: 지역마다 접수 방식이 다릅니다. 온라인이나 전화 접수가 기본인 곳이 많아, 내용을 정리해 두는 용도로 씁니다.
+  - q: 배출은 언제 해야 하나요?
+    a: 수거일과 시간은 기관이 정합니다. 접수 때 안내받은 날짜에 정해진 장소에 내놓으십시오.
+related: [illegal-dumping-report, moving-in-report, civil-petition, road-repair-request]
+blocks:
+  - type: doc_title
+    text: 대형폐기물 배출 신고서
+    spaced: false
+  - type: subtitle
+    text: 1. 신고인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [1, 1, 1, 3]
+    rows:
+      - ["성명", "", "연락처", ""]
+      - ["배출 주소", "", "", ""]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "서울시 한빛구 새길로 12, 301호", "", ""]
+  - type: subtitle
+    text: 2. 배출 품목
+  - type: table
+    widths: [10, 28, 28, 12, 22]
+    header: ["No", 품목, 규격(크기), 수량, 비고]
+    empty_rows: 6
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "3인용 소파", "가로 200cm", "1", ""]
+      - ["2", "침대 매트리스", "퀸 사이즈", "1", "프레임 별도"]
+      - ["3", "책상", "가로 120cm", "1", ""]
+  - type: subtitle
+    text: 3. 배출 방법
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [1, 1, 1, 3]
+    rows:
+      - ["배출 희망일", "", "수수료 납부", ""]
+      - ["배출 장소", "", "", ""]
+    sample_rows:
+      - ["", "2026-12-12", "", "온라인 스티커 구입"]
+      - ["", "1층 분리수거장 옆", "", ""]
+  - type: subtitle
+    text: 4. 전달 사항
+  - type: textbox
+    hint: "엘리베이터 사용 여부, 해체 여부 등 수거에 필요한 내용을 적으십시오."
+    height_mm: 14
+    sample_text: 소파는 해체하지 않은 상태이며 엘리베이터를 이용해 1층까지 내려놓을 예정입니다.
+  - type: para
+    text: 위와 같이 대형폐기물 배출을 신고합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    5 일
+  - type: sign_line
+    label: 신고인
+    sample_names: [홍길동]
+  - type: notice
+    text: 신고 방법과 수수료는 지역마다 다르므로 관할 기관 안내를 확인하십시오.

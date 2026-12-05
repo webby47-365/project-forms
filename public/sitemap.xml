@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://freeforms.kr/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority></url>
+  <url><loc>https://freeforms.kr/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
   <url><loc>https://freeforms.kr/category/corp/hr/</loc><lastmod>2026-11-19</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/corp/admin/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/corp/finance/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
@@ -9,8 +9,8 @@
   <url><loc>https://freeforms.kr/category/legal/contract/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/legal/notice/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/legal/litigation/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
-  <url><loc>https://freeforms.kr/category/public/civil/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority></url>
-  <url><loc>https://freeforms.kr/category/public/consent/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://freeforms.kr/category/public/civil/</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://freeforms.kr/category/public/consent/</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/family/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/tax/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/insurance/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
@@ -21,7 +21,7 @@
   <url><loc>https://freeforms.kr/category/personal/career/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/personal/life/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/edu/school/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
-  <url><loc>https://freeforms.kr/category/welfare/consent/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://freeforms.kr/category/welfare/consent/</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/collection/resignation/</loc><lastmod>2026-10-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeforms.kr/collection/job-hunting/</loc><lastmod>2026-09-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeforms.kr/collection/moving/</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
@@ -29,9 +29,9 @@
   <url><loc>https://freeforms.kr/collection/trading/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeforms.kr/collection/startup/</loc><lastmod>2026-11-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeforms.kr/collection/consent/</loc><lastmod>2026-09-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://freeforms.kr/collection/medical/</loc><lastmod>2026-11-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeforms.kr/collection/medical/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeforms.kr/collection/dispute/</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
-  <url><loc>https://freeforms.kr/collection/civil-affairs/</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeforms.kr/collection/civil-affairs/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeforms.kr/collection/office-admin/</loc><lastmod>2026-09-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeforms.kr/collection/school/</loc><lastmod>2026-09-30</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeforms.kr/series/certified-notice/</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
@@ -109,6 +109,7 @@
   <url><loc>https://freeforms.kr/form/budget-execution/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/budget-plan/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/building-use-change-consent/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeforms.kr/form/bulky-waste-disposal-report/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/business-card-request/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/business-closure-confirmation/</loc><lastmod>2026-10-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/business-closure-poa/</loc><lastmod>2026-10-02</lastmod><priority>0.8</priority></url>
@@ -590,6 +591,7 @@
   <url><loc>https://freeforms.kr/form/weekly-study-plan/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/welfare-benefit-agent-poa/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/welfare-facility-application/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeforms.kr/form/welfare-facility-belongings-list/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/welfare-facility-complaint-report/</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/welfare-facility-fee-payment-confirmation/</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/welfare-facility-outing-request/</loc><lastmod>2026-10-18</lastmod><priority>0.8</priority></url>
@@ -618,6 +620,7 @@
   <url><loc>https://freeforms.kr/form/year-end-child-tax-credit-confirmation/</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-correction-request/</loc><lastmod>2026-11-12</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-couple-dependent-allocation/</loc><lastmod>2026-11-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeforms.kr/form/year-end-culture-sports-expense-submission/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-deceased-dependent-notice/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-dependent-change-notice/</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-dependent-duplicate-check/</loc><lastmod>2026-11-14</lastmod><priority>0.8</priority></url>
@@ -650,9 +653,9 @@
   <url><loc>https://freeforms.kr/form/year-end-submission-extension-request/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-tax-checklist/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-withholding-rate-change-request/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://freeforms.kr/about/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://freeforms.kr/privacy/</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority></url>
-  <url><loc>https://freeforms.kr/request/</loc><lastmod>2026-12-04</lastmod><priority>0.5</priority></url>
+  <url><loc>https://freeforms.kr/about/</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://freeforms.kr/privacy/</loc><lastmod>2026-12-05</lastmod><priority>0.3</priority></url>
+  <url><loc>https://freeforms.kr/request/</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://freeforms.kr/tools/</loc><lastmod>2026-09-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeforms.kr/tools/stamp/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/tools/salary/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>

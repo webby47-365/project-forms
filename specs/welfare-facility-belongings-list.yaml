@@ -1,0 +1,74 @@
+id: welfare-facility-belongings-list
+title: 복지시설 입소자 소지품 목록 확인서
+category: welfare
+subcategory: consent
+tags: [입소자소지품, 소지품목록, 요양시설입소, 소지품확인서, 개인물품목록]
+summary: 요양원·복지시설에 입소하는 분의 의류·생활용품·보조기구 등 반입 소지품을 품목과 수량으로 적어 시설과 보호자가 함께 확인하는 소지품 목록 확인서 양식입니다.
+usage: >
+  요양원이나 복지시설에 입소할 때 가져가는 개인 물품을 시설과 보호자가 같은 목록으로 확인하기 위한 서식입니다.
+  품목, 수량, 상태와 보관 방법을 적고, 값이 나가는 물품은 비고에 따로 표시합니다.
+  입소 뒤 물품이 바뀌었는지 다툼이 생기지 않도록 입소 당일 두 사람이 함께 확인하고 서명하는 것이 좋습니다.
+  보관·분실 책임은 시설 운영 규정에 따르므로 시설 안내를 함께 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 입소자 이름과 시설명, 입소일을 적습니다.
+  - 가져온 물품을 품목과 수량, 상태로 한 줄씩 적습니다.
+  - 값이 나가는 물품은 비고에 표시합니다.
+  - 시설 담당자와 보호자가 함께 확인하고 서명합니다.
+faq:
+  - q: 나중에 물품을 더 가져오면 어떻게 하나요?
+    a: 새 서식에 추가분만 적어 다시 확인받거나, 기존 목록 아래에 날짜와 함께 덧붙여 서명합니다.
+  - q: 분실하면 시설이 보상하나요?
+    a: 시설 운영 규정에 따라 다릅니다. 입소 전에 보관과 분실 처리 기준을 시설에 확인하십시오.
+  - q: 약품도 목록에 적나요?
+    a: 복용 약은 시설의 별도 절차를 따르는 경우가 많습니다. 시설에 먼저 문의한 뒤 필요하면 적습니다.
+related: [welfare-facility-application, welfare-facility-visit-request, welfare-facility-outing-request, welfare-guardian-contact-change]
+blocks:
+  - type: doc_title
+    text: 복지시설 입소자 소지품 목록 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 입소 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["입소자 성명", "", "입소일", ""]
+      - ["시설명", "", "호실", ""]
+      - ["보호자 성명", "", "연락처", ""]
+    sample_rows:
+      - ["", "박민준", "", "2026-12-01"]
+      - ["", "한빛요양원", "", "203호"]
+      - ["", "이수현", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 반입 소지품
+  - type: table
+    widths: [10, 30, 12, 24, 24]
+    header: ["No", 품목, 수량, 상태, 비고]
+    empty_rows: 7
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "겉옷·내의류", "7벌", "이름표 부착", ""]
+      - ["2", "세면도구 세트", "1세트", "새것", ""]
+      - ["3", "보청기", "1개", "작동 양호", "고가품"]
+      - ["4", "돋보기 안경", "1개", "사용 중", ""]
+  - type: subtitle
+    text: 3. 특이사항
+  - type: textbox
+    hint: "보관 방법, 개인 보관 여부 등 시설과 합의한 내용을 적으십시오."
+    height_mm: 14
+    sample_text: 보청기는 입소자가 직접 착용하며 분실 방지를 위해 이름표를 붙였습니다.
+  - type: para
+    text: 위 소지품이 반입되었음을 확인합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    1 일
+  - type: sign_line
+    labels: ["보호자", "시설 담당자"]
+    sample_names: [이수현, 김서연]
+  - type: notice
+    text: 보관과 분실 처리 기준은 시설 운영 규정에 따르므로 입소 전에 시설에 확인하십시오.

@@ -90,7 +90,7 @@
         "blood-transfusion-consent", "vaccination-consent",
         "medical-record-request", "hospitalization-confirmation-request", "medical-bill-itemization-request", "hospital-transfer-request",
         "medical-expense-support", "long-term-care-application",
-        "care-service-application", "home-care-visit-record", "welfare-facility-visit-request", "welfare-facility-withdrawal-request", "caregiver-contract"
+        "care-service-application", "home-care-visit-record", "welfare-facility-belongings-list", "welfare-facility-visit-request", "welfare-facility-withdrawal-request", "caregiver-contract"
       ]
     },
     {
@@ -111,7 +111,7 @@
       "ids": [
         "civil-petition", "civil-petition-supplement-submission", "civil-petition-objection", "info-disclosure-request", "disclosure-objection",
         "parking-fine-objection", "traffic-violation-driver-confirmation", "administrative-objection",
-        "noise-complaint", "illegal-dumping-report", "road-repair-request", "streetlight-malfunction-report", "traffic-safety-facility-request", "street-tree-pruning-request", "illegal-structure-report",
+        "noise-complaint", "illegal-dumping-report", "bulky-waste-disposal-report", "road-repair-request", "streetlight-malfunction-report", "traffic-safety-facility-request", "street-tree-pruning-request", "illegal-structure-report",
         "moving-in-report", "seal-certificate-poa",
         "family-certificate-issuance-poa", "vehicle-registration-poa",
         "vehicle-registration-reissue-poa", "vehicle-deregistration-poa", "permit-application-poa",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T20:32:40+09:00",
-  "count": 596,
+  "generated_at": "2026-12-05T13:13:46+09:00",
+  "count": 599,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -5715,6 +5715,115 @@
       "warnings": [],
       "created_at": "2026-12-01T16:41:23+09:00",
       "updated_at": "2026-12-01T16:41:49+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "bulky-waste-disposal-report",
+      "title": "대형폐기물 배출 신고서",
+      "category": "public",
+      "subcategory": "civil",
+      "tags": [
+        "대형폐기물",
+        "폐기물배출신고",
+        "가구폐기",
+        "폐기물스티커",
+        "대형생활폐기물"
+      ],
+      "summary": "가구·가전 등 대형 생활폐기물을 버리기 전에 품목과 수량, 배출 장소와 희망일을 정리해 관할 기관에 알리는 대형폐기물 배출 신고서 양식입니다.",
+      "usage": "장롱·침대·소파처럼 일반 쓰레기로 버릴 수 없는 물건을 내놓기 전에 관할 구청이나 대행업체에 알릴 내용을 정리하는 서식입니다. 품목과 규격, 수량, 배출 장소와 배출 희망일을 적고 수수료 납부 방식을 표시합니다. 신고 방법과 수수료는 지역마다 다르고 온라인·전화 접수만 받는 곳도 있으므로 관할 기관 안내를 먼저 확인하십시오. 공동주택은 관리사무소에 배출 위치를 미리 문의하면 수거가 수월합니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 62309,
+        "docx": 38820,
+        "hwpx": 10176
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "신고인 이름과 연락처, 배출 주소를 적습니다.",
+        "버릴 품목과 규격, 수량을 한 줄씩 적습니다.",
+        "배출 장소와 희망일, 수수료 납부 방식을 표시합니다.",
+        "확인하고 서명해 관할 기관에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "수수료는 얼마인가요?",
+          "a": "품목과 크기에 따라 지역별로 다릅니다. 관할 기관 누리집이나 전화로 금액을 확인하십시오."
+        },
+        {
+          "q": "이 서식을 꼭 내야 하나요?",
+          "a": "지역마다 접수 방식이 다릅니다. 온라인이나 전화 접수가 기본인 곳이 많아, 내용을 정리해 두는 용도로 씁니다."
+        },
+        {
+          "q": "배출은 언제 해야 하나요?",
+          "a": "수거일과 시간은 기관이 정합니다. 접수 때 안내받은 날짜에 정해진 장소에 내놓으십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 신고인",
+          "items": [
+            "성명",
+            "연락처",
+            "배출 주소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 배출 품목",
+          "items": [
+            "품목",
+            "규격(크기)",
+            "수량"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 배출 방법",
+          "items": [
+            "배출 희망일",
+            "수수료 납부",
+            "배출 장소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 전달 사항",
+          "items": [],
+          "note": "엘리베이터 사용 여부, 해체 여부 등 수거에 필요한 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "illegal-dumping-report",
+        "moving-in-report",
+        "civil-petition",
+        "road-repair-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-05T13:13:42+09:00",
+      "updated_at": "2026-12-05T13:13:42+09:00",
       "downloads": 0
     },
     {
@@ -56701,6 +56810,109 @@
       "seal": true
     },
     {
+      "id": "welfare-facility-belongings-list",
+      "title": "복지시설 입소자 소지품 목록 확인서",
+      "category": "welfare",
+      "subcategory": "consent",
+      "tags": [
+        "입소자소지품",
+        "소지품목록",
+        "요양시설입소",
+        "소지품확인서",
+        "개인물품목록"
+      ],
+      "summary": "요양원·복지시설에 입소하는 분의 의류·생활용품·보조기구 등 반입 소지품을 품목과 수량으로 적어 시설과 보호자가 함께 확인하는 소지품 목록 확인서 양식입니다.",
+      "usage": "요양원이나 복지시설에 입소할 때 가져가는 개인 물품을 시설과 보호자가 같은 목록으로 확인하기 위한 서식입니다. 품목, 수량, 상태와 보관 방법을 적고, 값이 나가는 물품은 비고에 따로 표시합니다. 입소 뒤 물품이 바뀌었는지 다툼이 생기지 않도록 입소 당일 두 사람이 함께 확인하고 서명하는 것이 좋습니다. 보관·분실 책임은 시설 운영 규정에 따르므로 시설 안내를 함께 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 61804,
+        "docx": 38808,
+        "hwpx": 10217
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "입소자 이름과 시설명, 입소일을 적습니다.",
+        "가져온 물품을 품목과 수량, 상태로 한 줄씩 적습니다.",
+        "값이 나가는 물품은 비고에 표시합니다.",
+        "시설 담당자와 보호자가 함께 확인하고 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "나중에 물품을 더 가져오면 어떻게 하나요?",
+          "a": "새 서식에 추가분만 적어 다시 확인받거나, 기존 목록 아래에 날짜와 함께 덧붙여 서명합니다."
+        },
+        {
+          "q": "분실하면 시설이 보상하나요?",
+          "a": "시설 운영 규정에 따라 다릅니다. 입소 전에 보관과 분실 처리 기준을 시설에 확인하십시오."
+        },
+        {
+          "q": "약품도 목록에 적나요?",
+          "a": "복용 약은 시설의 별도 절차를 따르는 경우가 많습니다. 시설에 먼저 문의한 뒤 필요하면 적습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 입소 정보",
+          "items": [
+            "입소자 성명",
+            "입소일",
+            "시설명",
+            "호실",
+            "보호자 성명",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 반입 소지품",
+          "items": [
+            "품목",
+            "수량",
+            "상태"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 특이사항",
+          "items": [],
+          "note": "보관 방법, 개인 보관 여부 등 시설과 합의한 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "welfare-facility-application",
+        "welfare-facility-visit-request",
+        "welfare-facility-outing-request",
+        "welfare-guardian-contact-change"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-05T13:13:41+09:00",
+      "updated_at": "2026-12-05T13:13:46+09:00",
+      "downloads": 0
+    },
+    {
       "id": "welfare-facility-complaint-report",
       "title": "복지시설 이용 불편 접수서",
       "category": "welfare",
@@ -59555,6 +59767,116 @@
       "warnings": [],
       "created_at": "2026-11-18T13:08:47+09:00",
       "updated_at": "2026-11-18T13:08:47+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-culture-sports-expense-submission",
+      "title": "도서·공연·체육시설 사용분 증빙 제출서",
+      "category": "public",
+      "subcategory": "consent",
+      "tags": [
+        "도서공연사용분",
+        "체육시설이용료",
+        "문화비소득공제",
+        "연말정산증빙",
+        "사용분제출"
+      ],
+      "summary": "연말정산에서 도서·공연·박물관·미술관·체육시설 이용 내역을 확인받으려는 근로자가 사용처와 금액을 정리해 회사에 내는 도서·공연·체육시설 사용분 증빙 제출서 양식입니다.",
+      "usage": "연말정산 때 도서 구입, 공연 관람, 박물관·미술관 입장, 체육시설 이용료를 확인받으려는 근로자가 회사에 내는 제출서입니다. 사용처 구분, 사용일, 사용처 이름, 결제 수단과 금액을 적고 영수증이나 결제 내역을 붙입니다. 간소화 자료에 잡히지 않은 사용분을 정리할 때 쓰며, 공제 대상 사용처와 한도는 해마다 달라질 수 있습니다. 공제 가능 여부는 국세청 안내와 회사 급여 담당 부서에 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 67587,
+        "docx": 39163,
+        "hwpx": 10460
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "제출자의 성명과 소속, 연락처를 적습니다.",
+        "사용한 날짜와 사용처 구분을 한 줄씩 적습니다.",
+        "사용처 이름, 결제 수단, 금액을 적고 합계를 냅니다.",
+        "영수증이나 결제 내역을 붙이고 서명해 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "모든 도서 구입이 공제 대상인가요?",
+          "a": "아닙니다. 대상 사용처와 결제 수단에 요건이 있습니다. 국세청 안내와 급여 담당 부서에 확인하십시오."
+        },
+        {
+          "q": "영수증이 없으면 어떻게 하나요?",
+          "a": "카드 앱이나 사용처 앱의 결제 내역 화면을 출력해 붙입니다. 제출 방식은 회사 안내를 따릅니다."
+        },
+        {
+          "q": "가족이 쓴 금액도 적나요?",
+          "a": "대상 가족 범위는 요건이 따로 있습니다. 적기 전에 급여 담당 부서에 먼저 문의하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "소속 부서",
+            "귀속 연도",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 사용 내역",
+          "items": [
+            "사용일",
+            "사용처",
+            "결제 수단",
+            "금액",
+            "증빙"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 합계",
+          "items": [
+            "총 건수",
+            "합계 금액"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 비고",
+          "items": [],
+          "note": "첨부한 증빙의 종류와 간소화 자료에서 빠진 이유를 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-card-usage-supplement-submission",
+        "year-end-document-receipt-ledger",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-05T13:13:38+09:00",
+      "updated_at": "2026-12-05T13:13:38+09:00",
       "downloads": 0
     },
     {
