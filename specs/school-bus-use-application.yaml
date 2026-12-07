@@ -1,0 +1,85 @@
+id: school-bus-use-application
+title: 통학버스 이용 신청서
+category: edu
+subcategory: school
+tags: [통학버스신청, 스쿨버스이용, 통학차량, 학원버스신청, 등하교버스]
+summary: 학생의 승하차 장소와 이용 요일, 보호자 연락처를 적어 학교나 학원에 내는 통학버스 이용 신청서 양식입니다.
+usage: >
+  학교나 학원이 운영하는 통학버스를 새로 타거나 노선을 바꿀 때 보호자가 내는 서식입니다.
+  학생 정보와 승차·하차 장소, 이용 요일과 시간대를 적고 비상 연락처와 인계 방법을 함께 적습니다.
+  정류장과 시간표는 학기나 운영 사정에 따라 달라질 수 있으므로 운영 부서의 안내를 확인하십시오.
+  이용료는 기관 규정에 따릅니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 학생의 이름과 학년, 반을 적습니다.
+  - 승차 장소와 하차 장소, 이용 요일을 적습니다.
+  - 보호자와 비상 연락처, 인계 방법을 적습니다.
+  - 보호자가 서명해 담당 부서에 냅니다.
+faq:
+  - q: 요일마다 다른 정류장을 쓸 수 있나요?
+    a: 요일별로 다르면 요일과 정류장을 구분해 적습니다. 가능 여부는 운영 부서에 확인하십시오.
+  - q: 하차 때 보호자가 꼭 나와야 하나요?
+    a: 기관마다 인계 방식이 다릅니다. 인계 방법란에 선택 사항을 적고 운영 안내를 확인하십시오.
+  - q: 중간에 이용을 그만두려면요?
+    a: 변경이나 중지는 담당 부서에 미리 알려야 합니다. 신청 기한은 기관 안내를 따르십시오.
+related: [afterschool-program-application, student-early-leave-request, guardian-consent]
+blocks:
+  - type: doc_title
+    text: 통학버스 이용 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 학생 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["학생 성명", "", "학년·반", ""]
+      - ["학교(기관)명", "", "이용 시작일", ""]
+    sample_rows:
+      - ["", "홍하늘", "", "3학년 2반"]
+      - ["", "한빛초등학교", "", "2027-03-02"]
+  - type: subtitle
+    text: 2. 승하차 및 이용 요일
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["승차 장소", "", "승차 시간", ""]
+      - ["하차 장소", "", "하차 시간", ""]
+      - ["이용 요일", "", "이용 구분", ""]
+    sample_rows:
+      - ["", "예시아파트 정문", "", "07:40"]
+      - ["", "한빛초등학교 후문", "", "15:30"]
+      - ["", "월·화·수·목·금", "", "등교·하교"]
+  - type: subtitle
+    text: 3. 보호자 및 비상 연락처
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["보호자", "", "연락처", ""]
+      - ["비상 연락처", "", "인계 방법", ""]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "010-9876-5432", "", "보호자 직접 인계"]
+  - type: subtitle
+    text: 4. 유의 사항
+  - type: textbox
+    hint: "알레르기·건강 상태는 적지 않고, 승하차 시 알려 둘 일정 변경 사항만 적으십시오."
+    height_mm: 16
+    sample_text: 목요일은 방과후 수업으로 하교 시간이 16시 30분으로 늦어집니다.
+  - type: para
+    text: 위와 같이 통학버스 이용을 신청합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월    7 일
+  - type: sign_line
+    labels: ["보호자"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 노선과 시간표는 운영 부서의 안내를 확인하십시오.

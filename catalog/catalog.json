@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T14:17:35+09:00",
-  "count": 600,
+  "generated_at": "2026-12-07T13:10:48+09:00",
+  "count": 605,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -16952,6 +16952,115 @@
       "downloads": 0
     },
     {
+      "id": "defect-repair-demand-notice",
+      "title": "하자 보수 요구 통지서",
+      "category": "legal",
+      "subcategory": "notice",
+      "tags": [
+        "하자보수요구",
+        "하자통지",
+        "하자보수청구",
+        "공사하자",
+        "보수요구서"
+      ],
+      "summary": "공사나 제작물에서 발견된 하자의 위치·내용과 보수 요구 기한을 적어 상대방에게 보내는 하자 보수 요구 통지서 양식입니다.",
+      "usage": "인테리어, 수리, 제작 납품 후 하자를 발견했을 때 보수를 요구하는 사실을 문서로 남기는 서식입니다. 계약 내용과 하자가 발견된 일자, 하자 위치와 상태를 적고 보수를 원하는 기한을 정해 보냅니다. 사진과 계약서 사본을 함께 보관하면 나중에 경위를 설명하기 쉽습니다. 하자의 범위와 책임은 계약 내용에 따라 다르므로 서식은 요구의 틀만 제공합니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 51480,
+        "docx": 38625,
+        "hwpx": 9823
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "통지인과 상대방의 이름, 연락처를 적습니다.",
+        "계약명과 계약일, 하자를 발견한 날을 적습니다.",
+        "하자의 위치와 상태, 요구하는 보수 방법을 적습니다.",
+        "보수 기한을 정해 서명하고 발송 기록을 보관합니다."
+      ],
+      "faq": [
+        {
+          "q": "하자 사진도 같이 보내야 하나요?",
+          "a": "보내면 상태를 설명하기 쉽습니다. 첨부한 사진 수를 첨부 자료란에 적어 두십시오."
+        },
+        {
+          "q": "보수 기한은 며칠이 적당한가요?",
+          "a": "하자 정도에 따라 다릅니다. 현실적으로 가능한 기간을 적고 계약에 정한 기한이 있으면 따르십시오."
+        },
+        {
+          "q": "우편으로 보내야 하나요?",
+          "a": "받았다는 기록이 남는 방법이 좋습니다. 내용증명이나 문자·메일 기록 보관을 고려하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 당사자",
+          "items": [
+            "통지인",
+            "연락처",
+            "상대방"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 계약 및 하자 발견 내용",
+          "items": [
+            "계약명",
+            "계약일",
+            "공사 완료일",
+            "하자 발견일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 하자 내용",
+          "items": [
+            "하자 위치",
+            "하자 상태",
+            "발견일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 요구 사항",
+          "items": [],
+          "note": "요구하는 보수 방법과 보수 기한을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "certified-notice-damages",
+        "contract-performance-demand-notice",
+        "defect-warranty-deposit-refund-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-07T13:10:45+09:00",
+      "updated_at": "2026-12-07T13:10:45+09:00",
+      "downloads": 0
+    },
+    {
       "id": "defect-warranty-deposit-refund-request",
       "title": "하자보수보증금 반환 청구서",
       "category": "public",
@@ -18997,6 +19106,109 @@
       "warnings": [],
       "created_at": "2026-10-03T08:15:42+09:00",
       "updated_at": "2026-10-03T08:15:42+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "employment-insurance-retroactive-enrollment-request",
+      "title": "고용보험 소급 가입 확인 요청서",
+      "category": "public",
+      "subcategory": "insurance",
+      "tags": [
+        "고용보험소급가입",
+        "고용보험미가입",
+        "피보험자격확인",
+        "보험가입요청",
+        "근로자보험"
+      ],
+      "summary": "일을 시작한 뒤 고용보험 가입이 누락된 것을 알았을 때 근무 시작일과 근무 내용을 적어 사업주에게 가입 확인을 요청하는 요청서 양식입니다.",
+      "usage": "입사 후 보험 가입 내역을 조회했는데 고용보험이 빠져 있을 때 근로자가 사업주나 담당자에게 확인을 요청하는 서식입니다. 근무 시작일과 근무 형태, 급여 지급 내역을 적고 가입 누락 여부의 확인과 신고를 요청합니다. 가입 처리와 소급 기간은 사업장 신고와 공단 확인 절차에 따르므로 회신 내용을 문서로 보관하십시오. 서식은 요청의 틀만 제공하며 가입 가능 여부를 단정하지 않습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 53567,
+        "docx": 38638,
+        "hwpx": 9669
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "요청자의 성명과 연락처를 적습니다.",
+        "사업장 이름과 근무 시작일, 근무 형태를 적습니다.",
+        "급여를 받은 방식과 확인 요청 내용을 적습니다.",
+        "서명해 담당자에게 보내고 회신을 보관합니다."
+      ],
+      "faq": [
+        {
+          "q": "요청서를 내면 바로 가입되나요?",
+          "a": "가입 처리는 사업장 신고와 공단 확인을 거칩니다. 회신 일정과 처리 결과를 담당자에게 확인하십시오."
+        },
+        {
+          "q": "급여 자료가 없으면 어떻게 하나요?",
+          "a": "계약서, 문자, 입금 내역 등 근무 사실을 보여주는 자료를 함께 적어 두면 확인에 도움이 됩니다."
+        },
+        {
+          "q": "어디서 가입 여부를 확인하나요?",
+          "a": "공단의 가입이력 조회 서비스로 확인할 수 있습니다. 조회 방법은 공단 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 요청자 정보",
+          "items": [
+            "성명",
+            "생년월일",
+            "연락처",
+            "이메일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 근무 사업장 및 근무 내용",
+          "items": [
+            "사업장명",
+            "담당 부서",
+            "근무 시작일",
+            "근무 형태",
+            "월 급여(세전)",
+            "급여 지급 방법"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 확인 요청 내용",
+          "items": [],
+          "note": "가입 누락을 알게 된 경위와 확인을 요청하는 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "employment-insurance-history-request",
+        "social-insurance-correction-request",
+        "labor-contract-standard"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-07T13:10:41+09:00",
+      "updated_at": "2026-12-07T13:10:41+09:00",
       "downloads": 0
     },
     {
@@ -46375,6 +46587,119 @@
       "seal": true
     },
     {
+      "id": "school-bus-use-application",
+      "title": "통학버스 이용 신청서",
+      "category": "edu",
+      "subcategory": "school",
+      "tags": [
+        "통학버스신청",
+        "스쿨버스이용",
+        "통학차량",
+        "학원버스신청",
+        "등하교버스"
+      ],
+      "summary": "학생의 승하차 장소와 이용 요일, 보호자 연락처를 적어 학교나 학원에 내는 통학버스 이용 신청서 양식입니다.",
+      "usage": "학교나 학원이 운영하는 통학버스를 새로 타거나 노선을 바꿀 때 보호자가 내는 서식입니다. 학생 정보와 승차·하차 장소, 이용 요일과 시간대를 적고 비상 연락처와 인계 방법을 함께 적습니다. 정류장과 시간표는 학기나 운영 사정에 따라 달라질 수 있으므로 운영 부서의 안내를 확인하십시오. 이용료는 기관 규정에 따릅니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 57000,
+        "docx": 38664,
+        "hwpx": 9806
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "학생의 이름과 학년, 반을 적습니다.",
+        "승차 장소와 하차 장소, 이용 요일을 적습니다.",
+        "보호자와 비상 연락처, 인계 방법을 적습니다.",
+        "보호자가 서명해 담당 부서에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "요일마다 다른 정류장을 쓸 수 있나요?",
+          "a": "요일별로 다르면 요일과 정류장을 구분해 적습니다. 가능 여부는 운영 부서에 확인하십시오."
+        },
+        {
+          "q": "하차 때 보호자가 꼭 나와야 하나요?",
+          "a": "기관마다 인계 방식이 다릅니다. 인계 방법란에 선택 사항을 적고 운영 안내를 확인하십시오."
+        },
+        {
+          "q": "중간에 이용을 그만두려면요?",
+          "a": "변경이나 중지는 담당 부서에 미리 알려야 합니다. 신청 기한은 기관 안내를 따르십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 학생 정보",
+          "items": [
+            "학생 성명",
+            "학년·반",
+            "학교(기관)명",
+            "이용 시작일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 승하차 및 이용 요일",
+          "items": [
+            "승차 장소",
+            "승차 시간",
+            "하차 장소",
+            "하차 시간",
+            "이용 요일",
+            "이용 구분"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 보호자 및 비상 연락처",
+          "items": [
+            "보호자",
+            "연락처",
+            "비상 연락처",
+            "인계 방법"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 유의 사항",
+          "items": [],
+          "note": "알레르기·건강 상태는 적지 않고, 승하차 시 알려 둘 일정 변경 사항만 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "afterschool-program-application",
+        "student-early-leave-request",
+        "guardian-consent"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-07T13:10:48+09:00",
+      "updated_at": "2026-12-07T13:10:48+09:00",
+      "downloads": 0
+    },
+    {
       "id": "school-transfer-request",
       "title": "전학 신청서",
       "category": "edu",
@@ -52002,6 +52327,108 @@
         "event-plan"
       ],
       "seal": true
+    },
+    {
+      "id": "toll-fee-unpaid-objection-statement",
+      "title": "통행료 미납 이의 소명서",
+      "category": "public",
+      "subcategory": "vehicle",
+      "tags": [
+        "통행료미납",
+        "통행료이의",
+        "미납통행료소명",
+        "하이패스미납",
+        "고속도로통행료"
+      ],
+      "summary": "고속도로 통행료 미납 고지를 받았을 때 통행 일시·차량 정보와 이의 사유를 적어 도로 운영 기관에 내는 소명서 양식입니다.",
+      "usage": "미납 통행료 고지서를 받았지만 이미 납부했거나 통행 사실이 다르다고 생각될 때 사정을 설명하는 서식입니다. 고지서 번호와 통행 일시, 차량번호를 적고 이의를 제기하는 사유와 첨부 자료를 정리합니다. 납부 기한이 지나면 추가 부담이 생길 수 있으므로 고지서에 적힌 기한과 접수 방법을 먼저 확인하십시오. 소명 결과는 기관의 판단에 따르며 이 서식이 결과를 보장하지 않습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 50569,
+        "docx": 38601,
+        "hwpx": 9607
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "고지서 번호와 통행 일시, 구간을 적습니다.",
+        "차량번호와 소유자 정보를 적습니다.",
+        "이의 사유를 사실대로 짧게 적습니다.",
+        "납부 영수증 등 증빙을 붙이고 서명해 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "이미 낸 통행료인데 고지서가 왔어요?",
+          "a": "납부 내역과 영수증을 함께 적어 소명합니다. 접수 방법과 기한은 고지서의 안내를 따르십시오."
+        },
+        {
+          "q": "차량을 팔았는데 고지서가 왔어요?",
+          "a": "양도 일자와 양수인 정보를 적고 이전 증빙을 붙이면 설명에 도움이 됩니다."
+        },
+        {
+          "q": "기한이 지나면 접수가 안 되나요?",
+          "a": "기한이 지나도 문의는 가능하나 추가 부담이 생길 수 있습니다. 기관에 바로 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 소명인 및 차량 정보",
+          "items": [
+            "성명",
+            "연락처",
+            "주소",
+            "차량번호",
+            "차종"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 고지 내용",
+          "items": [
+            "고지서 번호",
+            "고지 금액",
+            "통행 일시",
+            "통행 구간"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 이의 사유",
+          "items": [],
+          "note": "이의를 제기하는 이유와 사실관계를 간단히 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "parking-fine-objection",
+        "traffic-fine-payment-proxy-confirmation",
+        "vehicle-registration-poa"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-07T13:10:43+09:00",
+      "updated_at": "2026-12-07T13:10:43+09:00",
+      "downloads": 0
     },
     {
       "id": "traffic-accident-confirmation",
@@ -63180,6 +63607,113 @@
         "employment-certificate"
       ],
       "seal": true
+    },
+    {
+      "id": "year-end-traditional-market-transit-expense-submission",
+      "title": "연말정산 전통시장·대중교통 사용액 제출서",
+      "category": "public",
+      "subcategory": "tax",
+      "tags": [
+        "연말정산전통시장",
+        "대중교통사용액",
+        "교통카드사용내역",
+        "소득공제자료",
+        "연말정산제출"
+      ],
+      "summary": "연말정산에서 전통시장과 대중교통 사용액을 소득공제 자료로 회사에 낼 때 사용처·기간·금액을 정리해 적는 제출서 양식입니다.",
+      "usage": "카드사나 교통카드 조회 서비스에서 내려받은 사용 내역을 회사에 따로 보충해 내야 할 때 쓰는 서식입니다. 신고인 정보를 적고, 전통시장과 대중교통으로 나누어 사용 기간과 금액을 적은 뒤 증빙 자료를 함께 붙입니다. 자료를 간소화 서비스에서 이미 불러왔다면 중복 제출하지 않도록 급여 담당자에게 먼저 확인하십시오. 공제 가능 여부와 한도는 국세청 안내와 회사 기준을 확인해야 합니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 59805,
+        "docx": 38741,
+        "hwpx": 9992
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "신고인의 성명과 소속, 연락처를 적습니다.",
+        "전통시장 사용 내역을 기간과 금액별로 적습니다.",
+        "대중교통 사용 내역을 카드별로 적습니다.",
+        "증빙 자료를 붙이고 서명해 급여 담당자에게 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "간소화 서비스에 나온 금액도 적나요?",
+          "a": "이미 불러온 자료와 겹치면 적지 않습니다. 빠진 사용분만 적도록 급여 담당자에게 확인하십시오."
+        },
+        {
+          "q": "현금으로 쓴 금액도 되나요?",
+          "a": "증빙이 가능한 사용분만 인정되는 것이 일반적입니다. 제출처의 증빙 기준을 확인하십시오."
+        },
+        {
+          "q": "가족이 쓴 금액도 합산하나요?",
+          "a": "공제 대상 가족의 사용분 인정 여부는 요건에 따라 다릅니다. 국세청 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 신고인",
+          "items": [
+            "성명",
+            "소속 부서",
+            "사번",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 전통시장 사용 내역",
+          "items": [
+            "사용 기간",
+            "사용처",
+            "사용 금액"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 대중교통 사용 내역",
+          "items": [
+            "카드 구분"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 증빙 자료 및 비고",
+          "items": [],
+          "note": "첨부한 증빙 종류와 간소화 자료와의 중복 여부를 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-card-usage-supplement-submission",
+        "year-end-document-receipt-ledger",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-07T13:10:38+09:00",
+      "updated_at": "2026-12-07T13:10:38+09:00",
+      "downloads": 0
     },
     {
       "id": "year-end-withholding-rate-change-request",

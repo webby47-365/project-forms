@@ -1,0 +1,79 @@
+id: year-end-traditional-market-transit-expense-submission
+title: 연말정산 전통시장·대중교통 사용액 제출서
+category: public
+subcategory: tax
+tags: [연말정산전통시장, 대중교통사용액, 교통카드사용내역, 소득공제자료, 연말정산제출]
+summary: 연말정산에서 전통시장과 대중교통 사용액을 소득공제 자료로 회사에 낼 때 사용처·기간·금액을 정리해 적는 제출서 양식입니다.
+usage: >
+  카드사나 교통카드 조회 서비스에서 내려받은 사용 내역을 회사에 따로 보충해 내야 할 때 쓰는 서식입니다.
+  신고인 정보를 적고, 전통시장과 대중교통으로 나누어 사용 기간과 금액을 적은 뒤 증빙 자료를 함께 붙입니다.
+  자료를 간소화 서비스에서 이미 불러왔다면 중복 제출하지 않도록 급여 담당자에게 먼저 확인하십시오.
+  공제 가능 여부와 한도는 국세청 안내와 회사 기준을 확인해야 합니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 신고인의 성명과 소속, 연락처를 적습니다.
+  - 전통시장 사용 내역을 기간과 금액별로 적습니다.
+  - 대중교통 사용 내역을 카드별로 적습니다.
+  - 증빙 자료를 붙이고 서명해 급여 담당자에게 냅니다.
+faq:
+  - q: 간소화 서비스에 나온 금액도 적나요?
+    a: 이미 불러온 자료와 겹치면 적지 않습니다. 빠진 사용분만 적도록 급여 담당자에게 확인하십시오.
+  - q: 현금으로 쓴 금액도 되나요?
+    a: 증빙이 가능한 사용분만 인정되는 것이 일반적입니다. 제출처의 증빙 기준을 확인하십시오.
+  - q: 가족이 쓴 금액도 합산하나요?
+    a: 공제 대상 가족의 사용분 인정 여부는 요건에 따라 다릅니다. 국세청 안내를 확인하십시오.
+related: [year-end-card-usage-supplement-submission, year-end-document-receipt-ledger, year-end-tax-checklist]
+blocks:
+  - type: doc_title
+    text: 연말정산 전통시장·대중교통 사용액 제출서
+    spaced: false
+  - type: subtitle
+    text: 1. 신고인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속 부서", ""]
+      - ["사번", "", "연락처", ""]
+    sample_rows:
+      - ["", "홍길동", "", "경영지원팀"]
+      - ["", "A-10442", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 전통시장 사용 내역
+  - type: table
+    widths: [10, 30, 30, 30]
+    header: ["No", 사용 기간, 사용처, 사용 금액]
+    empty_rows: 3
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "2026-01~2026-06", "한빛시장 상가", "420,000원"]
+      - ["2", "2026-07~2026-12", "새길시장 상가", "380,000원"]
+  - type: subtitle
+    text: 3. 대중교통 사용 내역
+  - type: table
+    widths: [10, 30, 30, 30]
+    header: ["No", 사용 기간, 카드 구분, 사용 금액]
+    empty_rows: 3
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "2026-01~2026-12", "교통카드(신용)", "960,000원"]
+  - type: subtitle
+    text: 4. 증빙 자료 및 비고
+  - type: textbox
+    hint: "첨부한 증빙 종류와 간소화 자료와의 중복 여부를 적으십시오."
+    height_mm: 18
+    sample_text: 교통카드 사용내역서 1부와 시장 영수증 사본을 첨부했습니다. 간소화 자료에는 포함되지 않은 사용분입니다.
+  - type: para
+    text: 위 내용은 사실과 다름이 없음을 확인합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    7 일
+  - type: sign_line
+    labels: ["신고인"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 공제 요건과 한도는 국세청 안내와 회사 기준을 확인하십시오.

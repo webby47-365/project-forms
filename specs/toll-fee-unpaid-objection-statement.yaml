@@ -1,0 +1,81 @@
+id: toll-fee-unpaid-objection-statement
+title: 통행료 미납 이의 소명서
+category: public
+subcategory: vehicle
+tags: [통행료미납, 통행료이의, 미납통행료소명, 하이패스미납, 고속도로통행료]
+summary: 고속도로 통행료 미납 고지를 받았을 때 통행 일시·차량 정보와 이의 사유를 적어 도로 운영 기관에 내는 소명서 양식입니다.
+usage: >
+  미납 통행료 고지서를 받았지만 이미 납부했거나 통행 사실이 다르다고 생각될 때 사정을 설명하는 서식입니다.
+  고지서 번호와 통행 일시, 차량번호를 적고 이의를 제기하는 사유와 첨부 자료를 정리합니다.
+  납부 기한이 지나면 추가 부담이 생길 수 있으므로 고지서에 적힌 기한과 접수 방법을 먼저 확인하십시오.
+  소명 결과는 기관의 판단에 따르며 이 서식이 결과를 보장하지 않습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 고지서 번호와 통행 일시, 구간을 적습니다.
+  - 차량번호와 소유자 정보를 적습니다.
+  - 이의 사유를 사실대로 짧게 적습니다.
+  - 납부 영수증 등 증빙을 붙이고 서명해 냅니다.
+faq:
+  - q: 이미 낸 통행료인데 고지서가 왔어요?
+    a: 납부 내역과 영수증을 함께 적어 소명합니다. 접수 방법과 기한은 고지서의 안내를 따르십시오.
+  - q: 차량을 팔았는데 고지서가 왔어요?
+    a: 양도 일자와 양수인 정보를 적고 이전 증빙을 붙이면 설명에 도움이 됩니다.
+  - q: 기한이 지나면 접수가 안 되나요?
+    a: 기한이 지나도 문의는 가능하나 추가 부담이 생길 수 있습니다. 기관에 바로 확인하십시오.
+related: [parking-fine-objection, traffic-fine-payment-proxy-confirmation, vehicle-registration-poa]
+blocks:
+  - type: doc_title
+    text: 통행료 미납 이의 소명서
+    spaced: false
+  - type: subtitle
+    text: 1. 소명인 및 차량 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "연락처", ""]
+      - ["주소", "", "", ""]
+      - ["차량번호", "", "차종", ""]
+    merges:
+      - [1, 1, 1, 3]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "서울시 마포구 예시로 12", "", ""]
+      - ["", "12가 3456", "", "승용차"]
+  - type: subtitle
+    text: 2. 고지 내용
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["고지서 번호", "", "고지 금액", ""]
+      - ["통행 일시", "", "통행 구간", ""]
+    sample_rows:
+      - ["", "2026-1100-0000", "", "3,200원"]
+      - ["", "2026-10-18 14:20", "", "예시IC~샘플IC"]
+  - type: subtitle
+    text: 3. 이의 사유
+  - type: textbox
+    hint: "이의를 제기하는 이유와 사실관계를 간단히 적으십시오."
+    height_mm: 28
+    sample_text: 해당 통행료는 통행일 다음 날 이미 납부했습니다. 납부 영수증을 첨부하오니 확인 후 처리해 주시기 바랍니다.
+  - type: subtitle
+    text: 4. 첨부 자료
+  - type: kv_list
+    items:
+      - "미납 고지서 사본"
+      - "납부 영수증 또는 차량 양도 증빙"
+  - type: para
+    text: 위와 같이 소명하오니 검토해 주시기 바랍니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월    7 일
+  - type: sign_line
+    labels: ["소명인"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 접수 방법과 기한은 고지서 안내를 확인하십시오.

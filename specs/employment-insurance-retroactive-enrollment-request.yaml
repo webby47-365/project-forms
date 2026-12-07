@@ -1,0 +1,79 @@
+id: employment-insurance-retroactive-enrollment-request
+title: 고용보험 소급 가입 확인 요청서
+category: public
+subcategory: insurance
+tags: [고용보험소급가입, 고용보험미가입, 피보험자격확인, 보험가입요청, 근로자보험]
+summary: 일을 시작한 뒤 고용보험 가입이 누락된 것을 알았을 때 근무 시작일과 근무 내용을 적어 사업주에게 가입 확인을 요청하는 요청서 양식입니다.
+usage: >
+  입사 후 보험 가입 내역을 조회했는데 고용보험이 빠져 있을 때 근로자가 사업주나 담당자에게 확인을 요청하는 서식입니다.
+  근무 시작일과 근무 형태, 급여 지급 내역을 적고 가입 누락 여부의 확인과 신고를 요청합니다.
+  가입 처리와 소급 기간은 사업장 신고와 공단 확인 절차에 따르므로 회신 내용을 문서로 보관하십시오.
+  서식은 요청의 틀만 제공하며 가입 가능 여부를 단정하지 않습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 요청자의 성명과 연락처를 적습니다.
+  - 사업장 이름과 근무 시작일, 근무 형태를 적습니다.
+  - 급여를 받은 방식과 확인 요청 내용을 적습니다.
+  - 서명해 담당자에게 보내고 회신을 보관합니다.
+faq:
+  - q: 요청서를 내면 바로 가입되나요?
+    a: 가입 처리는 사업장 신고와 공단 확인을 거칩니다. 회신 일정과 처리 결과를 담당자에게 확인하십시오.
+  - q: 급여 자료가 없으면 어떻게 하나요?
+    a: 계약서, 문자, 입금 내역 등 근무 사실을 보여주는 자료를 함께 적어 두면 확인에 도움이 됩니다.
+  - q: 어디서 가입 여부를 확인하나요?
+    a: 공단의 가입이력 조회 서비스로 확인할 수 있습니다. 조회 방법은 공단 안내를 확인하십시오.
+related: [employment-insurance-history-request, social-insurance-correction-request, labor-contract-standard]
+blocks:
+  - type: doc_title
+    text: 고용보험 소급 가입 확인 요청서
+    spaced: false
+  - type: subtitle
+    text: 1. 요청자 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "생년월일", ""]
+      - ["연락처", "", "이메일", ""]
+    sample_rows:
+      - ["", "홍길동", "", "1992-05-14"]
+      - ["", "010-1234-5678", "", "gildong@example.com"]
+  - type: subtitle
+    text: 2. 근무 사업장 및 근무 내용
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["사업장명", "", "담당 부서", ""]
+      - ["근무 시작일", "", "근무 형태", ""]
+      - ["월 급여(세전)", "", "급여 지급 방법", ""]
+    sample_rows:
+      - ["", "(주)한빛커머스", "", "경영지원팀"]
+      - ["", "2026-09-01", "", "주 5일 정규직"]
+      - ["", "2,800,000원", "", "계좌 이체"]
+  - type: subtitle
+    text: 3. 확인 요청 내용
+  - type: textbox
+    hint: "가입 누락을 알게 된 경위와 확인을 요청하는 내용을 적으십시오."
+    height_mm: 26
+    sample_text: 가입이력을 조회했더니 근무 시작일부터 고용보험 가입 내역이 보이지 않습니다. 가입 신고 여부를 확인해 회신해 주시기 바랍니다.
+  - type: subtitle
+    text: 4. 첨부 자료
+  - type: kv_list
+    items:
+      - "근로계약서 또는 근무 사실을 보여주는 자료 사본"
+      - "급여 입금 내역 사본"
+  - type: para
+    text: 위와 같이 고용보험 가입 확인을 요청합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월    7 일
+  - type: sign_line
+    labels: ["요청자"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 가입 처리와 소급 기간은 공단 확인 절차에 따릅니다.

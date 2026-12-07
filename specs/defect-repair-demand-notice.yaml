@@ -1,0 +1,81 @@
+id: defect-repair-demand-notice
+title: 하자 보수 요구 통지서
+category: legal
+subcategory: notice
+tags: [하자보수요구, 하자통지, 하자보수청구, 공사하자, 보수요구서]
+summary: 공사나 제작물에서 발견된 하자의 위치·내용과 보수 요구 기한을 적어 상대방에게 보내는 하자 보수 요구 통지서 양식입니다.
+usage: >
+  인테리어, 수리, 제작 납품 후 하자를 발견했을 때 보수를 요구하는 사실을 문서로 남기는 서식입니다.
+  계약 내용과 하자가 발견된 일자, 하자 위치와 상태를 적고 보수를 원하는 기한을 정해 보냅니다.
+  사진과 계약서 사본을 함께 보관하면 나중에 경위를 설명하기 쉽습니다.
+  하자의 범위와 책임은 계약 내용에 따라 다르므로 서식은 요구의 틀만 제공합니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 통지인과 상대방의 이름, 연락처를 적습니다.
+  - 계약명과 계약일, 하자를 발견한 날을 적습니다.
+  - 하자의 위치와 상태, 요구하는 보수 방법을 적습니다.
+  - 보수 기한을 정해 서명하고 발송 기록을 보관합니다.
+faq:
+  - q: 하자 사진도 같이 보내야 하나요?
+    a: 보내면 상태를 설명하기 쉽습니다. 첨부한 사진 수를 첨부 자료란에 적어 두십시오.
+  - q: 보수 기한은 며칠이 적당한가요?
+    a: 하자 정도에 따라 다릅니다. 현실적으로 가능한 기간을 적고 계약에 정한 기한이 있으면 따르십시오.
+  - q: 우편으로 보내야 하나요?
+    a: 받았다는 기록이 남는 방법이 좋습니다. 내용증명이나 문자·메일 기록 보관을 고려하십시오.
+related: [certified-notice-damages, contract-performance-demand-notice, defect-warranty-deposit-refund-request]
+blocks:
+  - type: doc_title
+    text: 하자 보수 요구 통지서
+    spaced: false
+  - type: subtitle
+    text: 1. 당사자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["통지인", "", "연락처", ""]
+      - ["상대방", "", "연락처", ""]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "(주)새길인테리어", "", "02-123-4567"]
+  - type: subtitle
+    text: 2. 계약 및 하자 발견 내용
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["계약명", "", "계약일", ""]
+      - ["공사 완료일", "", "하자 발견일", ""]
+    sample_rows:
+      - ["", "주방 인테리어 공사", "", "2026-08-10"]
+      - ["", "2026-09-05", "", "2026-11-28"]
+  - type: subtitle
+    text: 3. 하자 내용
+  - type: table
+    widths: [10, 25, 40, 25]
+    header: ["No", 하자 위치, 하자 상태, 발견일]
+    empty_rows: 3
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "싱크대 하부", "문짝 틀어짐", "2026-11-28"]
+      - ["2", "벽면 타일", "줄눈 들뜸", "2026-11-28"]
+  - type: subtitle
+    text: 4. 요구 사항
+  - type: textbox
+    hint: "요구하는 보수 방법과 보수 기한을 적으십시오."
+    height_mm: 22
+    sample_text: 위 하자를 2026년 12월 20일까지 보수해 주시기 바랍니다. 일정 협의가 필요하면 연락 바랍니다.
+  - type: para
+    text: 위와 같이 하자 보수를 요구합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월    7 일
+  - type: sign_line
+    labels: ["통지인"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 하자의 범위와 책임은 계약 내용을 확인하십시오.
