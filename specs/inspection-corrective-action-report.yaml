@@ -1,0 +1,72 @@
+id: inspection-corrective-action-report
+title: 지도·점검 지적사항 시정 결과 보고서
+category: public
+subcategory: permit
+tags: [시정결과보고서, 점검지적사항조치, 영업장점검시정, 시정조치보고, 지도점검이행]
+summary: 영업장 지도·점검에서 받은 지적사항을 고친 뒤 조치 내용과 증빙을 담당 기관에 알리는 시정 결과 보고서 양식입니다.
+usage: >
+  점검에서 시정하라는 안내를 받은 영업자가 조치를 마친 뒤 담당 기관에 내는 보고서입니다.
+  점검 일자와 안내 문서 번호, 지적 내용과 조치 내용, 조치 완료일, 증빙 자료를 표에 적습니다.
+  기한 안에 내는 것이 중요하므로 안내 문서의 시정 기한을 먼저 확인하십시오.
+  처분 여부와 후속 절차는 담당 기관이 판단하므로 이 서식에 단정적으로 적지 않습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 영업장 정보와 점검 일자, 안내 문서 번호를 적습니다.
+  - 지적 내용과 조치 내용, 완료일을 표에 적습니다.
+  - 증빙 자료를 첨부하고 종류를 표시합니다.
+  - 날짜를 적고 영업자가 서명해 기한 안에 냅니다.
+faq:
+  - q: 시정 기한을 넘기면 어떻게 되나요?
+    a: 결과는 담당 기관이 판단합니다. 기한이 지났다면 사유를 적어 먼저 문의하십시오.
+  - q: 증빙은 어떤 것을 붙이나요?
+    a: 조치 전후 사진과 계약서·영수증 사본이 흔합니다. 필요한 자료는 안내 문서를 확인하십시오.
+related: [business-self-inspection-checklist, business-facility-improvement-confirmation, hygiene-training-completion-confirmation]
+blocks:
+  - type: doc_title
+    text: 지도·점검 지적사항 시정 결과 보고서
+    spaced: false
+  - type: subtitle
+    text: 1. 영업장 및 점검 정보
+  - type: grid
+    widths: [18, 32, 18, 32]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["상호", "", "대표자", ""]
+      - ["영업장 주소", "", "", ""]
+      - ["점검 일자", "", "안내 문서 번호", ""]
+      - ["시정 기한", "", "담당 기관", ""]
+    merges:
+      - [1, 1, 1, 3]
+    sample_rows:
+      - ["", "한빛식당", "", "홍길동"]
+      - ["", "서울시 예시구 예시로 1", "", ""]
+      - ["", "2026-11-20", "", "예시구-점검-123"]
+      - ["", "2026-12-10", "", "예시구청 위생과"]
+  - type: subtitle
+    text: 2. 지적 내용 및 조치 결과
+  - type: table
+    widths: [8, 30, 36, 16, 10]
+    header: ["No", 지적 내용, 조치 내용, 완료일, 증빙]
+    empty_rows: 5
+    row_height_mm: 9
+    sample_rows:
+      - ["1", "조리대 주변 청결 미흡", "소독·청소 후 점검표 작성", "2026-12-01", "사진"]
+      - ["2", "위생 게시물 누락", "게시물 부착", "2026-12-02", "사진"]
+  - type: subtitle
+    text: 3. 첨부 증빙
+  - type: kv_list
+    items:
+      - "□ 조치 전후 사진   □ 계약서·영수증 사본   □ 기타"
+  - type: para
+    text: 위와 같이 지적사항을 시정하였음을 보고합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월    8 일
+  - type: sign_line
+    labels: ["영업자"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 처분 여부와 후속 절차는 담당 기관의 안내를 확인하십시오.

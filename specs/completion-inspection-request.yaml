@@ -1,0 +1,78 @@
+id: completion-inspection-request
+title: 준공(완료) 검사 요청서
+category: public
+subcategory: procure
+tags: [준공검사요청서, 완료검사신청, 계약이행검사, 용역완료검사, 공사준공검사]
+summary: 계약한 공사·용역을 마친 뒤 발주 기관에 준공(완료) 검사를 요청하는 요청서 양식입니다.
+usage: >
+  계약 이행을 마친 업체가 발주 기관에 검사를 요청할 때 내는 서식입니다.
+  계약명과 계약 번호, 계약 기간, 이행 완료일을 적고 첨부하는 서류를 표시합니다.
+  검사 기한과 방법은 계약서와 기관 규정에 따르므로 계약 조건을 먼저 확인하십시오.
+  검사에서 보완 요구가 나오면 보완 후 다시 요청할 수 있습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 계약명과 계약 번호, 계약 금액을 적습니다.
+  - 계약 기간과 실제 이행 완료일을 적습니다.
+  - 첨부하는 완료 서류에 표시합니다.
+  - 날짜를 적고 대표자가 서명해 발주 기관에 냅니다.
+faq:
+  - q: 이행 완료일은 어떻게 적나요?
+    a: 계약 내용을 모두 마친 날을 적습니다. 인정 기준은 계약서와 발주 기관 안내를 확인하십시오.
+  - q: 어떤 서류를 첨부해야 하나요?
+    a: 계약서 사본과 완료 사진·성과물 등이 흔합니다. 필요한 서류는 계약 조건에 따릅니다.
+related: [contract-completion-confirmation, contract-performance-deposit-refund-request, defect-warranty-deposit-refund-request]
+blocks:
+  - type: doc_title
+    text: 준공(완료) 검사 요청서
+    spaced: false
+  - type: subtitle
+    text: 1. 계약 정보
+  - type: grid
+    widths: [18, 32, 18, 32]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["계약명", "", "계약 번호", ""]
+      - ["계약 금액", "", "발주 기관", ""]
+      - ["계약 기간", "", "", ""]
+      - ["이행 완료일", "", "검사 희망일", ""]
+    merges:
+      - [2, 1, 2, 3]
+    sample_rows:
+      - ["", "예시센터 환경 개선 용역", "", "2026-계약-0001"]
+      - ["", "12,000,000원", "", "예시시청"]
+      - ["", "2026-09-01 ~ 2026-11-30", "", ""]
+      - ["", "2026-11-28", "", "2026-12-12"]
+  - type: subtitle
+    text: 2. 요청인(계약 상대자)
+  - type: grid
+    widths: [18, 32, 18, 32]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["상호", "", "대표자", ""]
+      - ["담당자", "", "연락처", ""]
+    sample_rows:
+      - ["", "(주)한빛물산", "", "홍길동"]
+      - ["", "김서연", "", "010-1234-5678"]
+  - type: subtitle
+    text: 3. 첨부 서류
+  - type: kv_list
+    items:
+      - "□ 계약서 사본   □ 이행 결과 보고서   □ 완료 사진   □ 기타"
+  - type: textbox
+    hint: "이행 내용 요약과 검사 때 참고할 사항을 적으십시오."
+    height_mm: 18
+    sample_text: 계약 범위의 전 과업을 완료하였으며 결과 보고서와 완료 사진을 첨부하여 검사를 요청합니다.
+  - type: para
+    text: 위 계약의 이행을 완료하였으므로 검사를 요청합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월    8 일
+  - type: sign_line
+    labels: ["요청인(대표자)"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 검사 기한과 방법은 계약서와 발주 기관 규정을 확인하십시오.

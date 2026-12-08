@@ -1,0 +1,89 @@
+id: year-end-donation-receipt-reissue-request
+title: 기부금 영수증 재발급 요청서
+category: corp
+subcategory: finance
+tags: [기부금영수증재발급, 연말정산기부금, 기부금단체요청, 영수증분실, 기부금증빙]
+summary: 연말정산에 쓸 기부금 영수증을 잃어버렸거나 내용이 틀렸을 때 기부 단체에 재발급·정정을 요청하는 요청서 양식입니다.
+usage: >
+  기부금 영수증을 분실했거나 기부자 정보·금액이 잘못 적혔을 때 기부 단체에 보내는 요청서입니다.
+  기부 연도와 기부 내역, 재발급 사유, 받을 방법을 적고 서명해 냅니다.
+  국세청 간소화 자료에 조회되는 기부금은 별도 영수증이 필요 없을 수 있으므로 먼저 조회해 보십시오.
+  발급 가능 여부와 서류는 단체마다 다르니 해당 단체의 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 기부 단체 이름과 기부 연도를 적습니다.
+  - 기부 일자와 금액, 기부 방법을 표에 적습니다.
+  - 재발급 사유와 받을 방법을 고릅니다.
+  - 날짜를 적고 서명해 단체에 보냅니다.
+faq:
+  - q: 간소화 자료에 없는 기부금도 되나요?
+    a: 단체가 직접 발급한 영수증으로 공제 자료를 낼 수 있는지는 회사와 단체 안내를 확인하십시오.
+  - q: 재발급에 시간이 얼마나 걸리나요?
+    a: 단체마다 처리 기간이 다릅니다. 연말정산 제출 기한 전에 여유 있게 요청하십시오.
+related: [year-end-donation-submission, year-end-simplified-data-consent, year-end-document-receipt-ledger]
+blocks:
+  - type: doc_title
+    text: 기부금 영수증 재발급 요청서
+    spaced: false
+  - type: subtitle
+    text: 1. 요청인 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "생년월일", ""]
+      - ["연락처", "", "이메일", ""]
+      - ["주소", "", "", ""]
+    merges:
+      - [2, 1, 2, 3]
+    sample_rows:
+      - ["", "홍길동", "", "1990-01-01"]
+      - ["", "010-1234-5678", "", "gildong@example.com"]
+      - ["", "서울시 예시구 예시로 1", "", ""]
+  - type: subtitle
+    text: 2. 기부 단체 및 기부 내역
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["기부 단체명", "", "기부 연도", ""]
+    sample_rows:
+      - ["", "예시나눔재단", "", "2026년"]
+  - type: table
+    widths: [24, 26, 26, 24]
+    header: ["기부 일자", "기부 금액(원)", "기부 방법", "영수증 번호"]
+    empty_rows: 4
+    row_height_mm: 8
+    sample_rows:
+      - ["2026-03-15", "100,000", "계좌이체", ""]
+      - ["2026-09-20", "200,000", "신용카드", ""]
+  - type: subtitle
+    text: 3. 요청 사유
+  - type: grid
+    widths: [20, 80]
+    label_cols: [0]
+    row_height_mm: 9
+    rows:
+      - ["요청 구분", "□ 분실 재발급   □ 기재 내용 정정   □ 추가 발급"]
+      - ["받을 방법", "□ 이메일   □ 우편   □ 직접 수령"]
+    sample_rows:
+      - ["", "☑ 분실 재발급   □ 기재 내용 정정   □ 추가 발급"]
+      - ["", "☑ 이메일   □ 우편   □ 직접 수령"]
+  - type: textbox
+    hint: "사유와 정정할 내용이 있으면 간단히 적으십시오."
+    height_mm: 16
+    sample_text: 이사 중 영수증을 분실하여 연말정산 제출용으로 재발급을 요청합니다.
+  - type: para
+    text: 위와 같이 기부금 영수증의 재발급(정정)을 요청합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월    8 일
+  - type: sign_line
+    labels: ["요청인"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 발급 가능 여부와 필요 서류는 기부 단체의 안내를 확인하십시오.

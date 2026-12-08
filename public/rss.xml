@@ -3,10 +3,50 @@
 <channel>
 <title>무료서식 다운로드 — 최근 추가 서식</title>
 <link>https://freeforms.kr/</link>
-<description>회원가입 없이 내려받는 무료 문서 양식 605종. 새로 추가된 서식을 알려드립니다.</description>
+<description>회원가입 없이 내려받는 무료 문서 양식 610종. 새로 추가된 서식을 알려드립니다.</description>
 <language>ko</language>
 <atom:link href="https://freeforms.kr/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0900</lastBuildDate>
+<item>
+<title>지도·점검 지적사항 시정 결과 보고서</title>
+<link>https://freeforms.kr/form/inspection-corrective-action-report/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/inspection-corrective-action-report/</guid>
+<category>공공 · 인허가·영업신고</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+<description>영업장 지도·점검에서 받은 지적사항을 고친 뒤 조치 내용과 증빙을 담당 기관에 알리는 시정 결과 보고서 양식입니다.</description>
+</item>
+<item>
+<title>법인 본점 이전 결의서</title>
+<link>https://freeforms.kr/form/corporate-headquarters-relocation-resolution/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/corporate-headquarters-relocation-resolution/</guid>
+<category>기업 · 창업·법인</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+<description>법인이 본점 소재지를 옮기기로 결정할 때 이전 장소와 시기, 정관 변경 여부를 기록하는 결의서 양식입니다.</description>
+</item>
+<item>
+<title>준공(완료) 검사 요청서</title>
+<link>https://freeforms.kr/form/completion-inspection-request/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/completion-inspection-request/</guid>
+<category>공공 · 조달·입찰</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+<description>계약한 공사·용역을 마친 뒤 발주 기관에 준공(완료) 검사를 요청하는 요청서 양식입니다.</description>
+</item>
+<item>
+<title>복지시설 사진·영상 촬영 및 이용 동의서</title>
+<link>https://freeforms.kr/form/welfare-facility-photo-video-consent/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/welfare-facility-photo-video-consent/</guid>
+<category>의료·복지 · 동의·신청</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+<description>복지시설이 이용자의 행사·프로그램 사진과 영상을 찍고 쓰기 전에 이용자나 보호자에게 받는 촬영·이용 동의서 양식입니다.</description>
+</item>
+<item>
+<title>기부금 영수증 재발급 요청서</title>
+<link>https://freeforms.kr/form/year-end-donation-receipt-reissue-request/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/year-end-donation-receipt-reissue-request/</guid>
+<category>기업 · 회계·세무</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+<description>연말정산에 쓸 기부금 영수증을 잃어버렸거나 내용이 틀렸을 때 기부 단체에 재발급·정정을 요청하는 요청서 양식입니다.</description>
+</item>
 <item>
 <title>통학버스 이용 신청서</title>
 <link>https://freeforms.kr/form/school-bus-use-application/</link>
@@ -206,46 +246,6 @@
 <category>공공 · 가족·주민등록</category>
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
 <description>연말정산에서 형제자매를 부양가족으로 올릴 때 관계·동거 여부·연간 소득·생계 부양 사실을 적어 회사에 내는 연말정산 형제자매 부양가족 확인서 양식입니다.</description>
-</item>
-<item>
-<title>원천징수세율 선택 변경 요청서</title>
-<link>https://freeforms.kr/form/year-end-withholding-rate-change-request/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/year-end-withholding-rate-change-request/</guid>
-<category>기업 · 회계·세무</category>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-<description>매월 급여에서 떼는 소득세 원천징수 비율을 바꾸고 싶을 때 회사에 요청하는 원천징수세율 선택 변경 요청서 양식입니다.</description>
-</item>
-<item>
-<title>연말정산 서류 제출 기한 연장 요청서</title>
-<link>https://freeforms.kr/form/year-end-submission-extension-request/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/year-end-submission-extension-request/</guid>
-<category>기업 · 회계·세무</category>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-<description>연말정산 증빙 서류를 회사 마감일까지 내지 못할 때 제출 기한 연장을 요청하는 연말정산 서류 제출 기한 연장 요청서 양식입니다.</description>
-</item>
-<item>
-<title>건강보험 피부양자 자격 상실 신고서</title>
-<link>https://freeforms.kr/form/health-insurance-dependent-loss-report/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/health-insurance-dependent-loss-report/</guid>
-<category>공공 · 4대보험·고용</category>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-<description>건강보험 피부양자 자격이 없어진 사실을 직장가입자가 정리해 신고하는 피부양자 자격 상실 신고서 양식입니다.</description>
-</item>
-<item>
-<title>임대차 계약갱신 요구 통지서</title>
-<link>https://freeforms.kr/form/lease-renewal-demand-notice/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/lease-renewal-demand-notice/</guid>
-<category>법률 · 통지·증명</category>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-<description>임차인이 임대차 계약 만료 전에 임대인에게 계약 갱신을 요구하는 뜻을 알리는 계약갱신 요구 통지서 양식입니다.</description>
-</item>
-<item>
-<title>위생교육 이수 확인서</title>
-<link>https://freeforms.kr/form/hygiene-training-completion-confirmation/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/hygiene-training-completion-confirmation/</guid>
-<category>공공 · 인허가·영업신고</category>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-<description>영업자가 위생교육을 받았음을 영업 신고·허가 제출처에 확인해 주는 위생교육 이수 확인서 양식입니다.</description>
 </item>
 </channel>
 </rss>

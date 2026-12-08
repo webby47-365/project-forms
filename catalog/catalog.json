@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T13:10:48+09:00",
-  "count": 605,
+  "generated_at": "2026-12-08T17:08:11+09:00",
+  "count": 610,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -13372,6 +13372,106 @@
       "seal": true
     },
     {
+      "id": "completion-inspection-request",
+      "title": "준공(완료) 검사 요청서",
+      "category": "public",
+      "subcategory": "procure",
+      "tags": [
+        "준공검사요청서",
+        "완료검사신청",
+        "계약이행검사",
+        "용역완료검사",
+        "공사준공검사"
+      ],
+      "summary": "계약한 공사·용역을 마친 뒤 발주 기관에 준공(완료) 검사를 요청하는 요청서 양식입니다.",
+      "usage": "계약 이행을 마친 업체가 발주 기관에 검사를 요청할 때 내는 서식입니다. 계약명과 계약 번호, 계약 기간, 이행 완료일을 적고 첨부하는 서류를 표시합니다. 검사 기한과 방법은 계약서와 기관 규정에 따르므로 계약 조건을 먼저 확인하십시오. 검사에서 보완 요구가 나오면 보완 후 다시 요청할 수 있습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 53198,
+        "docx": 38631,
+        "hwpx": 9645
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "계약명과 계약 번호, 계약 금액을 적습니다.",
+        "계약 기간과 실제 이행 완료일을 적습니다.",
+        "첨부하는 완료 서류에 표시합니다.",
+        "날짜를 적고 대표자가 서명해 발주 기관에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "이행 완료일은 어떻게 적나요?",
+          "a": "계약 내용을 모두 마친 날을 적습니다. 인정 기준은 계약서와 발주 기관 안내를 확인하십시오."
+        },
+        {
+          "q": "어떤 서류를 첨부해야 하나요?",
+          "a": "계약서 사본과 완료 사진·성과물 등이 흔합니다. 필요한 서류는 계약 조건에 따릅니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 계약 정보",
+          "items": [
+            "계약명",
+            "계약 번호",
+            "계약 금액",
+            "발주 기관",
+            "계약 기간",
+            "이행 완료일",
+            "검사 희망일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 요청인(계약 상대자)",
+          "items": [
+            "상호",
+            "대표자",
+            "담당자",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 첨부 서류",
+          "items": [],
+          "note": "이행 내용 요약과 검사 때 참고할 사항을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "contract-completion-confirmation",
+        "contract-performance-deposit-refund-request",
+        "defect-warranty-deposit-refund-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-08T17:08:05+09:00",
+      "updated_at": "2026-12-08T17:08:05+09:00",
+      "downloads": 0
+    },
+    {
       "id": "consignment-sales-settlement",
       "title": "위탁판매 정산서",
       "category": "corp",
@@ -15272,6 +15372,113 @@
         "receipt"
       ],
       "seal": true
+    },
+    {
+      "id": "corporate-headquarters-relocation-resolution",
+      "title": "법인 본점 이전 결의서",
+      "category": "corp",
+      "subcategory": "startup",
+      "tags": [
+        "본점이전결의서",
+        "법인본점이전",
+        "사업장이전결의",
+        "본점소재지변경",
+        "이사회결의서"
+      ],
+      "summary": "법인이 본점 소재지를 옮기기로 결정할 때 이전 장소와 시기, 정관 변경 여부를 기록하는 결의서 양식입니다.",
+      "usage": "법인의 본점을 다른 곳으로 옮기기로 이사회나 주주총회에서 결정한 내용을 남기는 서식입니다. 결의 일시와 장소, 현재·이전할 주소, 이전 예정일, 결의 내용을 적고 참석자가 서명합니다. 같은 지역 안인지 다른 지역인지, 정관 변경이 필요한지에 따라 결의 기관과 절차가 달라질 수 있습니다. 등기와 신고 절차는 관할 등기소와 세무서 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 53099,
+        "docx": 38608,
+        "hwpx": 9819
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "법인명과 결의 일시, 장소를 적습니다.",
+        "현재 본점 주소와 이전할 주소, 이전 예정일을 적습니다.",
+        "결의 내용과 정관 변경 여부를 적습니다.",
+        "참석자가 서명하고 결의서를 보관합니다."
+      ],
+      "faq": [
+        {
+          "q": "이사회와 주주총회 중 어디서 결의하나요?",
+          "a": "정관과 이전 지역에 따라 다릅니다. 정관을 먼저 확인하고 필요하면 전문가에게 문의하십시오."
+        },
+        {
+          "q": "이전 후 해야 할 일은 무엇인가요?",
+          "a": "등기 변경과 사업자등록 정정 등이 흔합니다. 기한과 서류는 관할 기관 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 결의 개요",
+          "items": [
+            "법인명",
+            "결의 기관",
+            "결의 일시",
+            "결의 장소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 본점 이전 내용",
+          "items": [
+            "현재 본점",
+            "이전할 본점",
+            "이전 예정일",
+            "정관 변경"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 결의 내용",
+          "items": [],
+          "note": "이전 사유와 결의 내용, 후속 절차 담당자를 적으십시오."
+        },
+        {
+          "title": "4. 참석자 서명",
+          "items": [
+            "성명",
+            "직위",
+            "서명"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": false,
+      "from_request": false,
+      "related": [
+        "shareholder-meeting-minutes",
+        "board-minutes",
+        "corporate-name-change-resolution",
+        "business-relocation-confirmation"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-08T17:08:08+09:00",
+      "updated_at": "2026-12-08T17:08:08+09:00",
+      "downloads": 0
     },
     {
       "id": "corporate-name-change-resolution",
@@ -29037,6 +29244,101 @@
         "administrative-objection"
       ],
       "seal": true
+    },
+    {
+      "id": "inspection-corrective-action-report",
+      "title": "지도·점검 지적사항 시정 결과 보고서",
+      "category": "public",
+      "subcategory": "permit",
+      "tags": [
+        "시정결과보고서",
+        "점검지적사항조치",
+        "영업장점검시정",
+        "시정조치보고",
+        "지도점검이행"
+      ],
+      "summary": "영업장 지도·점검에서 받은 지적사항을 고친 뒤 조치 내용과 증빙을 담당 기관에 알리는 시정 결과 보고서 양식입니다.",
+      "usage": "점검에서 시정하라는 안내를 받은 영업자가 조치를 마친 뒤 담당 기관에 내는 보고서입니다. 점검 일자와 안내 문서 번호, 지적 내용과 조치 내용, 조치 완료일, 증빙 자료를 표에 적습니다. 기한 안에 내는 것이 중요하므로 안내 문서의 시정 기한을 먼저 확인하십시오. 처분 여부와 후속 절차는 담당 기관이 판단하므로 이 서식에 단정적으로 적지 않습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 59873,
+        "docx": 38788,
+        "hwpx": 10034
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "영업장 정보와 점검 일자, 안내 문서 번호를 적습니다.",
+        "지적 내용과 조치 내용, 완료일을 표에 적습니다.",
+        "증빙 자료를 첨부하고 종류를 표시합니다.",
+        "날짜를 적고 영업자가 서명해 기한 안에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "시정 기한을 넘기면 어떻게 되나요?",
+          "a": "결과는 담당 기관이 판단합니다. 기한이 지났다면 사유를 적어 먼저 문의하십시오."
+        },
+        {
+          "q": "증빙은 어떤 것을 붙이나요?",
+          "a": "조치 전후 사진과 계약서·영수증 사본이 흔합니다. 필요한 자료는 안내 문서를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 영업장 및 점검 정보",
+          "items": [
+            "상호",
+            "대표자",
+            "영업장 주소",
+            "점검 일자",
+            "안내 문서 번호",
+            "시정 기한",
+            "담당 기관"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 지적 내용 및 조치 결과",
+          "items": [
+            "지적 내용",
+            "조치 내용",
+            "완료일",
+            "증빙"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "business-self-inspection-checklist",
+        "business-facility-improvement-confirmation",
+        "hygiene-training-completion-confirmation"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-08T17:08:11+09:00",
+      "updated_at": "2026-12-08T17:08:11+09:00",
+      "downloads": 0
     },
     {
       "id": "insurance-enrollment-confirmation-request",
@@ -57752,6 +58054,106 @@
       "downloads": 0
     },
     {
+      "id": "welfare-facility-photo-video-consent",
+      "title": "복지시설 사진·영상 촬영 및 이용 동의서",
+      "category": "welfare",
+      "subcategory": "consent",
+      "tags": [
+        "사진촬영동의서",
+        "영상촬영동의",
+        "복지시설초상권",
+        "활동사진이용동의",
+        "시설행사사진"
+      ],
+      "summary": "복지시설이 이용자의 행사·프로그램 사진과 영상을 찍고 쓰기 전에 이용자나 보호자에게 받는 촬영·이용 동의서 양식입니다.",
+      "usage": "복지시설에서 프로그램이나 행사 모습을 사진·영상으로 남기고 소식지나 게시판에 쓰려 할 때 쓰는 동의서입니다. 촬영 범위와 이용 목적, 이용 기간을 항목별로 고르고 이용자 또는 보호자가 서명합니다. 동의하지 않는 항목은 체크하지 않으면 되며, 동의하지 않아도 시설 이용에 불이익이 없도록 운영해야 합니다. 동의는 언제든 철회를 요청할 수 있도록 담당자 연락처를 함께 적어 둡니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 54899,
+        "docx": 38665,
+        "hwpx": 9790
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "이용자 이름과 시설명, 보호자 정보를 적습니다.",
+        "촬영과 이용에 동의하는 항목만 표시합니다.",
+        "동의 기간과 철회 연락처를 확인합니다.",
+        "날짜를 적고 이용자 또는 보호자가 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "동의하지 않으면 이용이 제한되나요?",
+          "a": "동의 여부와 시설 이용은 별개로 운영하는 것이 원칙입니다. 불이익이 있다면 시설에 문의하십시오."
+        },
+        {
+          "q": "동의한 뒤 철회할 수 있나요?",
+          "a": "담당자에게 요청하면 이후 사용을 중단하도록 안내하는 것이 일반적입니다. 이미 배포된 자료는 시설 규정을 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 이용자 및 보호자",
+          "items": [
+            "이용자 성명",
+            "시설명",
+            "보호자 성명",
+            "이용자와의 관계",
+            "보호자 연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 동의 항목 (동의하는 항목만 표시)",
+          "items": [
+            "이용 목적",
+            "이용 방법",
+            "동의"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 이용 기간 및 철회",
+          "items": [
+            "동의 기간",
+            "철회 연락처"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "welfare-facility-application",
+        "welfare-guardian-contact-change",
+        "welfare-facility-visit-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-08T17:08:01+09:00",
+      "updated_at": "2026-12-08T17:08:01+09:00",
+      "downloads": 0
+    },
+    {
       "id": "welfare-facility-visit-request",
       "title": "복지시설 면회 신청서",
       "category": "welfare",
@@ -61131,6 +61533,109 @@
       "warnings": [],
       "created_at": "2026-11-19T13:06:08+09:00",
       "updated_at": "2026-11-19T13:06:23+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-donation-receipt-reissue-request",
+      "title": "기부금 영수증 재발급 요청서",
+      "category": "corp",
+      "subcategory": "finance",
+      "tags": [
+        "기부금영수증재발급",
+        "연말정산기부금",
+        "기부금단체요청",
+        "영수증분실",
+        "기부금증빙"
+      ],
+      "summary": "연말정산에 쓸 기부금 영수증을 잃어버렸거나 내용이 틀렸을 때 기부 단체에 재발급·정정을 요청하는 요청서 양식입니다.",
+      "usage": "기부금 영수증을 분실했거나 기부자 정보·금액이 잘못 적혔을 때 기부 단체에 보내는 요청서입니다. 기부 연도와 기부 내역, 재발급 사유, 받을 방법을 적고 서명해 냅니다. 국세청 간소화 자료에 조회되는 기부금은 별도 영수증이 필요 없을 수 있으므로 먼저 조회해 보십시오. 발급 가능 여부와 서류는 단체마다 다르니 해당 단체의 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 61954,
+        "docx": 38834,
+        "hwpx": 10126
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "기부 단체 이름과 기부 연도를 적습니다.",
+        "기부 일자와 금액, 기부 방법을 표에 적습니다.",
+        "재발급 사유와 받을 방법을 고릅니다.",
+        "날짜를 적고 서명해 단체에 보냅니다."
+      ],
+      "faq": [
+        {
+          "q": "간소화 자료에 없는 기부금도 되나요?",
+          "a": "단체가 직접 발급한 영수증으로 공제 자료를 낼 수 있는지는 회사와 단체 안내를 확인하십시오."
+        },
+        {
+          "q": "재발급에 시간이 얼마나 걸리나요?",
+          "a": "단체마다 처리 기간이 다릅니다. 연말정산 제출 기한 전에 여유 있게 요청하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 요청인 정보",
+          "items": [
+            "성명",
+            "생년월일",
+            "연락처",
+            "이메일",
+            "주소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 기부 단체 및 기부 내역",
+          "items": [
+            "기부 단체명",
+            "기부 연도",
+            "기부 일자",
+            "기부 금액(원)",
+            "기부 방법",
+            "영수증 번호"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 요청 사유",
+          "items": [
+            "요청 구분",
+            "받을 방법"
+          ],
+          "note": "사유와 정정할 내용이 있으면 간단히 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-donation-submission",
+        "year-end-simplified-data-consent",
+        "year-end-document-receipt-ledger"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-08T17:07:59+09:00",
+      "updated_at": "2026-12-08T17:07:59+09:00",
       "downloads": 0
     },
     {
