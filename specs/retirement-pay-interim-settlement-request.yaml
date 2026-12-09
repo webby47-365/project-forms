@@ -1,0 +1,90 @@
+id: retirement-pay-interim-settlement-request
+title: 퇴직금 중간정산 신청서
+category: corp
+subcategory: hr
+tags: [퇴직금중간정산, 중간정산신청, 퇴직금신청, 퇴직급여, 중간정산사유]
+summary: 재직 중인 근로자가 퇴직금 중간정산을 회사에 신청할 때 사유와 정산 기준일, 증빙 서류를 적어 내는 퇴직금 중간정산 신청서 양식입니다.
+usage: >
+  재직 중에 퇴직금을 미리 정산받으려는 근로자가 회사에 제출하는 신청서입니다.
+  신청 사유, 정산 기준일, 지급받을 계좌를 적고 사유를 확인할 수 있는 서류를 붙입니다.
+  중간정산은 법에서 정한 사유에 해당해야 하고 회사의 확인 절차가 따르므로, 신청 전에 급여 담당 부서에 요건을 먼저 확인하십시오.
+  세금과 퇴직연금 처리는 회사 안내와 관할 기관 기준을 따릅니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 신청인의 성명과 소속, 입사일을 적습니다.
+  - 중간정산을 받으려는 사유를 고르고 정산 기준일을 적습니다.
+  - 사유를 확인할 서류의 이름을 적고 함께 붙입니다.
+  - 지급받을 계좌를 적고 서명해 제출합니다.
+faq:
+  - q: 원하면 언제든 중간정산을 받을 수 있나요?
+    a: 아닙니다. 법에서 정한 사유에 해당해야 합니다. 신청 전에 급여 담당 부서에 요건을 확인하십시오.
+  - q: 중간정산하면 이후 퇴직금은 어떻게 되나요?
+    a: 정산 기준일 이후 근무기간부터 다시 계산하는 것이 일반적입니다. 회사 규정과 안내를 확인하십시오.
+  - q: 어떤 서류를 붙이나요?
+    a: 사유에 따라 다릅니다. 사유를 확인할 수 있는 서류를 회사가 안내하는 대로 준비합니다.
+related: [severance-calculation, retirement-application, unused-annual-leave-pay-receipt, employment-certificate]
+blocks:
+  - type: doc_title
+    text: 퇴직금 중간정산 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 신청인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속 부서", ""]
+      - ["직위", "", "입사일", ""]
+      - ["연락처", "", "정산 기준일", ""]
+    sample_rows:
+      - ["", "홍길동", "", "영업팀"]
+      - ["", "과장", "", "2018-03-02"]
+      - ["", "010-1234-5678", "", "2026-12-31"]
+  - type: subtitle
+    text: 2. 신청 사유
+  - type: kv_list
+    items:
+      - "□ 주택 구입 또는 전세금·보증금 부담"
+      - "□ 본인 또는 부양가족의 6개월 이상 요양"
+      - "□ 그 밖에 회사와 협의한 사유 (아래에 기재)"
+  - type: textbox
+    hint: "사유의 구체적인 내용과 필요한 시기를 적으십시오."
+    height_mm: 14
+    sample_text: 전세 보증금 마련을 위해 2026년 말 기준으로 중간정산을 신청합니다.
+  - type: subtitle
+    text: 3. 첨부 서류
+  - type: table
+    widths: [10, 40, 30, 20]
+    header: ["No", 서류명, 발급처, 부수]
+    empty_rows: 2
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "임대차계약서 사본", "임대인", "1"]
+  - type: subtitle
+    text: 4. 지급 계좌
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["은행명", "", "예금주", ""]
+      - ["계좌번호", "", "", ""]
+    merges:
+      - [1, 1, 1, 3]
+    sample_rows:
+      - ["", "한빛은행", "", "홍길동"]
+      - ["", "000-000-000000", "", ""]
+  - type: para
+    text: 위와 같이 퇴직금 중간정산을 신청합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    9 일
+  - type: sign_line
+    label: 신청인
+    sample_names: [홍길동]
+  - type: notice
+    text: 중간정산은 법에서 정한 사유에 해당해야 합니다. 요건과 세금 처리는 회사 급여 담당 부서와 관할 기관 안내를 확인하십시오.

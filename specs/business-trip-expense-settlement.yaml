@@ -1,0 +1,78 @@
+id: business-trip-expense-settlement
+title: 출장비 정산서
+category: corp
+subcategory: finance
+tags: [출장비정산, 출장경비, 출장비청구, 교통비숙박비, 출장정산서]
+summary: 출장을 다녀온 직원이 교통비·숙박비·식비·일비를 일자별로 적고 사전 지급액과 비교해 차액을 정산하는 출장비 정산서 양식입니다.
+usage: >
+  출장 후 경비를 정산할 때 쓰는 서식입니다. 출장 기간과 목적지, 일자별 교통·숙박·식비·기타 금액을 적고
+  출장 전에 받은 가지급액과 비교해 추가 청구액 또는 반납액을 계산합니다.
+  영수증이나 결제 내역을 붙여 제출하며, 지급 기준과 한도는 회사 여비 규정에 따릅니다.
+  업무 결과 보고는 출장 보고서에 따로 적습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 출장자 정보와 출장 기간, 목적지를 적습니다.
+  - 날짜별로 교통비, 숙박비, 식비, 기타 금액을 적습니다.
+  - 합계에서 출장 전에 받은 가지급액을 빼 차액을 적습니다.
+  - 영수증을 붙이고 서명해 제출합니다.
+faq:
+  - q: 영수증이 없는 비용도 적나요?
+    a: 영수증이 없으면 인정 여부는 회사 규정에 따릅니다. 사유를 비고에 적고 담당 부서에 확인하십시오.
+  - q: 가지급액보다 쓴 돈이 적으면 어떻게 하나요?
+    a: 남은 금액은 반납합니다. 차액란에 반납액으로 적고 반납 방법은 회사 안내를 따릅니다.
+  - q: 정액 일비도 적어야 하나요?
+    a: 회사가 정액으로 정한 항목이라면 기준 금액을 일비란에 적습니다. 규정을 확인하십시오.
+related: [business-trip-report, business-trip-request, expense-approval, expense-evidence-explanation]
+blocks:
+  - type: doc_title
+    text: 출장비 정산서
+    spaced: true
+  - type: subtitle
+    text: 1. 출장 개요
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속 부서", ""]
+      - ["출장지", "", "출장 기간", ""]
+    sample_rows:
+      - ["", "홍길동", "", "영업팀"]
+      - ["", "부산 협력사", "", "12-02 ~ 12-03"]
+  - type: subtitle
+    text: 2. 일자별 경비
+  - type: table
+    widths: [14, 16, 16, 16, 16, 22]
+    header: [일자, 교통비, 숙박비, 식비, 일비, 기타(내용)]
+    empty_rows: 5
+    row_height_mm: 8
+    sample_rows:
+      - ["12-02", "92,000", "80,000", "25,000", "20,000", ""]
+      - ["12-03", "92,000", "", "18,000", "20,000", "주차 12,000"]
+  - type: subtitle
+    text: 3. 정산
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["경비 합계", "", "가지급액", ""]
+      - ["차액", "", "구분", ""]
+    sample_rows:
+      - ["", "359,000원", "", "300,000원"]
+      - ["", "59,000원", "", "추가 청구"]
+  - type: subtitle
+    text: 4. 비고
+  - type: textbox
+    hint: "영수증이 없는 항목의 사유나 특이사항을 적으십시오."
+    height_mm: 14
+    sample_text: 일비는 회사 정액 기준으로 적었습니다. 영수증 6장을 첨부합니다.
+  - type: date_line
+    sample_text: 2026 년   12 월    5 일
+  - type: sign_line
+    labels: ["출장자", "팀장"]
+    sample_names: [홍길동, 박민준]
+  - type: notice
+    text: 지급 기준과 한도는 회사 여비 규정에 따릅니다. 영수증 원본 제출 여부를 담당 부서에 확인하십시오.
