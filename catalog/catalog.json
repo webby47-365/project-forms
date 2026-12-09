@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T17:08:11+09:00",
-  "count": 610,
+  "generated_at": "2026-12-09T10:59:18+09:00",
+  "count": 611,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -3539,6 +3539,113 @@
         "civil-conciliation"
       ],
       "seal": true
+    },
+    {
+      "id": "appointment-certificate",
+      "title": "위촉증명서",
+      "category": "legal",
+      "subcategory": "notice",
+      "tags": [
+        "위촉증명서",
+        "위촉확인서",
+        "위촉 확인",
+        "프리랜서 증명",
+        "강사 위촉증명"
+      ],
+      "summary": "위촉 업무·위촉기간·보수를 위촉한 기관이 증명하는 위촉증명서 양식으로, 금융기관 제출용으로 쓸 수 있습니다.",
+      "usage": "기관이나 회사가 외부 강사·전문가·프리랜서에게 업무를 위촉했음을 확인해 주는 증명서입니다. 은행 대출 심사 등 제출처에서 위촉 사실과 소득 근거를 요구할 때 위촉한 기관이 발급합니다. 위촉기간과 월 보수액을 정확히 적고 기관 직인을 날인하십시오. 제출처마다 요구 항목과 첨부 서류(계약서 사본, 소득 자료 등)가 다르므로 사전에 확인하는 것이 안전합니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 50704,
+        "docx": 38614,
+        "hwpx": 9676
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "위촉받은 사람의 성명과 생년월일을 적습니다.",
+        "위촉 업무의 내용과 위촉기간을 적습니다.",
+        "월 보수액과 지급 방식을 적습니다.",
+        "제출처와 발급 용도를 적습니다.",
+        "위촉한 기관의 직인을 날인해 발급합니다."
+      ],
+      "faq": [
+        {
+          "q": "대출 제출용으로 보수액도 꼭 적어야 하나요?",
+          "a": "제출처가 소득 확인을 요구하는 경우가 많습니다. 적을 항목은 제출처 안내를 먼저 확인하십시오."
+        },
+        {
+          "q": "위촉이 끝난 뒤에도 발급받을 수 있나요?",
+          "a": "가능합니다. 위촉기간란에 종료일까지 적고 위촉 상태를 종료로 표시하면 됩니다."
+        },
+        {
+          "q": "위촉증명서만 내면 소득이 증명되나요?",
+          "a": "제출처에 따라 계약서 사본이나 소득 자료를 함께 요구할 수 있으니 제출처 기준을 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 위촉받은 사람",
+          "items": [
+            "성명",
+            "생년월일",
+            "주소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 위촉 내용",
+          "items": [
+            "위촉 업무",
+            "위촉기간",
+            "월 보수액",
+            "지급 방식",
+            "위촉 상태",
+            "발급 용도"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 위촉한 기관",
+          "items": [
+            "기관명",
+            "사업자등록번호",
+            "대표자"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": true,
+      "related": [
+        "appointment-contract",
+        "career-certificate",
+        "employment-certificate"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-09T10:59:18+09:00",
+      "updated_at": "2026-12-09T10:59:18+09:00",
+      "downloads": 0
     },
     {
       "id": "appointment-contract",
