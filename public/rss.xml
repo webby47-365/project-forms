@@ -3,10 +3,18 @@
 <channel>
 <title>무료서식 다운로드 — 최근 추가 서식</title>
 <link>https://freeforms.kr/</link>
-<description>회원가입 없이 내려받는 무료 문서 양식 617종. 새로 추가된 서식을 알려드립니다.</description>
+<description>회원가입 없이 내려받는 무료 문서 양식 618종. 새로 추가된 서식을 알려드립니다.</description>
 <language>ko</language>
 <atom:link href="https://freeforms.kr/rss.xml" rel="self" type="application/rss+xml" />
 <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0900</lastBuildDate>
+<item>
+<title>권고사직 합의서</title>
+<link>https://freeforms.kr/form/recommended-resignation-agreement/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/recommended-resignation-agreement/</guid>
+<category>기업 · 인사·노무</category>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+<description>회사의 경영상 사정으로 근로자와 사직일·퇴직금·위로금 등을 합의하고 근로관계를 종료할 때 쓰는 권고사직 합의서 양식입니다.</description>
+</item>
 <item>
 <title>회사소개서</title>
 <link>https://freeforms.kr/form/company-introduction/</link>
@@ -238,14 +246,6 @@
 <category>공공 · 조달·입찰</category>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
 <description>계약 체결 뒤 과업 범위나 수량·규격이 달라져야 할 때 변경 사항과 사유를 적어 발주처에 요청하는 계약 내용 변경 요청서 양식입니다.</description>
-</item>
-<item>
-<title>입사 포기 통보서</title>
-<link>https://freeforms.kr/form/job-offer-decline-letter/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/job-offer-decline-letter/</guid>
-<category>개인 · 취업·경력</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-<description>최종 합격 뒤 다른 사정으로 입사하지 않기로 했을 때 지원 직무와 포기 사유를 정중히 적어 채용 담당자에게 보내는 입사 포기 통보서 양식입니다.</description>
 </item>
 </channel>
 </rss>
