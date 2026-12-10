@@ -1,0 +1,78 @@
+id: year-end-marriage-tax-credit-confirmation
+title: 연말정산 혼인 세액공제 확인서
+category: corp
+subcategory: finance
+tags: [연말정산, 혼인세액공제, 혼인신고, 혼인 확인, 세액공제 확인]
+summary: 연말정산에서 혼인 세액공제를 받으려는 근로자가 혼인신고 일자와 배우자 정보를 적어 회사에 내는 혼인 세액공제 확인서 양식입니다.
+usage: >
+  혼인신고를 한 근로자가 연말정산 때 혼인 세액공제를 적용받기 위해 혼인 사실을 회사 담당 부서에 알리는 서식입니다.
+  혼인관계증명서 같은 증빙과 함께 내며, 혼인신고일과 배우자 이름·생년월일을 적습니다.
+  공제 대상 기간과 금액은 세법에 따라 정해지고 해마다 바뀔 수 있으므로 국세청 안내와 회사 담당 부서의 안내를 먼저 확인하십시오.
+  주민등록번호는 적지 않고 생년월일만 적습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 제출자의 소속과 성명, 귀속 연도를 적습니다.
+  - 혼인신고일과 배우자의 이름·생년월일을 적습니다.
+  - 이미 다른 해에 공제받은 적이 있는지 표시합니다.
+  - 혼인관계증명서를 붙여 서명하고 냅니다.
+faq:
+  - q: 혼인신고일과 결혼식 날짜 중 무엇을 적나요?
+    a: 법적 혼인 효력은 혼인신고 기준이므로 신고일을 적습니다. 공제 적용 기준은 국세청 안내를 확인하십시오.
+  - q: 부부가 모두 근로자면 각자 내나요?
+    a: 각자 자신의 회사에 내는 방식이 일반적입니다. 공제 적용 방식은 세법과 회사 안내를 확인하십시오.
+  - q: 증빙은 무엇을 붙이나요?
+    a: 혼인관계증명서를 요구하는 경우가 많습니다. 발급 범위는 회사 담당 부서 안내를 따르십시오.
+related: [year-end-tax-checklist, year-end-document-receipt-ledger, year-end-dependent-change-notice, year-end-spouse-income-confirmation]
+blocks:
+  - type: doc_title
+    text: 연말정산 혼인 세액공제 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 제출자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속", ""]
+      - ["직위", "", "귀속 연도", ""]
+      - ["연락처", "", "제출일", ""]
+    sample_rows:
+      - ["", "홍길동", "", "(주)한빛커머스 영업팀"]
+      - ["", "대리", "", "2026년"]
+      - ["", "010-1234-5678", "", "2026-11-12"]
+  - type: subtitle
+    text: 2. 혼인 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["혼인신고일", "", "배우자 성명", ""]
+      - ["배우자 생년월일", "", "배우자 직업", ""]
+    sample_rows:
+      - ["", "2026-05-20", "", "김서연"]
+      - ["", "1996-03-14", "", "회사원"]
+  - type: subtitle
+    text: 3. 공제 이력 확인
+  - type: kv_list
+    items:
+      - "□ 이번 혼인으로 이전에 혼인 세액공제를 받은 적이 없습니다."
+      - "□ 이전에 받은 적이 있습니다. (받은 연도:            )"
+      - "□ 배우자도 근로자이며 자신의 회사에 별도로 제출합니다."
+  - type: textbox
+    hint: "재혼·해외 혼인신고 등 담당 부서가 알아야 할 내용이 있으면 적으십시오."
+    height_mm: 18
+    sample_text: "해당 사항 없습니다. 혼인관계증명서 1부를 첨부합니다."
+  - type: para
+    text: 위 내용이 사실과 다름이 없음을 확인합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   11 월   12 일
+  - type: sign_line
+    labels: ["제출자"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 공제 가능 여부와 대상 기간은 세법과 국세청·회사 안내를 확인하십시오.

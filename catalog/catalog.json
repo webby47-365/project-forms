@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T14:30:41+09:00",
-  "count": 618,
+  "generated_at": "2026-12-10T20:14:06+09:00",
+  "count": 621,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -29686,6 +29686,114 @@
       "downloads": 0
     },
     {
+      "id": "insurance-coverage-exclusion-confirmation",
+      "title": "4대보험 적용 제외 사유 확인서",
+      "category": "public",
+      "subcategory": "insurance",
+      "tags": [
+        "4대보험",
+        "적용제외",
+        "가입제외",
+        "제외사유",
+        "단시간근로"
+      ],
+      "summary": "근로자가 4대보험 가입 대상에서 제외되는 사유를 사업주와 함께 확인해 기록해 두는 적용 제외 사유 확인서 양식입니다.",
+      "usage": "단시간 근로, 다른 사업장 가입, 연령 등으로 일부 보험의 적용이 제외되는 근로자에 대해 사업장이 사유를 남겨 두는 서식입니다. 근로 형태와 소정근로시간, 제외하려는 보험과 사유를 표시하고 근로자와 사업주가 함께 확인합니다. 적용 제외 여부는 법령과 공단 기준에 따라 정해지며 근로자의 동의만으로 정할 수 없으므로 관할 공단에 먼저 확인하십시오. 주민등록번호는 적지 않고 생년월일만 적습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 57981,
+        "docx": 38777,
+        "hwpx": 10040
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "사업장명과 근로자 이름, 입사일을 적습니다.",
+        "근로 형태와 주당 소정근로시간을 적습니다.",
+        "제외하려는 보험과 해당하는 사유에 표시합니다.",
+        "공단에 확인한 내용을 적고 두 사람이 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "근로자가 원하면 가입에서 빼도 되나요?",
+          "a": "가입 여부는 법령 기준으로 정해지며 합의만으로 정할 수 없습니다. 관할 공단에 먼저 확인하십시오."
+        },
+        {
+          "q": "이 서류를 공단에 제출하나요?",
+          "a": "이 서식은 사업장이 사유를 보관하는 용도입니다. 제출 여부와 방식은 공단 안내를 따르십시오."
+        },
+        {
+          "q": "근무 시간이 늘면 어떻게 하나요?",
+          "a": "근로 조건이 바뀌면 적용 여부도 달라질 수 있으니 사유를 다시 확인해 새로 작성합니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 사업장·근로자 정보",
+          "items": [
+            "사업장명",
+            "사업주",
+            "근로자 성명",
+            "생년월일",
+            "입사일",
+            "직무"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 근로 형태",
+          "items": [
+            "근로 형태",
+            "주당 근로시간",
+            "근로계약 기간",
+            "다른 사업장 가입"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 제외 대상 보험과 사유",
+          "items": [
+            "보험 종류",
+            "제외 사유",
+            "확인"
+          ],
+          "note": "공단에 확인한 날짜와 안내 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "insurance-enrollment-confirmation-request",
+        "social-insurance-correction-request",
+        "employment-insurance-retroactive-enrollment-request",
+        "labor-contract-standard"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-10T20:13:57+09:00",
+      "updated_at": "2026-12-10T20:14:06+09:00",
+      "downloads": 0
+    },
+    {
       "id": "insurance-enrollment-confirmation-request",
       "title": "4대보험 가입 확인 요청서",
       "category": "public",
@@ -44044,6 +44152,111 @@
       "warnings": [],
       "created_at": "2026-12-10T14:30:06+09:00",
       "updated_at": "2026-12-10T14:30:41+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "recruitment-document-return-request",
+      "title": "채용 서류 반환 청구서",
+      "category": "personal",
+      "subcategory": "career",
+      "tags": [
+        "채용서류 반환",
+        "서류 반환",
+        "입사지원서류",
+        "반환 청구",
+        "채용절차"
+      ],
+      "summary": "입사 지원 때 낸 서류를 채용 결과 확정 뒤 돌려받고자 할 때 채용 담당자에게 보내는 채용 서류 반환 청구서 양식입니다.",
+      "usage": "입사 지원 때 제출한 서류의 반환을 요청하는 서식입니다. 지원한 회사와 공고명, 접수일, 돌려받을 서류 목록을 적고 받을 방법을 표시합니다. 반환을 청구할 수 있는 시기와 대상 서류는 채용절차 관련 법령에 정해져 있으므로 채용 결과 안내를 받은 뒤 기간을 확인해서 보내십시오. 제출 서류에 개인정보가 있으니 받을 주소는 정확히 적습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 58299,
+        "docx": 38736,
+        "hwpx": 9946
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "지원 회사와 공고명, 지원 직무, 접수일을 적습니다.",
+        "돌려받을 서류를 표에 한 줄씩 적습니다.",
+        "받을 방법과 주소 또는 이메일을 적습니다.",
+        "청구일을 적고 서명해 채용 담당자에게 보냅니다."
+      ],
+      "faq": [
+        {
+          "q": "언제까지 반환을 청구할 수 있나요?",
+          "a": "청구할 수 있는 기간은 채용절차 관련 법령에 정해져 있습니다. 결과 안내를 받은 뒤 최신 기준을 확인하십시오."
+        },
+        {
+          "q": "모든 서류를 돌려받을 수 있나요?",
+          "a": "지원자가 직접 낸 서류가 대상이 되는 것이 일반적입니다. 회사가 직접 만든 자료는 제외될 수 있습니다."
+        },
+        {
+          "q": "반환 비용은 누가 내나요?",
+          "a": "비용 부담은 법령과 회사 안내에 따라 달라질 수 있으니 채용 담당자에게 먼저 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 지원 정보",
+          "items": [
+            "지원 회사",
+            "공고명",
+            "지원 직무",
+            "접수일",
+            "청구인",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 반환 청구 서류",
+          "items": [
+            "서류명",
+            "제출 형태",
+            "수량"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 받을 방법",
+          "items": [
+            "받을 곳"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "job-application-withdrawal-notice",
+        "job-offer-decline-letter",
+        "reference-check-consent",
+        "career-certificate-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-10T20:13:59+09:00",
+      "updated_at": "2026-12-10T20:13:59+09:00",
       "downloads": 0
     },
     {
@@ -63239,6 +63452,110 @@
       "warnings": [],
       "created_at": "2026-12-04T20:32:08+09:00",
       "updated_at": "2026-12-04T20:32:08+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-marriage-tax-credit-confirmation",
+      "title": "연말정산 혼인 세액공제 확인서",
+      "category": "corp",
+      "subcategory": "finance",
+      "tags": [
+        "연말정산",
+        "혼인세액공제",
+        "혼인신고",
+        "혼인 확인",
+        "세액공제 확인"
+      ],
+      "summary": "연말정산에서 혼인 세액공제를 받으려는 근로자가 혼인신고 일자와 배우자 정보를 적어 회사에 내는 혼인 세액공제 확인서 양식입니다.",
+      "usage": "혼인신고를 한 근로자가 연말정산 때 혼인 세액공제를 적용받기 위해 혼인 사실을 회사 담당 부서에 알리는 서식입니다. 혼인관계증명서 같은 증빙과 함께 내며, 혼인신고일과 배우자 이름·생년월일을 적습니다. 공제 대상 기간과 금액은 세법에 따라 정해지고 해마다 바뀔 수 있으므로 국세청 안내와 회사 담당 부서의 안내를 먼저 확인하십시오. 주민등록번호는 적지 않고 생년월일만 적습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 55338,
+        "docx": 38675,
+        "hwpx": 9714
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "제출자의 소속과 성명, 귀속 연도를 적습니다.",
+        "혼인신고일과 배우자의 이름·생년월일을 적습니다.",
+        "이미 다른 해에 공제받은 적이 있는지 표시합니다.",
+        "혼인관계증명서를 붙여 서명하고 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "혼인신고일과 결혼식 날짜 중 무엇을 적나요?",
+          "a": "법적 혼인 효력은 혼인신고 기준이므로 신고일을 적습니다. 공제 적용 기준은 국세청 안내를 확인하십시오."
+        },
+        {
+          "q": "부부가 모두 근로자면 각자 내나요?",
+          "a": "각자 자신의 회사에 내는 방식이 일반적입니다. 공제 적용 방식은 세법과 회사 안내를 확인하십시오."
+        },
+        {
+          "q": "증빙은 무엇을 붙이나요?",
+          "a": "혼인관계증명서를 요구하는 경우가 많습니다. 발급 범위는 회사 담당 부서 안내를 따르십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "소속",
+            "직위",
+            "귀속 연도",
+            "연락처",
+            "제출일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 혼인 정보",
+          "items": [
+            "혼인신고일",
+            "배우자 성명",
+            "배우자 생년월일",
+            "배우자 직업"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 공제 이력 확인",
+          "items": [],
+          "note": "재혼·해외 혼인신고 등 담당 부서가 알아야 할 내용이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-tax-checklist",
+        "year-end-document-receipt-ledger",
+        "year-end-dependent-change-notice",
+        "year-end-spouse-income-confirmation"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-10T20:13:53+09:00",
+      "updated_at": "2026-12-10T20:13:53+09:00",
       "downloads": 0
     },
     {

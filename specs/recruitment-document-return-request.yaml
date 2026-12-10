@@ -1,0 +1,78 @@
+id: recruitment-document-return-request
+title: 채용 서류 반환 청구서
+category: personal
+subcategory: career
+tags: [채용서류 반환, 서류 반환, 입사지원서류, 반환 청구, 채용절차]
+summary: 입사 지원 때 낸 서류를 채용 결과 확정 뒤 돌려받고자 할 때 채용 담당자에게 보내는 채용 서류 반환 청구서 양식입니다.
+usage: >
+  입사 지원 때 제출한 서류의 반환을 요청하는 서식입니다. 지원한 회사와 공고명, 접수일, 돌려받을 서류 목록을 적고
+  받을 방법을 표시합니다. 반환을 청구할 수 있는 시기와 대상 서류는 채용절차 관련 법령에 정해져 있으므로
+  채용 결과 안내를 받은 뒤 기간을 확인해서 보내십시오. 제출 서류에 개인정보가 있으니 받을 주소는 정확히 적습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 지원 회사와 공고명, 지원 직무, 접수일을 적습니다.
+  - 돌려받을 서류를 표에 한 줄씩 적습니다.
+  - 받을 방법과 주소 또는 이메일을 적습니다.
+  - 청구일을 적고 서명해 채용 담당자에게 보냅니다.
+faq:
+  - q: 언제까지 반환을 청구할 수 있나요?
+    a: 청구할 수 있는 기간은 채용절차 관련 법령에 정해져 있습니다. 결과 안내를 받은 뒤 최신 기준을 확인하십시오.
+  - q: 모든 서류를 돌려받을 수 있나요?
+    a: 지원자가 직접 낸 서류가 대상이 되는 것이 일반적입니다. 회사가 직접 만든 자료는 제외될 수 있습니다.
+  - q: 반환 비용은 누가 내나요?
+    a: 비용 부담은 법령과 회사 안내에 따라 달라질 수 있으니 채용 담당자에게 먼저 확인하십시오.
+related: [job-application-withdrawal-notice, job-offer-decline-letter, reference-check-consent, career-certificate-request]
+blocks:
+  - type: doc_title
+    text: 채용 서류 반환 청구서
+    spaced: false
+  - type: subtitle
+    text: 1. 지원 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["지원 회사", "", "공고명", ""]
+      - ["지원 직무", "", "접수일", ""]
+      - ["청구인", "", "연락처", ""]
+    sample_rows:
+      - ["", "(주)한빛커머스", "", "2026 하반기 신입 공채"]
+      - ["", "마케팅 기획", "", "2026-10-15"]
+      - ["", "이수현", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 반환 청구 서류
+  - type: table
+    widths: [8, 42, 30, 20]
+    header: ["No", 서류명, 제출 형태, 수량]
+    empty_rows: 5
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "포트폴리오", "인쇄본", "1부"]
+      - ["2", "졸업증명서", "원본", "1부"]
+      - ["3", "자격증 사본", "사본", "2부"]
+  - type: subtitle
+    text: 3. 받을 방법
+  - type: kv_list
+    items:
+      - "□ 우편 수령    □ 이메일 수령    □ 직접 방문 수령"
+  - type: grid
+    widths: [16, 84]
+    label_cols: [0]
+    row_height_mm: 9
+    rows:
+      - ["받을 곳", ""]
+    sample_rows:
+      - ["", "서울시 마포구 예시로 12, 301호 / seohyun@example.com"]
+  - type: para
+    text: 위와 같이 제출한 채용 서류의 반환을 청구하오니 처리해 주시기 바랍니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   11 월   20 일
+  - type: sign_line
+    label: 청구인
+    sample_names: [이수현]
+  - type: notice
+    text: 반환 청구 기간과 대상은 관련 법령을 확인하고 채용 담당자 안내를 따르십시오.

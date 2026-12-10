@@ -3,10 +3,34 @@
 <channel>
 <title>무료서식 다운로드 — 최근 추가 서식</title>
 <link>https://freeforms.kr/</link>
-<description>회원가입 없이 내려받는 무료 문서 양식 618종. 새로 추가된 서식을 알려드립니다.</description>
+<description>회원가입 없이 내려받는 무료 문서 양식 621종. 새로 추가된 서식을 알려드립니다.</description>
 <language>ko</language>
 <atom:link href="https://freeforms.kr/rss.xml" rel="self" type="application/rss+xml" />
 <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0900</lastBuildDate>
+<item>
+<title>채용 서류 반환 청구서</title>
+<link>https://freeforms.kr/form/recruitment-document-return-request/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/recruitment-document-return-request/</guid>
+<category>개인 · 취업·경력</category>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+<description>입사 지원 때 낸 서류를 채용 결과 확정 뒤 돌려받고자 할 때 채용 담당자에게 보내는 채용 서류 반환 청구서 양식입니다.</description>
+</item>
+<item>
+<title>4대보험 적용 제외 사유 확인서</title>
+<link>https://freeforms.kr/form/insurance-coverage-exclusion-confirmation/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/insurance-coverage-exclusion-confirmation/</guid>
+<category>공공 · 4대보험·고용</category>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+<description>근로자가 4대보험 가입 대상에서 제외되는 사유를 사업주와 함께 확인해 기록해 두는 적용 제외 사유 확인서 양식입니다.</description>
+</item>
+<item>
+<title>연말정산 혼인 세액공제 확인서</title>
+<link>https://freeforms.kr/form/year-end-marriage-tax-credit-confirmation/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/year-end-marriage-tax-credit-confirmation/</guid>
+<category>기업 · 회계·세무</category>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+<description>연말정산에서 혼인 세액공제를 받으려는 근로자가 혼인신고 일자와 배우자 정보를 적어 회사에 내는 혼인 세액공제 확인서 양식입니다.</description>
+</item>
 <item>
 <title>권고사직 합의서</title>
 <link>https://freeforms.kr/form/recommended-resignation-agreement/</link>
@@ -222,30 +246,6 @@
 <category>공공 · 신청·동의</category>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
 <description>전세·월세 보증금을 대출로 마련한 근로자가 연말정산 때 한 해 동안 갚은 원금과 이자, 임대차 계약 정보를 정리해 회사에 내는 주택임차차입금 원리금 상환 증빙 제출서 양식입니다.</description>
-</item>
-<item>
-<title>채무 승인서</title>
-<link>https://freeforms.kr/form/debt-acknowledgment-letter/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/debt-acknowledgment-letter/</guid>
-<category>법률 · 통지·증명</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-<description>채무자가 갚아야 할 채무의 내용과 금액, 남은 잔액과 변제 계획을 적어 채권자에게 내는 채무 승인서 양식입니다.</description>
-</item>
-<item>
-<title>발주 취소 요청서</title>
-<link>https://freeforms.kr/form/purchase-order-cancellation-request/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/purchase-order-cancellation-request/</guid>
-<category>기업 · 영업·마케팅</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-<description>이미 낸 발주를 취소해야 할 때 발주번호와 품목·취소 사유를 적어 거래처에 요청하는 발주 취소 요청서 양식입니다.</description>
-</item>
-<item>
-<title>계약 내용 변경 요청서</title>
-<link>https://freeforms.kr/form/contract-scope-change-request/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/contract-scope-change-request/</guid>
-<category>공공 · 조달·입찰</category>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-<description>계약 체결 뒤 과업 범위나 수량·규격이 달라져야 할 때 변경 사항과 사유를 적어 발주처에 요청하는 계약 내용 변경 요청서 양식입니다.</description>
 </item>
 </channel>
 </rss>
