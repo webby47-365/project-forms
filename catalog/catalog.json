@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T20:57:05+09:00",
-  "count": 616,
+  "generated_at": "2026-12-10T10:04:31+09:00",
+  "count": 617,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -13235,6 +13235,131 @@
         "lease-termination-notice"
       ],
       "seal": true
+    },
+    {
+      "id": "company-introduction",
+      "title": "회사소개서",
+      "category": "corp",
+      "subcategory": "sales",
+      "tags": [
+        "회사소개서",
+        "업체소개서",
+        "회사개요",
+        "협력업체등록",
+        "company profile"
+      ],
+      "summary": "회사 개요·주요 사업·실적·거래처·보유 인증을 한 장에 정리해 업체 제출용으로 쓰는 회사소개서 양식입니다.",
+      "usage": "거래처 등록, 입찰·납품 제안, 협력업체 심사 때 상대 업체에 내는 회사 소개 문서입니다. 회사 개요와 대표 사업, 최근 주요 실적을 간단히 적고 보유 인증과 담당자 연락처까지 넣으면 한 장으로 마무리됩니다. 실적과 매출 수치는 증빙 서류와 맞는지 확인한 뒤 적고, 제출처가 따로 요구하는 서식이 있으면 그 기준을 먼저 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 65932,
+        "docx": 38994,
+        "hwpx": 10325
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "상호와 대표자, 설립일, 소재지 등 회사 개요를 적습니다.",
+        "주요 사업과 대표 제품·서비스를 간단히 적습니다.",
+        "최근 주요 실적을 연도순으로 채웁니다.",
+        "보유 인증·특허와 담당자 연락처를 적습니다.",
+        "작성일과 대표자 서명 또는 날인을 하고 제출합니다."
+      ],
+      "faq": [
+        {
+          "q": "실적은 몇 건까지 적으면 되나요?",
+          "a": "제출처 업종과 관련 있는 최근 실적 위주로 3~5건이면 충분합니다. 증빙할 수 있는 것만 적으십시오."
+        },
+        {
+          "q": "사업자등록증도 같이 내야 하나요?",
+          "a": "제출처마다 다릅니다. 보통 사업자등록증 사본을 함께 요구하므로 제출처 안내를 확인하십시오."
+        },
+        {
+          "q": "매출액은 꼭 적어야 하나요?",
+          "a": "공개하기 어려우면 비워 두거나 구간으로 적어도 됩니다. 제출처가 요구하는 경우에만 적으십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 회사 개요",
+          "items": [
+            "상호(법인명)",
+            "대표자",
+            "설립일",
+            "사업자등록번호",
+            "업태 / 종목",
+            "상시 직원 수",
+            "소재지"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 주요 사업 및 제품·서비스",
+          "items": [],
+          "note": "주력 사업, 대표 제품·서비스와 강점을 간단히 작성하십시오."
+        },
+        {
+          "title": "3. 주요 실적",
+          "items": [
+            "연도",
+            "발주처",
+            "사업명",
+            "금액"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 보유 인증·특허·등록",
+          "items": [
+            "인증·특허명",
+            "발급기관",
+            "취득일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "5. 제출 담당자",
+          "items": [
+            "담당자",
+            "부서 / 직위",
+            "연락처",
+            "이메일"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": true,
+      "related": [
+        "vendor-registration",
+        "quotation",
+        "proposal-cover",
+        "business-registration-certificate-reissue-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-10T10:03:32+09:00",
+      "updated_at": "2026-12-10T10:04:31+09:00",
+      "downloads": 0
     },
     {
       "id": "complaint-goods-payment",
