@@ -1,0 +1,85 @@
+id: expert-appraisal-application
+title: 감정 신청서
+category: legal
+subcategory: litigation
+tags: [감정신청, 감정신청서, 민사소송, 증거신청, 법원]
+summary: 소송 중 전문 지식이 필요한 사실을 감정인에게 확인받도록 법원에 신청할 때 쓰는 감정 신청서 양식입니다.
+usage: >
+  하자 정도, 글씨체, 손해액처럼 전문 지식이 있어야 판단할 수 있는 사항을 감정인에게 의뢰해 달라고 법원에
+  신청하는 서식입니다. 사건번호와 당사자, 감정 대상과 감정할 사항, 그 감정으로 증명할 사실을 적어 재판부에
+  냅니다. 감정할 사항은 질문 형태로 짧게 나누어 적는 편이 좋습니다. 감정 비용은 보통 신청인이 먼저 부담하므로
+  채택 여부와 비용 예납은 해당 법원에 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 법원, 사건번호, 사건명과 당사자를 적습니다.
+  - 감정 대상물과 있는 장소를 적습니다.
+  - 감정할 사항을 번호를 붙여 짧은 질문으로 적습니다.
+  - 감정으로 증명할 사실을 적고 서명해 제출합니다.
+faq:
+  - q: 감정인은 제가 정할 수 있나요?
+    a: 감정인은 보통 법원이 정합니다. 희망 의견을 낼 수 있는지는 재판부에 확인하십시오.
+  - q: 감정 비용은 누가 내나요?
+    a: 신청인이 먼저 예납하는 경우가 많고, 최종 부담은 판결에서 정해집니다. 금액은 법원 안내를 따르십시오.
+related: [damage-calculation-statement, evidence-submission-list, fact-inquiry-application, preparatory-brief]
+blocks:
+  - type: doc_title
+    text: 감정 신청서
+    spaced: true
+  - type: subtitle
+    text: 1. 사건의 표시
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [2, 1, 2, 3]
+    rows:
+      - ["법원", "", "사건번호", ""]
+      - ["원고", "", "피고", ""]
+      - ["사건명", "", "", ""]
+    sample_rows:
+      - ["", "수원지방법원", "", "2026가단654321"]
+      - ["", "박민준", "", "새길건설"]
+      - ["", "공사대금 및 하자보수", "", ""]
+  - type: subtitle
+    text: 2. 감정 대상
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [1, 1, 1, 3]
+    rows:
+      - ["감정 대상", "", "감정 분야", ""]
+      - ["소재지", "", "", ""]
+    sample_rows:
+      - ["", "주택 욕실 방수 시공부", "", "건축 하자"]
+      - ["", "경기도 수원시 ○○구 ○○로 10", "", ""]
+  - type: subtitle
+    text: 3. 감정할 사항
+  - type: table
+    widths: [10, 90]
+    header: ["No", 감정할 사항]
+    empty_rows: 4
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "욕실 바닥 누수의 원인이 시공상 하자인지 여부"]
+      - ["2", "하자 보수에 필요한 공사 범위와 비용"]
+  - type: subtitle
+    text: 4. 증명할 사실
+  - type: textbox
+    hint: "이 감정으로 증명하려는 사실을 적으십시오."
+    height_mm: 24
+    sample_text: 누수 원인과 보수 비용을 객관적으로 확인하여 손해액을 증명하고자 합니다.
+  - type: para
+    text: 위와 같이 감정을 신청합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월   11 일
+  - type: sign_line
+    labels: ["신청인"]
+    sample_names: [박민준]
+  - type: notice
+    text: 채택 여부와 감정 비용 예납은 해당 법원에 확인하십시오.

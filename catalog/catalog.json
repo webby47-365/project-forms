@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T20:14:06+09:00",
-  "count": 621,
+  "generated_at": "2026-12-11T21:01:05+09:00",
+  "count": 626,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -19054,6 +19054,110 @@
       "seal": true
     },
     {
+      "id": "document-production-order-application",
+      "title": "문서제출명령 신청서",
+      "category": "legal",
+      "subcategory": "litigation",
+      "tags": [
+        "문서제출명령",
+        "문서제출명령신청",
+        "민사소송",
+        "증거신청",
+        "법원"
+      ],
+      "summary": "소송 중 상대방이나 제3자가 가진 문서를 법원이 제출하도록 명해 달라고 신청할 때 쓰는 문서제출명령 신청서 양식입니다.",
+      "usage": "소송에서 필요한 계약 원본·장부·회의록처럼 상대방이 가지고 있는 문서를 직접 구할 수 없을 때 법원에 제출 명령을 신청하는 서식입니다. 사건번호와 당사자, 제출받으려는 문서의 표시, 문서를 가진 사람, 그 문서로 증명할 사실을 적어 재판부에 냅니다. 문서의 이름·작성일·작성자를 최대한 구체적으로 적어야 재판부가 특정할 수 있습니다. 채택 여부는 재판부가 정하므로 제출 방법과 기한은 해당 법원에 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 51104,
+        "docx": 38575,
+        "hwpx": 9616
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "법원, 사건번호, 사건명과 당사자를 적습니다.",
+        "제출받으려는 문서의 이름·작성일·작성자를 적습니다.",
+        "문서를 가진 사람과 가지고 있다고 보는 이유를 적습니다.",
+        "그 문서로 증명할 사실을 적고 서명해 제출합니다."
+      ],
+      "faq": [
+        {
+          "q": "문서 이름을 정확히 모르면 신청할 수 없나요?",
+          "a": "작성 시기와 작성자, 담긴 내용을 최대한 구체적으로 적으면 됩니다. 특정이 어려우면 법원에 방식을 문의하십시오."
+        },
+        {
+          "q": "사실조회 신청과 무엇이 다른가요?",
+          "a": "사실조회는 기관에 사실을 묻는 방식이고, 이 신청은 문서 자체의 제출을 구하는 방식입니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 사건의 표시",
+          "items": [
+            "법원",
+            "사건번호",
+            "원고",
+            "피고",
+            "사건명"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 제출받으려는 문서",
+          "items": [
+            "문서 이름",
+            "작성일",
+            "작성자",
+            "문서 소지자"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 문서의 내용과 소지 이유",
+          "items": [],
+          "note": "문서에 담긴 내용과 상대방이 가지고 있다고 보는 이유를 적으십시오."
+        },
+        {
+          "title": "4. 증명할 사실",
+          "items": [],
+          "note": "이 문서로 증명하려는 사실을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "fact-inquiry-application",
+        "evidence-submission-list",
+        "witness-application",
+        "preparatory-brief"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-11T21:00:38+09:00",
+      "updated_at": "2026-12-11T21:01:02+09:00",
+      "downloads": 0
+    },
+    {
       "id": "document-register",
       "title": "문서 수발대장",
       "category": "corp",
@@ -21152,6 +21256,111 @@
         "corporate-card-report"
       ],
       "seal": true
+    },
+    {
+      "id": "expert-appraisal-application",
+      "title": "감정 신청서",
+      "category": "legal",
+      "subcategory": "litigation",
+      "tags": [
+        "감정신청",
+        "감정신청서",
+        "민사소송",
+        "증거신청",
+        "법원"
+      ],
+      "summary": "소송 중 전문 지식이 필요한 사실을 감정인에게 확인받도록 법원에 신청할 때 쓰는 감정 신청서 양식입니다.",
+      "usage": "하자 정도, 글씨체, 손해액처럼 전문 지식이 있어야 판단할 수 있는 사항을 감정인에게 의뢰해 달라고 법원에 신청하는 서식입니다. 사건번호와 당사자, 감정 대상과 감정할 사항, 그 감정으로 증명할 사실을 적어 재판부에 냅니다. 감정할 사항은 질문 형태로 짧게 나누어 적는 편이 좋습니다. 감정 비용은 보통 신청인이 먼저 부담하므로 채택 여부와 비용 예납은 해당 법원에 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 47969,
+        "docx": 38579,
+        "hwpx": 9699
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "법원, 사건번호, 사건명과 당사자를 적습니다.",
+        "감정 대상물과 있는 장소를 적습니다.",
+        "감정할 사항을 번호를 붙여 짧은 질문으로 적습니다.",
+        "감정으로 증명할 사실을 적고 서명해 제출합니다."
+      ],
+      "faq": [
+        {
+          "q": "감정인은 제가 정할 수 있나요?",
+          "a": "감정인은 보통 법원이 정합니다. 희망 의견을 낼 수 있는지는 재판부에 확인하십시오."
+        },
+        {
+          "q": "감정 비용은 누가 내나요?",
+          "a": "신청인이 먼저 예납하는 경우가 많고, 최종 부담은 판결에서 정해집니다. 금액은 법원 안내를 따르십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 사건의 표시",
+          "items": [
+            "법원",
+            "사건번호",
+            "원고",
+            "피고",
+            "사건명"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 감정 대상",
+          "items": [
+            "감정 대상",
+            "감정 분야",
+            "소재지"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 감정할 사항",
+          "items": [
+            "감정할 사항"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 증명할 사실",
+          "items": [],
+          "note": "이 감정으로 증명하려는 사실을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "damage-calculation-statement",
+        "evidence-submission-list",
+        "fact-inquiry-application",
+        "preparatory-brief"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-11T21:00:43+09:00",
+      "updated_at": "2026-12-11T21:00:43+09:00",
+      "downloads": 0
     },
     {
       "id": "explanation-statement",
@@ -37792,6 +38001,118 @@
       "seal": true
     },
     {
+      "id": "parcel-loss-damage-compensation-request",
+      "title": "택배 분실·파손 보상 요청서",
+      "category": "personal",
+      "subcategory": "life",
+      "tags": [
+        "택배분실",
+        "택배파손",
+        "택배보상",
+        "배송사고",
+        "보상요청"
+      ],
+      "summary": "택배가 분실되거나 파손됐을 때 운송장 정보와 피해 내용, 요청 금액을 적어 택배사에 보상을 청구하는 요청서 양식입니다.",
+      "usage": "택배가 도착하지 않았거나 파손된 채 도착했을 때 택배사나 판매처에 보상을 요청하는 서식입니다. 운송장번호, 발송일, 물품 내용과 가액, 피해 상황을 적고 구매 영수증·파손 사진 등 증빙 목록을 함께 냅니다. 수령 직후 사진을 남기고 가능한 한 빨리 접수하는 편이 좋습니다. 보상 한도와 접수 기한은 택배사 약관마다 다르므로 약관을 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 60663,
+        "docx": 38833,
+        "hwpx": 10137
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "운송장번호, 택배사, 발송일과 수령 예정일을 적습니다.",
+        "물품 이름과 구입 가액을 적습니다.",
+        "분실인지 파손인지 고르고 피해 상황을 적습니다.",
+        "증빙 목록과 요청 금액을 적고 서명해 접수합니다."
+      ],
+      "faq": [
+        {
+          "q": "보상 금액은 얼마까지 받을 수 있나요?",
+          "a": "택배사 약관의 한도와 물품 가액 증빙에 따라 달라집니다. 이용한 택배사 약관을 확인하십시오."
+        },
+        {
+          "q": "파손 사진은 언제 찍어야 하나요?",
+          "a": "개봉 전 포장 상태와 개봉 후 물품 상태를 모두 남기는 편이 좋습니다. 상자와 완충재도 버리지 마십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 요청인",
+          "items": [
+            "성명",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 배송 정보",
+          "items": [
+            "택배사",
+            "운송장번호",
+            "발송일",
+            "수령 예정일",
+            "발송인",
+            "받는 분"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 피해 물품",
+          "items": [
+            "물품명",
+            "수량",
+            "구입 가액(원)",
+            "피해 구분"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 피해 상황과 요청 사항",
+          "items": [
+            "요청 금액",
+            "보상 방법",
+            "첨부 증빙"
+          ],
+          "note": "피해 발견 일시와 상태, 요청하는 보상 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "moving-damage-claim-request",
+        "item-loan-confirmation",
+        "secondhand-trade-confirmation",
+        "consumer-dispute-mediation-application"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-11T21:00:45+09:00",
+      "updated_at": "2026-12-11T21:00:45+09:00",
+      "downloads": 0
+    },
+    {
       "id": "parent-cohabitation-support-confirmation",
       "title": "부모 동거 봉양 확인서",
       "category": "public",
@@ -42497,6 +42818,108 @@
         "budget-plan"
       ],
       "seal": true
+    },
+    {
+      "id": "public-facility-damage-report",
+      "title": "공원·공공시설 파손 신고서",
+      "category": "public",
+      "subcategory": "civil",
+      "tags": [
+        "공원시설파손",
+        "공공시설신고",
+        "벤치파손",
+        "놀이시설고장",
+        "시설물신고"
+      ],
+      "summary": "공원 벤치·놀이시설·운동기구 등 공공시설의 파손이나 고장을 발견했을 때 위치와 상태를 적어 관리 기관에 알리는 신고서 양식입니다.",
+      "usage": "동네 공원이나 공공 체육시설, 놀이터의 시설이 부서지거나 위험하게 방치되어 있을 때 관리 부서에 보수를 요청하는 서식입니다. 시설 이름과 정확한 위치, 파손 상태, 발견 일시를 적고 사진을 함께 내면 처리가 빨라집니다. 어린이 안전과 직결되는 파손은 먼저 전화로 알린 뒤 서면으로 남기는 편이 좋습니다. 관할 부서와 접수 방법은 지자체마다 다르므로 해당 기관의 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 49426,
+        "docx": 38515,
+        "hwpx": 9460
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "신고인 이름과 연락처를 적습니다.",
+        "시설 이름과 정확한 위치를 적습니다.",
+        "파손 상태와 발견 일시를 적고 위험 정도를 고릅니다.",
+        "사진을 붙이고 서명해 관리 부서에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "관리 부서를 모르면 어디에 내나요?",
+          "a": "해당 지역 구청·시청 민원실에 내면 담당 부서로 전달되는 경우가 많습니다. 기관에 먼저 확인하십시오."
+        },
+        {
+          "q": "신고인 정보를 꼭 적어야 하나요?",
+          "a": "처리 결과를 받으려면 연락처가 필요합니다. 기관별 비공개 신청 방식은 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 신고인",
+          "items": [
+            "성명",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 파손 시설",
+          "items": [
+            "시설 종류",
+            "발견 일시",
+            "위치",
+            "관리 기관",
+            "위험 정도"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 파손 상태",
+          "items": [],
+          "note": "어떤 부분이 어떻게 파손되었는지, 주변 이용 상황을 적으십시오."
+        },
+        {
+          "title": "4. 현장 사진",
+          "items": [],
+          "note": "현장 사진을 붙이거나 첨부 파일명을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "streetlight-malfunction-report",
+        "road-repair-request",
+        "civil-petition-delay-reminder",
+        "civil-petition"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-11T21:00:48+09:00",
+      "updated_at": "2026-12-11T21:00:48+09:00",
+      "downloads": 0
     },
     {
       "id": "purchase-order",
@@ -62422,6 +62845,113 @@
       "warnings": [],
       "created_at": "2026-11-20T12:58:17+09:00",
       "updated_at": "2026-11-20T12:58:17+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-document-proxy-submission-poa",
+      "title": "연말정산 자료 대리 제출 위임장",
+      "category": "corp",
+      "subcategory": "hr",
+      "tags": [
+        "연말정산",
+        "대리제출",
+        "위임장",
+        "서류대리제출",
+        "연말정산위임"
+      ],
+      "summary": "연말정산 증빙 서류를 직원 본인 대신 가족이나 동료가 회사에 제출할 때 위임 범위와 서류 목록을 적는 위임장 양식입니다.",
+      "usage": "출장·휴가·질병 등으로 직원이 연말정산 증빙 서류를 직접 내기 어려울 때 대리인이 대신 제출하도록 위임하는 서식입니다. 위임인과 대리인, 제출할 서류의 종류와 장수, 위임 기간을 적고 위임인이 서명합니다. 개인정보가 담긴 서류이므로 위임 범위를 서류 제출까지로 한정하고 대리인의 신분 확인 방법은 회사 담당 부서에 미리 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 55643,
+        "docx": 38729,
+        "hwpx": 10018
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "위임인의 소속과 성명, 연락처를 적습니다.",
+        "대리인의 성명과 위임인과의 관계를 적습니다.",
+        "대신 제출할 서류의 종류와 장수를 적습니다.",
+        "위임 기간을 적고 위임인이 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "대리인이 서류 내용을 고칠 수도 있나요?",
+          "a": "이 위임장은 제출 전달만 맡기는 용도로 쓰는 것이 일반적입니다. 정정이 필요하면 위임인이 직접 확인하십시오."
+        },
+        {
+          "q": "대리인 신분 확인은 어떻게 하나요?",
+          "a": "회사마다 신분증 확인 방식이 다릅니다. 인사·총무 담당 부서에 필요한 확인 방법을 먼저 문의하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 위임인(직원)",
+          "items": [
+            "소속",
+            "성명",
+            "직위",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 대리인",
+          "items": [
+            "위임인과의 관계"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 제출할 서류",
+          "items": [
+            "서류명",
+            "장수"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 위임 기간과 범위",
+          "items": [
+            "위임 기간",
+            "제출처",
+            "위임 범위"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-document-receipt-ledger",
+        "year-end-submission-extension-request",
+        "year-end-tax-checklist",
+        "year-end-correction-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-11T21:00:50+09:00",
+      "updated_at": "2026-12-11T21:01:05+09:00",
       "downloads": 0
     },
     {

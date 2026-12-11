@@ -100,7 +100,7 @@
       "ids": [
         "certified-notice", "certified-notice-goods-payment", "certified-notice-damages", "certified-notice-reply", "fact-confirmation", "settlement-agreement",
         "statement-of-facts", "damage-calculation-statement", "civil-conciliation", "civil-conciliation-withdrawal", "small-claims-complaint",
-        "complaint-goods-payment", "answer-brief", "preparatory-brief", "witness-application", "hearing-date-change-request",
+        "complaint-goods-payment", "answer-brief", "preparatory-brief", "witness-application", "document-production-order-application", "expert-appraisal-application", "hearing-date-change-request",
         "petition-letter"
       ]
     },
@@ -111,7 +111,7 @@
       "ids": [
         "civil-petition", "civil-petition-supplement-submission", "civil-petition-objection", "info-disclosure-request", "disclosure-objection",
         "parking-fine-objection", "traffic-violation-driver-confirmation", "administrative-objection",
-        "noise-complaint", "illegal-dumping-report", "bulky-waste-disposal-report", "road-repair-request", "streetlight-malfunction-report", "traffic-safety-facility-request", "street-tree-pruning-request", "illegal-structure-report",
+        "noise-complaint", "illegal-dumping-report", "bulky-waste-disposal-report", "road-repair-request", "streetlight-malfunction-report", "traffic-safety-facility-request", "street-tree-pruning-request", "public-facility-damage-report", "illegal-structure-report",
         "moving-in-report", "seal-certificate-poa",
         "family-certificate-issuance-poa", "vehicle-registration-poa",
         "vehicle-registration-reissue-poa", "vehicle-deregistration-poa", "permit-application-poa",
