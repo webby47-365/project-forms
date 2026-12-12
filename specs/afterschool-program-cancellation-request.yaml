@@ -1,0 +1,82 @@
+id: afterschool-program-cancellation-request
+title: 방과후학교 수강 취소 신청서
+category: edu
+subcategory: school
+tags: [방과후학교, 수강취소, 방과후취소, 수강료환불, 방과후]
+summary: 방과후학교 강좌를 중간에 그만두려는 학생의 보호자가 강좌와 취소 사유, 환불 계좌를 적어 학교에 내는 취소 신청서입니다.
+usage: >
+  이미 신청한 방과후학교 강좌를 더 듣지 않기로 했을 때 담임교사나 방과후 담당자에게 내는 서식입니다. 강좌명과
+  취소 희망일, 사유를 적고 환불이 필요하면 보호자 명의 계좌를 적습니다. 환불 금액은 수강한 횟수와 학교 규정에
+  따라 달라지므로 신청 전에 방과후학교 안내문의 환불 기준을 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 학교와 학년·반·번호, 학생 성명을 적습니다.
+  - 취소할 강좌명과 취소 희망일을 적습니다.
+  - 취소 사유를 적고 환불이 필요하면 계좌를 적습니다.
+  - 보호자가 서명해 담당 교사에게 냅니다.
+faq:
+  - q: 낸 수강료를 전부 돌려받을 수 있나요?
+    a: 수강한 횟수와 학교 환불 기준에 따라 다릅니다. 방과후학교 안내문을 확인하십시오.
+  - q: 취소는 언제까지 할 수 있나요?
+    a: 학교마다 취소 가능 기한이 다릅니다. 담당 교사에게 먼저 문의하십시오.
+related: [afterschool-program-application, student-absence-notice, parent-counseling-request, school-transfer-request]
+blocks:
+  - type: doc_title
+    text: 방과후학교 수강 취소 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 학생 정보
+  - type: grid
+    widths: [18, 32, 18, 32]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["학교", "", "학년-반-번호", ""]
+      - ["학생 성명", "", "보호자 연락처", ""]
+    sample_rows:
+      - ["", "한빛초등학교", "", "4학년 2반 7번"]
+      - ["", "이수현", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 취소 내용
+  - type: grid
+    widths: [18, 32, 18, 32]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["강좌명", "", "취소 희망일", ""]
+      - ["수강 시작일", "", "수강 횟수", ""]
+    sample_rows:
+      - ["", "로봇코딩 기초", "", "2026-12-15"]
+      - ["", "2026-09-07", "", "12회"]
+  - type: subtitle
+    text: 3. 환불 계좌
+  - type: grid
+    widths: [18, 32, 18, 32]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["은행", "", "예금주", ""]
+      - ["계좌번호", "", "", ""]
+    merges:
+      - [1, 1, 1, 3]
+    sample_rows:
+      - ["", "○○은행", "", "김서연"]
+      - ["", "000-0000-000000", "", ""]
+  - type: subtitle
+    text: 4. 취소 사유
+  - type: textbox
+    hint: "취소 사유를 간단히 적으십시오."
+    height_mm: 24
+    sample_text: 학원 일정과 겹쳐 더 이상 수강하기 어려워 취소를 신청합니다.
+  - type: para
+    text: 위와 같이 방과후학교 수강 취소를 신청합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월   12 일
+  - type: sign_line
+    labels: ["보호자"]
+    sample_names: [김서연]
+  - type: notice
+    text: 환불 금액은 학교 규정에 따라 달라집니다. 안내문을 확인하십시오.

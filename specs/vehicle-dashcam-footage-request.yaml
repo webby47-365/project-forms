@@ -1,0 +1,90 @@
+id: vehicle-dashcam-footage-request
+title: 블랙박스 영상 제공 요청서
+category: public
+subcategory: vehicle
+tags: [블랙박스, 블랙박스영상, 영상제공요청, 교통사고영상, 영상요청]
+summary: 교통사고나 접촉 사고 뒤 상대 운전자나 목격 차량에 블랙박스 영상 제공을 정중히 요청할 때 쓰는 요청서 양식입니다.
+usage: >
+  사고 상황을 확인할 영상이 필요할 때 상대 운전자, 주차장 관리자, 목격 차량 운전자에게 영상을 요청하는 서식입니다.
+  사고 일시와 장소, 요청하는 영상의 시간 범위, 영상을 받을 방법과 사용 목적을 적습니다. 영상에는 다른 사람의
+  얼굴과 차량 번호가 담길 수 있으므로 사고 확인·보험 처리 외의 용도로 쓰지 않겠다고 약속하는 문구를 함께
+  넣었습니다. 영상 제공은 받는 사람의 동의가 있어야 하므로 거절당하면 보험사나 경찰 절차를 이용하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 요청인의 성명과 연락처, 차량번호를 적습니다.
+  - 사고 일시와 장소, 요청할 영상의 시간 범위를 적습니다.
+  - 영상을 받을 방법과 사용 목적을 적습니다.
+  - 날짜를 적고 서명해 상대방에게 전달합니다.
+faq:
+  - q: 상대방이 영상 제공을 거절하면 어떻게 하나요?
+    a: 제공은 상대방의 동의가 있어야 합니다. 보험사나 경찰을 통한 확인 절차를 이용하십시오.
+  - q: 받은 영상을 인터넷에 올려도 되나요?
+    a: 영상에 다른 사람의 얼굴과 차량번호가 담길 수 있습니다. 사고 확인과 보험 처리 목적으로만 쓰십시오.
+related: [traffic-accident-confirmation, car-accident-settlement, vehicle-insurance-claim-poa, vehicle-towing-fee-refund-request]
+blocks:
+  - type: doc_title
+    text: 블랙박스 영상 제공 요청서
+    spaced: false
+  - type: subtitle
+    text: 1. 요청인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "연락처", ""]
+      - ["차량번호", "", "차종", ""]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "00가 0000", "", "승용차"]
+  - type: subtitle
+    text: 2. 요청 대상과 사고 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [1, 1, 1, 3]
+      - [2, 1, 2, 3]
+    rows:
+      - ["받는 분", "", "차량번호", ""]
+      - ["사고 일시", "", "", ""]
+      - ["사고 장소", "", "", ""]
+    sample_rows:
+      - ["", "김서연", "", "00나 0000"]
+      - ["", "2026-12-05 오후 6시 20분경", "", ""]
+      - ["", "서울시 ○○구 ○○로 사거리", "", ""]
+  - type: subtitle
+    text: 3. 요청 내용
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [0, 1, 0, 3]
+      - [1, 1, 1, 3]
+      - [2, 1, 2, 3]
+    rows:
+      - ["영상 범위", "", "", ""]
+      - ["받는 방법", "", "", ""]
+      - ["사용 목적", "", "", ""]
+    sample_rows:
+      - ["", "사고 전후 각 3분", "", ""]
+      - ["", "이메일 또는 저장장치 전달", "", ""]
+      - ["", "사고 확인·보험 처리", "", ""]
+  - type: textbox
+    hint: "요청 사유나 전하고 싶은 말을 적으십시오."
+    height_mm: 24
+    sample_text: 사고 경위를 정확히 확인하기 위해 영상을 요청드립니다. 받은 영상은 사고 확인과 보험 처리 외에는 쓰지 않겠습니다.
+  - type: para
+    text: 위와 같이 영상 제공을 요청하며, 받은 영상은 목적 외로 쓰거나 공개하지 않겠습니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월   12 일
+  - type: sign_line
+    labels: ["요청인"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 영상 제공은 받는 분의 동의가 있어야 합니다. 거절 시 보험사나 경찰 절차를 이용하십시오.

@@ -1,0 +1,68 @@
+id: year-end-deduction-nonsubmission-confirmation
+title: 연말정산 공제 자료 미제출 확인서
+category: public
+subcategory: tax
+tags: [연말정산, 공제미제출, 미제출확인서, 공제항목, 증빙미제출]
+summary: 연말정산에서 일부 공제 항목의 증빙을 내지 않기로 한 직원이 해당 항목과 사유를 적어 회사에 확인해 주는 양식입니다.
+usage: >
+  연말정산 때 증빙 서류를 구하지 못했거나 공제를 받지 않기로 한 항목이 있을 때 회사 담당자에게 내는 확인서입니다.
+  미제출 항목과 사유를 적어 두면 담당자가 누락인지 의도적인 미제출인지 구분할 수 있습니다. 미제출한 항목은
+  연말정산에 반영되지 않을 수 있으므로, 이후 5월 종합소득세 신고 기간에 직접 신고할 수 있는지는 국세청 안내를
+  확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 소속과 성명, 연락처를 적습니다.
+  - 제출하지 않는 공제 항목을 표에 적습니다.
+  - 항목마다 미제출 사유를 간단히 적습니다.
+  - 날짜를 적고 서명해 연말정산 담당자에게 냅니다.
+faq:
+  - q: 이 확인서를 내면 공제를 나중에 받을 수 있나요?
+    a: 이 서식은 미제출 사실만 확인합니다. 사후 공제 가능 여부는 국세청 안내나 세무 전문가에게 확인하십시오.
+  - q: 모든 항목을 적어야 하나요?
+    a: 제출하지 않는 항목만 적으면 됩니다. 이미 낸 서류는 적지 않습니다.
+related: [year-end-tax-checklist, year-end-document-supplement-request, year-end-correction-request, year-end-submission-extension-request]
+blocks:
+  - type: doc_title
+    text: 연말정산 공제 자료 미제출 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 제출자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["소속", "", "성명", ""]
+      - ["직위", "", "연락처", ""]
+    sample_rows:
+      - ["", "영업지원팀", "", "홍길동"]
+      - ["", "과장", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 미제출 공제 항목
+  - type: table
+    widths: [8, 27, 45, 20]
+    header: ["No", 공제 항목, 미제출 사유, 비고]
+    empty_rows: 5
+    row_height_mm: 9
+    sample_rows:
+      - ["1", "교육비", "증빙 발급이 늦어짐", "추후 제출 예정"]
+      - ["2", "기부금", "공제 신청 안 함", ""]
+      - ["3", "월세", "임대인 동의 못 받음", ""]
+  - type: subtitle
+    text: 3. 확인 사항
+  - type: textbox
+    hint: "추가로 알릴 내용이 있으면 적으십시오."
+    height_mm: 24
+    sample_text: 위 항목은 올해 연말정산에서 공제받지 않고 제출하지 않겠습니다. 교육비는 서류가 오면 기한 안에 따로 내겠습니다.
+  - type: para
+    text: 위 항목의 증빙 자료를 제출하지 않음을 확인합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월   12 일
+  - type: sign_line
+    labels: ["제출자"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 미제출 항목은 연말정산에 반영되지 않을 수 있습니다. 회사 제출 기한을 확인하십시오.

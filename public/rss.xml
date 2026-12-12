@@ -3,10 +3,42 @@
 <channel>
 <title>무료서식 다운로드 — 최근 추가 서식</title>
 <link>https://freeforms.kr/</link>
-<description>회원가입 없이 내려받는 무료 문서 양식 626종. 새로 추가된 서식을 알려드립니다.</description>
+<description>회원가입 없이 내려받는 무료 문서 양식 630종. 새로 추가된 서식을 알려드립니다.</description>
 <language>ko</language>
 <atom:link href="https://freeforms.kr/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0900</lastBuildDate>
+<item>
+<title>복지시설 이용료 감면 신청서</title>
+<link>https://freeforms.kr/form/welfare-facility-fee-reduction-request/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/welfare-facility-fee-reduction-request/</guid>
+<category>의료·복지 · 동의·신청</category>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+<description>복지시설 이용자의 보호자가 이용료 감면을 요청하며 신청 사유와 첨부 서류를 적어 시설에 내는 신청서 양식입니다.</description>
+</item>
+<item>
+<title>방과후학교 수강 취소 신청서</title>
+<link>https://freeforms.kr/form/afterschool-program-cancellation-request/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/afterschool-program-cancellation-request/</guid>
+<category>교육 · 학교·학원</category>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+<description>방과후학교 강좌를 중간에 그만두려는 학생의 보호자가 강좌와 취소 사유, 환불 계좌를 적어 학교에 내는 취소 신청서입니다.</description>
+</item>
+<item>
+<title>블랙박스 영상 제공 요청서</title>
+<link>https://freeforms.kr/form/vehicle-dashcam-footage-request/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/vehicle-dashcam-footage-request/</guid>
+<category>공공 · 자동차·교통</category>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+<description>교통사고나 접촉 사고 뒤 상대 운전자나 목격 차량에 블랙박스 영상 제공을 정중히 요청할 때 쓰는 요청서 양식입니다.</description>
+</item>
+<item>
+<title>연말정산 공제 자료 미제출 확인서</title>
+<link>https://freeforms.kr/form/year-end-deduction-nonsubmission-confirmation/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/year-end-deduction-nonsubmission-confirmation/</guid>
+<category>공공 · 세금·사업자</category>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+<description>연말정산에서 일부 공제 항목의 증빙을 내지 않기로 한 직원이 해당 항목과 사유를 적어 회사에 확인해 주는 양식입니다.</description>
+</item>
 <item>
 <title>연말정산 자료 대리 제출 위임장</title>
 <link>https://freeforms.kr/form/year-end-document-proxy-submission-poa/</link>
@@ -214,38 +246,6 @@
 <category>공공 · 세금·사업자</category>
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
 <description>연말정산에서 전통시장과 대중교통 사용액을 소득공제 자료로 회사에 낼 때 사용처·기간·금액을 정리해 적는 제출서 양식입니다.</description>
-</item>
-<item>
-<title>보증금 감액·월세 증액 합의서</title>
-<link>https://freeforms.kr/form/deposit-to-rent-conversion-agreement/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/deposit-to-rent-conversion-agreement/</guid>
-<category>부동산 · 임대·매매</category>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-<description>임대차 보증금을 줄이고 그만큼 월세를 올리기로 임대인과 임차인이 합의한 내용을 적는 보증금 감액·월세 증액 합의서 양식입니다.</description>
-</item>
-<item>
-<title>대형폐기물 배출 신고서</title>
-<link>https://freeforms.kr/form/bulky-waste-disposal-report/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/bulky-waste-disposal-report/</guid>
-<category>공공 · 민원·신고</category>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-<description>가구·가전 등 대형 생활폐기물을 버리기 전에 품목과 수량, 배출 장소와 희망일을 정리해 관할 기관에 알리는 대형폐기물 배출 신고서 양식입니다.</description>
-</item>
-<item>
-<title>복지시설 입소자 소지품 목록 확인서</title>
-<link>https://freeforms.kr/form/welfare-facility-belongings-list/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/welfare-facility-belongings-list/</guid>
-<category>의료·복지 · 동의·신청</category>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-<description>요양원·복지시설에 입소하는 분의 의류·생활용품·보조기구 등 반입 소지품을 품목과 수량으로 적어 시설과 보호자가 함께 확인하는 소지품 목록 확인서 양식입니다.</description>
-</item>
-<item>
-<title>도서·공연·체육시설 사용분 증빙 제출서</title>
-<link>https://freeforms.kr/form/year-end-culture-sports-expense-submission/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/year-end-culture-sports-expense-submission/</guid>
-<category>공공 · 신청·동의</category>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-<description>연말정산에서 도서·공연·박물관·미술관·체육시설 이용 내역을 확인받으려는 근로자가 사용처와 금액을 정리해 회사에 내는 도서·공연·체육시설 사용분 증빙 제출서 양식입니다.</description>
 </item>
 </channel>
 </rss>
