@@ -1,0 +1,85 @@
+id: bid-document-supplement-submission
+title: 입찰서류 보완 제출서
+category: public
+subcategory: procure
+tags: [입찰, 서류보완, 보완제출, 입찰서류, 조달]
+summary: 입찰 담당 기관이 요청한 서류를 보완해 제출할 때 보완 항목과 제출 서류 목록을 적는 입찰서류 보완 제출서 양식입니다.
+usage: >
+  입찰 참가 후 담당 기관으로부터 서류 보완을 요청받았을 때, 요청받은 항목과 새로 제출하는 서류를 정리해 내는 서식입니다.
+  공고 번호와 입찰 건명, 보완 요청일을 적고 서류별로 제출 여부를 표시하면 접수 담당자가 누락을 바로 확인할 수 있습니다.
+  보완 기한이 정해져 있으므로 제출 전에 요청 공문의 기한과 방법을 다시 확인하십시오.
+  제출한 서류의 사본은 따로 보관해 두는 것이 좋습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 공고 번호와 입찰 건명, 보완 요청일을 적습니다.
+  - 제출하는 업체 정보와 담당자를 적습니다.
+  - 보완 요청 항목별로 제출 서류와 쪽수를 적습니다.
+  - 날짜를 적고 대표자 서명 또는 날인을 합니다.
+faq:
+  - q: 보완 기한을 넘기면 어떻게 되나요?
+    a: 공고와 요청 공문의 안내에 따릅니다. 기한을 지킬 수 없으면 담당자에게 먼저 문의하십시오.
+  - q: 원본이 필요한 서류도 있나요?
+    a: 서류마다 다릅니다. 요청 공문에 원본 여부가 적혀 있는지 확인하십시오.
+related: [bid-document-submission-list, bid-participation-poa, bid-qualification-self-check, bid-withdrawal-request]
+blocks:
+  - type: doc_title
+    text: 입찰서류 보완 제출서
+    spaced: false
+  - type: subtitle
+    text: 1. 입찰 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [1, 1, 1, 3]
+    rows:
+      - ["공고 번호", "", "보완 요청일", ""]
+      - ["입찰 건명", "", "", ""]
+      - ["제출 기관", "", "제출일", ""]
+    sample_rows:
+      - ["", "2026-0000-000", "", "2026-12-10"]
+      - ["", "사무용 가구 구매 입찰", "", ""]
+      - ["", "한빛시청 회계과", "", "2026-12-13"]
+  - type: subtitle
+    text: 2. 제출 업체
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["업체명", "", "대표자", ""]
+      - ["담당자", "", "연락처", ""]
+    sample_rows:
+      - ["", "(주)한빛물산", "", "홍길동"]
+      - ["", "김서연", "", "010-1234-5678"]
+  - type: subtitle
+    text: 3. 보완 제출 서류
+  - type: table
+    widths: [8, 30, 34, 12, 16]
+    header: ["No", 보완 요청 항목, 제출 서류, 쪽수, 원본 여부]
+    empty_rows: 5
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "사업자 증빙", "사업자등록증 사본", "1", "사본"]
+      - ["2", "납세 증명", "국세 납세증명서", "1", "원본"]
+      - ["3", "실적 증빙", "납품 실적 증명서", "2", "사본"]
+  - type: subtitle
+    text: 4. 전달 사항
+  - type: textbox
+    hint: "보완 서류와 관련해 알릴 내용이 있으면 적으십시오."
+    height_mm: 18
+    sample_text: "요청하신 서류를 위와 같이 보완하여 제출합니다."
+  - type: para
+    text: 위와 같이 요청하신 서류를 보완하여 제출합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월   13 일
+  - type: sign_line
+    label: 대표자
+    sample_names: [홍길동]
+  - type: notice
+    text: 보완 기한과 제출 방법은 요청 공문과 공고 내용을 확인하십시오.

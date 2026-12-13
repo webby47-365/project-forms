@@ -1,0 +1,85 @@
+id: meeting-room-reservation-request
+title: 회의실 사용 신청서
+category: corp
+subcategory: admin
+tags: [회의실, 회의실예약, 사용신청, 시설사용, 총무]
+summary: 회의실 사용 일시·인원·필요한 장비를 적어 총무 담당자에게 신청하는 회의실 사용 신청서 양식입니다.
+usage: >
+  사내 회의실이나 공용 공간을 예약제로 운영할 때 사용 부서와 일시, 인원, 목적을 적어 내는 서식입니다.
+  빔프로젝터·화상회의 장비처럼 미리 준비해야 할 물품을 함께 적으면 담당자가 일정을 조율하기 쉽습니다.
+  같은 시간대에 신청이 겹칠 수 있으므로 사용 희망 시간은 여유 있게 적고, 승인 여부는 담당자 확인란에 남깁니다.
+  외부인이 참석하면 방문자 정보를 별도로 알려야 하는지 회사 규정을 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 신청 부서와 신청자, 연락처를 적습니다.
+  - 사용 날짜와 시작·종료 시간을 적습니다.
+  - 참석 인원과 사용 목적을 적습니다.
+  - 필요한 장비에 해당 내용을 적고 담당자 확인을 받습니다.
+faq:
+  - q: 정기 회의는 매번 신청해야 하나요?
+    a: 회사 방침에 따릅니다. 반복 일정은 기간을 적어 한 번에 신청하게 하는 곳도 있습니다.
+  - q: 외부 손님이 오면 어떻게 하나요?
+    a: 참석자란에 외부 인원 수를 적고, 출입 절차는 총무 담당자에게 확인하십시오.
+related: [visitor-log, access-pass-request, facility-repair-request, equipment-loan-request]
+blocks:
+  - type: doc_title
+    text: 회의실 사용 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 신청자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["신청 부서", "", "신청자", ""]
+      - ["연락처", "", "신청일", ""]
+    sample_rows:
+      - ["", "마케팅팀", "", "이수현"]
+      - ["", "010-1234-5678", "", "2026-12-08"]
+  - type: subtitle
+    text: 2. 사용 내용
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [2, 1, 2, 3]
+    rows:
+      - ["사용 일자", "", "참석 인원", ""]
+      - ["사용 시간", "", "회의실", ""]
+      - ["사용 목적", "", "", ""]
+    sample_rows:
+      - ["", "2026-12-10", "", "8명"]
+      - ["", "14:00 ~ 16:00", "", "3층 회의실 A"]
+      - ["", "연말 캠페인 결과 보고 회의", "", ""]
+  - type: subtitle
+    text: 3. 필요한 장비·준비물
+  - type: table
+    widths: [8, 32, 20, 40]
+    header: ["No", 장비·물품, 수량, 요청 사항]
+    empty_rows: 4
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "빔프로젝터", "1", "HDMI 연결"]
+      - ["2", "화이트보드 마커", "4", "색상별"]
+  - type: subtitle
+    text: 4. 담당자 확인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["승인 여부", "", "확인자", ""]
+    sample_rows:
+      - ["", "승인", "", "박민준"]
+  - type: date_line
+    sample_text: 2026 년   12 월   13 일
+  - type: sign_line
+    label: 신청자
+    sample_names: [이수현]
+  - type: notice
+    text: 사용 후에는 정리하고 장비를 제자리에 두십시오. 세부 규정은 회사 안내를 확인하십시오.

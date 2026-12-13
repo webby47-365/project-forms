@@ -126,7 +126,7 @@
         "proposal-draft", "official-letter", "cooperation-request",
         "internal-announcement", "document-register", "asset-ledger",
         "supply-purchase-request", "seal-usage-log", "access-pass-request",
-        "facility-repair-request"
+        "meeting-room-reservation-request", "facility-repair-request"
       ]
     },
     {

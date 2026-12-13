@@ -1,0 +1,68 @@
+id: year-end-withholding-receipt-delivery-confirmation
+title: 연말정산 근로소득 원천징수영수증 수령 확인서
+category: public
+subcategory: tax
+tags: [연말정산, 원천징수영수증, 수령확인, 근로소득, 교부확인]
+summary: 연말정산을 마친 뒤 근로소득 원천징수영수증을 받았음을 근로자가 확인해 회사에 남기는 수령 확인서 양식입니다.
+usage: >
+  회사가 연말정산 결과로 근로소득 원천징수영수증을 근로자에게 전달하고 받은 기록을 남길 때 쓰는 서식입니다.
+  수령자 성명과 소속, 귀속 연도, 받은 방법(출력본·전자파일)을 적고 서명합니다.
+  영수증 내용에 이상이 있으면 수령 확인 전에 담당자에게 알려야 하므로 받은 즉시 내용을 살펴보십시오.
+  제출 방식과 보관 기준은 회사 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 수령자 성명과 소속 부서를 적습니다.
+  - 영수증의 귀속 연도와 받은 방법을 적습니다.
+  - 받은 영수증의 내용을 확인하고 이상 여부를 표시합니다.
+  - 날짜를 적고 수령자가 서명합니다.
+faq:
+  - q: 영수증 내용이 다르면 어떻게 하나요?
+    a: 이상 있음에 표시하고 내용을 적어 담당자에게 알리십시오. 수정 방법은 회사 안내를 따릅니다.
+  - q: 전자파일로 받아도 확인서를 내야 하나요?
+    a: 회사 방침에 따릅니다. 받은 방법란에 전자파일로 표시해 두면 기록이 남습니다.
+related: [year-end-refund-account-notice, year-end-correction-request, year-end-document-receipt-ledger, year-end-tax-checklist]
+blocks:
+  - type: doc_title
+    text: 연말정산 근로소득 원천징수영수증 수령 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 수령자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속 부서", ""]
+      - ["귀속 연도", "", "받은 날짜", ""]
+    sample_rows:
+      - ["", "박민준", "", "영업지원팀"]
+      - ["", "2025년", "", "2026-02-20"]
+  - type: subtitle
+    text: 2. 받은 내용
+  - type: table
+    widths: [8, 32, 30, 30]
+    header: ["No", 받은 서류, 받은 방법, 내용 이상 여부]
+    empty_rows: 4
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "근로소득 원천징수영수증", "출력본", "이상 없음"]
+      - ["2", "공제 신고서 사본", "전자파일", "이상 없음"]
+  - type: subtitle
+    text: 3. 전달 사항
+  - type: textbox
+    hint: "내용에 이상이 있거나 알릴 사항이 있으면 적으십시오."
+    height_mm: 18
+    sample_text: "받은 서류의 내용을 확인했습니다."
+  - type: para
+    text: 위 서류를 받았음을 확인합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   2 월   20 일
+  - type: sign_line
+    label: 수령자
+    sample_names: [박민준]
+  - type: notice
+    text: 제출 방식과 보관 기준은 회사 안내를 확인하십시오.
