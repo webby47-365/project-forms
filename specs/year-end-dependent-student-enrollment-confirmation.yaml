@@ -1,0 +1,84 @@
+id: year-end-dependent-student-enrollment-confirmation
+title: 연말정산 부양가족 재학 확인서
+category: public
+subcategory: family
+tags: [연말정산재학확인, 부양가족재학, 대학생부양가족, 재학확인서, 교육비공제]
+summary: 연말정산에서 학교에 다니는 부양가족의 학교·학년·재학 기간을 적어 회사에 내는 연말정산 부양가족 재학 확인서 양식입니다.
+usage: >
+  자녀나 형제자매가 학교에 다니는 사실을 회사에 알려야 할 때 쓰는 확인서입니다.
+  부양가족의 인적사항, 학교 이름과 학년, 재학 기간, 학비 부담 내역을 적고 서명해 급여 담당자에게 냅니다.
+  재학 증명 서류가 따로 필요한지, 공제 가능 여부는 회사 급여 담당 부서나 국세청 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 신고인의 성명과 소속, 연락처를 적습니다.
+  - 부양가족의 성명, 생년월일, 관계를 적습니다.
+  - 학교 이름과 학년, 재학 기간을 적습니다.
+  - 학비를 낸 내역이 있으면 표에 적습니다.
+  - 날짜를 적고 서명해 급여 담당자에게 냅니다.
+faq:
+  - q: 재학증명서도 같이 내야 하나요?
+    a: 회사마다 요구가 다릅니다. 급여 담당 부서에 제출 서류를 먼저 확인하십시오.
+  - q: 휴학 중이면 어떻게 적나요?
+    a: 재학 기간란에 휴학 기간을 함께 적고 비고란에 사유를 남기면 됩니다. 공제 여부는 담당 부서에 문의하십시오.
+  - q: 학비를 낸 사람이 다르면 어떻게 하나요?
+    a: 학비 부담 내역란에 실제 낸 사람과 금액을 적습니다. 공제 적용은 국세청 안내를 확인하십시오.
+related: [year-end-education-expense-submission, year-end-dependent-income-statement, year-end-dependent-duplicate-check, year-end-tax-checklist]
+blocks:
+  - type: doc_title
+    text: 연말정산 부양가족 재학 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 신고인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속 부서", ""]
+      - ["사번", "", "연락처", ""]
+    sample_rows:
+      - ["", "홍길동", "", "경영지원팀"]
+      - ["", "A-10442", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 재학 중인 부양가족
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "생년월일", ""]
+      - ["관계", "", "학교 이름", ""]
+      - ["학년", "", "재학 기간", ""]
+    sample_rows:
+      - ["", "홍서연", "", "2006-05-20"]
+      - ["", "자녀", "", "한빛대학교"]
+      - ["", "2학년", "", "2026-03~2026-12"]
+  - type: subtitle
+    text: 3. 학비 부담 내역
+  - type: table
+    widths: [10, 30, 30, 30]
+    header: ["No", 납부 항목, 납부일, 금액]
+    empty_rows: 3
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "1학기 등록금", "2026-02-25", "3,200,000원"]
+      - ["2", "2학기 등록금", "2026-08-26", "3,200,000원"]
+  - type: subtitle
+    text: 4. 비고
+  - type: textbox
+    hint: "휴학·편입 등 재학 상태가 바뀐 일이 있으면 적으십시오."
+    height_mm: 16
+    sample_text: 해당 연도 중 휴학 없이 계속 재학했습니다.
+  - type: para
+    text: 위 내용은 사실과 다름이 없음을 확인합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월   14 일
+  - type: sign_line
+    label: 신고인
+    sample_names: [홍길동]
+  - type: notice
+    text: 공제 대상 여부와 추가 제출 서류는 회사 급여 담당 부서와 국세청 안내를 확인하십시오.

@@ -1,0 +1,83 @@
+id: corporate-representative-change-resolution
+title: 법인 대표이사 변경 결의서
+category: corp
+subcategory: startup
+tags: [대표이사변경, 대표이사선임, 대표이사교체, 대표자변경결의서, 법인등기]
+summary: 법인이 대표이사를 새로 선임하거나 교체하기로 결의한 내용을 기록하는 법인 대표이사 변경 결의서 양식입니다.
+usage: >
+  대표이사가 바뀔 때 결의 내용을 남겨 두는 서식입니다.
+  기존 대표이사와 새 대표이사의 인적사항, 변경 사유, 취임일, 결의 방법을 적고 서명합니다.
+  선임 기관과 등기 절차는 정관 규정에 따라 다르므로 법무사나 등기소 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 법인명과 결의 일시, 장소를 적습니다.
+  - 기존 대표이사와 새 대표이사를 적습니다.
+  - 변경 사유와 취임일을 적습니다.
+  - 결의 방법을 적고 날짜와 서명을 합니다.
+faq:
+  - q: 누가 대표이사를 뽑나요?
+    a: 정관에 따라 이사회 또는 주주총회에서 정합니다. 우리 법인의 정관 규정을 먼저 확인하십시오.
+  - q: 새 대표이사의 취임 승낙서도 필요한가요?
+    a: 등기 신청 때 요구될 수 있습니다. 필요한 서류는 등기소 안내를 확인하십시오.
+related: [director-acceptance, director-resignation-letter, board-minutes, corporate-seal-report-poa]
+blocks:
+  - type: doc_title
+    text: 법인 대표이사 변경 결의서
+    spaced: false
+  - type: subtitle
+    text: 1. 결의 개요
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["법인명", "", "결의 기관", ""]
+      - ["결의 일시", "", "결의 장소", ""]
+    sample_rows:
+      - ["", "(주)한빛커머스", "", "이사회"]
+      - ["", "2026-12-10 14:00", "", "본점 회의실"]
+  - type: subtitle
+    text: 2. 대표이사 변경 내용
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["기존 대표이사", "", "퇴임일", ""]
+      - ["새 대표이사", "", "취임일", ""]
+      - ["새 대표이사 주소", "", "", ""]
+    merges:
+      - [2, 1, 2, 3]
+    sample_rows:
+      - ["", "홍길동", "", "2026-12-31"]
+      - ["", "김서연", "", "2027-01-01"]
+      - ["", "서울시 마포구 샘플로 2", "", ""]
+  - type: subtitle
+    text: 3. 변경 사유
+  - type: textbox
+    hint: "대표이사를 바꾸는 이유를 간단히 적으십시오."
+    height_mm: 20
+    sample_text: 기존 대표이사의 일신상 사정에 따라 새 대표이사를 선임합니다.
+  - type: subtitle
+    text: 4. 결의 방법
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["참석 인원", "", "찬성 인원", ""]
+    sample_rows:
+      - ["", "3명", "", "3명"]
+  - type: para
+    text: 위와 같이 대표이사 변경을 결의하였음을 확인합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월   10 일
+  - type: sign_line
+    labels: ["기존 대표이사", "새 대표이사"]
+    sample_names: [홍길동, 김서연]
+  - type: notice
+    text: 선임 기관과 등기 절차는 정관 규정에 따라 다르므로 등기소·법무사 안내를 확인하십시오.

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:59:17+09:00",
-  "count": 634,
+  "generated_at": "2026-12-14T19:38:56+09:00",
+  "count": 639,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -16143,6 +16143,214 @@
       "warnings": [],
       "created_at": "2026-11-26T13:52:38+09:00",
       "updated_at": "2026-11-26T13:52:38+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "corporate-purpose-change-resolution",
+      "title": "법인 사업목적 변경 결의서",
+      "category": "corp",
+      "subcategory": "startup",
+      "tags": [
+        "사업목적변경",
+        "목적변경결의서",
+        "정관변경",
+        "법인목적추가",
+        "법인등기"
+      ],
+      "summary": "법인이 사업목적을 추가하거나 삭제하기로 결의한 내용을 기록하는 법인 사업목적 변경 결의서 양식입니다.",
+      "usage": "새 사업을 시작하며 정관의 사업목적을 바꿀 때 변경 결의 내용을 남기는 서식입니다. 결의 일시와 장소, 변경 전후 사업목적, 결의 방법을 적고 대표이사가 서명합니다. 정관 변경 절차와 등기 신청 방법은 법인 형태와 정관 규정에 따라 다르므로 법무사나 등기소 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 53404,
+        "docx": 38667,
+        "hwpx": 9864
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "법인명과 결의 일시, 장소를 적습니다.",
+        "추가하거나 삭제할 사업목적을 표에 적습니다.",
+        "결의 방법과 참석 주주 수를 적습니다.",
+        "날짜를 적고 대표이사가 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "이 서식만 내면 등기가 끝나나요?",
+          "a": "아닙니다. 결의서는 내부 기록이며 등기 신청은 별도 절차입니다. 등기소 안내를 확인하십시오."
+        },
+        {
+          "q": "사업목적은 어떻게 적어야 하나요?",
+          "a": "실제로 할 사업을 구체적으로 적습니다. 인허가가 필요한 업종은 관련 기관의 요건을 먼저 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 결의 개요",
+          "items": [
+            "법인명",
+            "대표이사",
+            "결의 일시",
+            "결의 장소",
+            "본점 주소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 사업목적 변경 내용",
+          "items": [
+            "사업목적"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 결의 방법",
+          "items": [
+            "결의 기관",
+            "참석 주주 수",
+            "찬성 수",
+            "반대 수"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "shareholder-meeting-minutes",
+        "board-minutes",
+        "corporate-name-change-resolution",
+        "articles-of-incorporation"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-14T19:38:49+09:00",
+      "updated_at": "2026-12-14T19:38:49+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "corporate-representative-change-resolution",
+      "title": "법인 대표이사 변경 결의서",
+      "category": "corp",
+      "subcategory": "startup",
+      "tags": [
+        "대표이사변경",
+        "대표이사선임",
+        "대표이사교체",
+        "대표자변경결의서",
+        "법인등기"
+      ],
+      "summary": "법인이 대표이사를 새로 선임하거나 교체하기로 결의한 내용을 기록하는 법인 대표이사 변경 결의서 양식입니다.",
+      "usage": "대표이사가 바뀔 때 결의 내용을 남겨 두는 서식입니다. 기존 대표이사와 새 대표이사의 인적사항, 변경 사유, 취임일, 결의 방법을 적고 서명합니다. 선임 기관과 등기 절차는 정관 규정에 따라 다르므로 법무사나 등기소 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 50458,
+        "docx": 38582,
+        "hwpx": 9669
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "법인명과 결의 일시, 장소를 적습니다.",
+        "기존 대표이사와 새 대표이사를 적습니다.",
+        "변경 사유와 취임일을 적습니다.",
+        "결의 방법을 적고 날짜와 서명을 합니다."
+      ],
+      "faq": [
+        {
+          "q": "누가 대표이사를 뽑나요?",
+          "a": "정관에 따라 이사회 또는 주주총회에서 정합니다. 우리 법인의 정관 규정을 먼저 확인하십시오."
+        },
+        {
+          "q": "새 대표이사의 취임 승낙서도 필요한가요?",
+          "a": "등기 신청 때 요구될 수 있습니다. 필요한 서류는 등기소 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 결의 개요",
+          "items": [
+            "법인명",
+            "결의 기관",
+            "결의 일시",
+            "결의 장소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 대표이사 변경 내용",
+          "items": [
+            "기존 대표이사",
+            "퇴임일",
+            "새 대표이사",
+            "취임일",
+            "새 대표이사 주소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 변경 사유",
+          "items": [],
+          "note": "대표이사를 바꾸는 이유를 간단히 적으십시오."
+        },
+        {
+          "title": "4. 결의 방법",
+          "items": [
+            "참석 인원",
+            "찬성 인원"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "director-acceptance",
+        "director-resignation-letter",
+        "board-minutes",
+        "corporate-seal-report-poa"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-14T19:38:51+09:00",
+      "updated_at": "2026-12-14T19:38:51+09:00",
       "downloads": 0
     },
     {
@@ -32898,6 +33106,107 @@
       "downloads": 0
     },
     {
+      "id": "lease-key-handover-confirmation",
+      "title": "임대차 열쇠·출입수단 인수인계 확인서",
+      "category": "estate",
+      "subcategory": "lease",
+      "tags": [
+        "열쇠인수인계",
+        "도어락비밀번호",
+        "출입카드반납",
+        "임대차열쇠확인",
+        "퇴거열쇠반납"
+      ],
+      "summary": "입주나 퇴거 때 열쇠·카드키·도어락 등 출입수단을 주고받은 내역을 적는 임대차 열쇠·출입수단 인수인계 확인서 양식입니다.",
+      "usage": "이사 날 열쇠를 주고받은 사실이 남지 않아 나중에 다툼이 생기는 일을 줄이는 서식입니다. 물건의 주소, 임대인과 임차인, 인수인계 일시, 열쇠·카드키 수량을 적고 양쪽이 서명합니다. 도어락 비밀번호 자체는 이 서식에 적지 말고 따로 안전하게 전달하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 55747,
+        "docx": 38719,
+        "hwpx": 9982
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "물건 주소와 인수인계 일시를 적습니다.",
+        "임대인과 임차인의 이름, 연락처를 적습니다.",
+        "열쇠·카드키 등 종류와 수량을 표에 적습니다.",
+        "비밀번호는 적지 않고 변경 여부만 표시합니다.",
+        "날짜를 적고 양쪽이 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "도어락 비밀번호도 적어야 하나요?",
+          "a": "적지 않는 편이 안전합니다. 변경 여부만 표시하고 비밀번호는 따로 전달하십시오."
+        },
+        {
+          "q": "열쇠를 복사한 것이 있으면요?",
+          "a": "복사본도 수량에 포함해 적고 비고란에 복사 사실을 남깁니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 물건 및 당사자",
+          "items": [
+            "물건 주소",
+            "임대인",
+            "연락처",
+            "임차인",
+            "인수인계 일시"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 인수인계 내역",
+          "items": [
+            "종류",
+            "수량"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 도어락 비밀번호 변경",
+          "items": [
+            "변경 여부",
+            "변경일"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "move-in-checklist",
+        "move-out-checklist",
+        "lease-restoration-cost-statement",
+        "management-fee-settlement-confirmation"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-14T19:38:53+09:00",
+      "updated_at": "2026-12-14T19:38:53+09:00",
+      "downloads": 0
+    },
+    {
       "id": "lease-renewal-contract",
       "title": "임대차 계약 갱신계약서",
       "category": "estate",
@@ -37706,6 +38015,101 @@
         "consulting-contract"
       ],
       "seal": true
+    },
+    {
+      "id": "neighbor-parking-cooperation-request",
+      "title": "이웃 주차 협조 요청서",
+      "category": "personal",
+      "subcategory": "life",
+      "tags": [
+        "주차협조요청",
+        "이웃주차",
+        "주차문제",
+        "주차양해",
+        "이중주차요청"
+      ],
+      "summary": "주차 때문에 불편이 생겼을 때 이웃에게 정중하게 협조를 부탁하는 이웃 주차 협조 요청서 양식입니다.",
+      "usage": "빌라나 아파트에서 출입구·주차 칸을 막는 일이 반복될 때 감정을 줄이고 사실을 알리는 서식입니다. 요청하는 사람의 호수, 불편이 생긴 위치와 시간대, 부탁하는 내용을 적어 우편함이나 문에 붙입니다. 관리규약이 있다면 관리사무소 안내를 먼저 확인하고, 상대를 비난하는 표현은 쓰지 않는 것이 좋습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 44724,
+        "docx": 38428,
+        "hwpx": 9280
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "요청하는 사람의 호수와 연락 방법을 적습니다.",
+        "불편이 생긴 위치와 시간대를 적습니다.",
+        "부탁하는 내용을 구체적으로 적습니다.",
+        "감사 인사를 적고 날짜를 남깁니다."
+      ],
+      "faq": [
+        {
+          "q": "차량 번호를 적어도 되나요?",
+          "a": "특정 차량을 지목하기보다 위치와 시간대만 적는 편이 갈등을 줄입니다."
+        },
+        {
+          "q": "어디에 붙이면 좋나요?",
+          "a": "공용 게시판이나 해당 세대 우편함처럼 해당자만 볼 수 있는 곳이 무난합니다. 관리규약을 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 요청하는 사람",
+          "items": [
+            "호수",
+            "연락 방법"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 불편한 상황",
+          "items": [
+            "위치",
+            "시간대",
+            "횟수"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 부탁드리는 내용",
+          "items": [],
+          "note": "원하는 행동을 구체적으로, 정중한 말투로 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "noise-complaint",
+        "neighbor-renovation-notice",
+        "family-event-notice",
+        "lost-property-report"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-14T19:38:56+09:00",
+      "updated_at": "2026-12-14T19:38:56+09:00",
+      "downloads": 0
     },
     {
       "id": "neighbor-renovation-notice",
@@ -63577,6 +63981,119 @@
       "warnings": [],
       "created_at": "2026-11-20T12:58:17+09:00",
       "updated_at": "2026-11-20T12:58:17+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-dependent-student-enrollment-confirmation",
+      "title": "연말정산 부양가족 재학 확인서",
+      "category": "public",
+      "subcategory": "family",
+      "tags": [
+        "연말정산재학확인",
+        "부양가족재학",
+        "대학생부양가족",
+        "재학확인서",
+        "교육비공제"
+      ],
+      "summary": "연말정산에서 학교에 다니는 부양가족의 학교·학년·재학 기간을 적어 회사에 내는 연말정산 부양가족 재학 확인서 양식입니다.",
+      "usage": "자녀나 형제자매가 학교에 다니는 사실을 회사에 알려야 할 때 쓰는 확인서입니다. 부양가족의 인적사항, 학교 이름과 학년, 재학 기간, 학비 부담 내역을 적고 서명해 급여 담당자에게 냅니다. 재학 증명 서류가 따로 필요한지, 공제 가능 여부는 회사 급여 담당 부서나 국세청 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 59810,
+        "docx": 38755,
+        "hwpx": 10005
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "신고인의 성명과 소속, 연락처를 적습니다.",
+        "부양가족의 성명, 생년월일, 관계를 적습니다.",
+        "학교 이름과 학년, 재학 기간을 적습니다.",
+        "학비를 낸 내역이 있으면 표에 적습니다.",
+        "날짜를 적고 서명해 급여 담당자에게 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "재학증명서도 같이 내야 하나요?",
+          "a": "회사마다 요구가 다릅니다. 급여 담당 부서에 제출 서류를 먼저 확인하십시오."
+        },
+        {
+          "q": "휴학 중이면 어떻게 적나요?",
+          "a": "재학 기간란에 휴학 기간을 함께 적고 비고란에 사유를 남기면 됩니다. 공제 여부는 담당 부서에 문의하십시오."
+        },
+        {
+          "q": "학비를 낸 사람이 다르면 어떻게 하나요?",
+          "a": "학비 부담 내역란에 실제 낸 사람과 금액을 적습니다. 공제 적용은 국세청 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 신고인",
+          "items": [
+            "성명",
+            "소속 부서",
+            "사번",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 재학 중인 부양가족",
+          "items": [
+            "생년월일",
+            "관계",
+            "학교 이름",
+            "학년",
+            "재학 기간"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 학비 부담 내역",
+          "items": [
+            "납부 항목",
+            "납부일",
+            "금액"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 비고",
+          "items": [],
+          "note": "휴학·편입 등 재학 상태가 바뀐 일이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-education-expense-submission",
+        "year-end-dependent-income-statement",
+        "year-end-dependent-duplicate-check",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-14T19:38:46+09:00",
+      "updated_at": "2026-12-14T19:38:46+09:00",
       "downloads": 0
     },
     {

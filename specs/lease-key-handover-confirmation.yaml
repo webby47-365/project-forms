@@ -1,0 +1,79 @@
+id: lease-key-handover-confirmation
+title: 임대차 열쇠·출입수단 인수인계 확인서
+category: estate
+subcategory: lease
+tags: [열쇠인수인계, 도어락비밀번호, 출입카드반납, 임대차열쇠확인, 퇴거열쇠반납]
+summary: 입주나 퇴거 때 열쇠·카드키·도어락 등 출입수단을 주고받은 내역을 적는 임대차 열쇠·출입수단 인수인계 확인서 양식입니다.
+usage: >
+  이사 날 열쇠를 주고받은 사실이 남지 않아 나중에 다툼이 생기는 일을 줄이는 서식입니다.
+  물건의 주소, 임대인과 임차인, 인수인계 일시, 열쇠·카드키 수량을 적고 양쪽이 서명합니다.
+  도어락 비밀번호 자체는 이 서식에 적지 말고 따로 안전하게 전달하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 물건 주소와 인수인계 일시를 적습니다.
+  - 임대인과 임차인의 이름, 연락처를 적습니다.
+  - 열쇠·카드키 등 종류와 수량을 표에 적습니다.
+  - 비밀번호는 적지 않고 변경 여부만 표시합니다.
+  - 날짜를 적고 양쪽이 서명합니다.
+faq:
+  - q: 도어락 비밀번호도 적어야 하나요?
+    a: 적지 않는 편이 안전합니다. 변경 여부만 표시하고 비밀번호는 따로 전달하십시오.
+  - q: 열쇠를 복사한 것이 있으면요?
+    a: 복사본도 수량에 포함해 적고 비고란에 복사 사실을 남깁니다.
+related: [move-in-checklist, move-out-checklist, lease-restoration-cost-statement, management-fee-settlement-confirmation]
+blocks:
+  - type: doc_title
+    text: 임대차 열쇠·출입수단 인수인계 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 물건 및 당사자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [0, 1, 0, 3]
+    rows:
+      - ["물건 주소", "", "", ""]
+      - ["임대인", "", "연락처", ""]
+      - ["임차인", "", "연락처", ""]
+      - ["인수인계 일시", "", "구분", ""]
+    sample_rows:
+      - ["", "서울시 마포구 샘플로 3, 101호", "", ""]
+      - ["", "박민준", "", "010-1234-5678"]
+      - ["", "이수현", "", "010-2345-6789"]
+      - ["", "2026-12-20 11:00", "", "입주"]
+  - type: subtitle
+    text: 2. 인수인계 내역
+  - type: table
+    widths: [10, 30, 15, 45]
+    header: ["No", 종류, 수량, 비고]
+    empty_rows: 5
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "현관 열쇠", "2개", "예비 1개 포함"]
+      - ["2", "공동현관 카드키", "1개", ""]
+      - ["3", "우편함 열쇠", "1개", ""]
+  - type: subtitle
+    text: 3. 도어락 비밀번호 변경
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["변경 여부", "", "변경일", ""]
+    sample_rows:
+      - ["", "변경함", "", "2026-12-20"]
+  - type: para
+    text: 위 출입수단을 인수인계하였음을 확인합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월   20 일
+  - type: sign_line
+    labels: ["임대인", "임차인"]
+    sample_names: [박민준, 이수현]
+  - type: notice
+    text: 도어락 비밀번호는 이 서식에 적지 말고 따로 안전하게 전달하십시오.

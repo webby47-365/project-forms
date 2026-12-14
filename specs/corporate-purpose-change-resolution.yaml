@@ -1,0 +1,78 @@
+id: corporate-purpose-change-resolution
+title: 법인 사업목적 변경 결의서
+category: corp
+subcategory: startup
+tags: [사업목적변경, 목적변경결의서, 정관변경, 법인목적추가, 법인등기]
+summary: 법인이 사업목적을 추가하거나 삭제하기로 결의한 내용을 기록하는 법인 사업목적 변경 결의서 양식입니다.
+usage: >
+  새 사업을 시작하며 정관의 사업목적을 바꿀 때 변경 결의 내용을 남기는 서식입니다.
+  결의 일시와 장소, 변경 전후 사업목적, 결의 방법을 적고 대표이사가 서명합니다.
+  정관 변경 절차와 등기 신청 방법은 법인 형태와 정관 규정에 따라 다르므로 법무사나 등기소 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 법인명과 결의 일시, 장소를 적습니다.
+  - 추가하거나 삭제할 사업목적을 표에 적습니다.
+  - 결의 방법과 참석 주주 수를 적습니다.
+  - 날짜를 적고 대표이사가 서명합니다.
+faq:
+  - q: 이 서식만 내면 등기가 끝나나요?
+    a: 아닙니다. 결의서는 내부 기록이며 등기 신청은 별도 절차입니다. 등기소 안내를 확인하십시오.
+  - q: 사업목적은 어떻게 적어야 하나요?
+    a: 실제로 할 사업을 구체적으로 적습니다. 인허가가 필요한 업종은 관련 기관의 요건을 먼저 확인하십시오.
+related: [shareholder-meeting-minutes, board-minutes, corporate-name-change-resolution, articles-of-incorporation]
+blocks:
+  - type: doc_title
+    text: 법인 사업목적 변경 결의서
+    spaced: false
+  - type: subtitle
+    text: 1. 결의 개요
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [2, 1, 2, 3]
+    rows:
+      - ["법인명", "", "대표이사", ""]
+      - ["결의 일시", "", "결의 장소", ""]
+      - ["본점 주소", "", "", ""]
+    sample_rows:
+      - ["", "(주)한빛커머스", "", "홍길동"]
+      - ["", "2026-12-10 10:00", "", "본점 회의실"]
+      - ["", "서울시 중구 샘플로 1", "", ""]
+  - type: subtitle
+    text: 2. 사업목적 변경 내용
+  - type: table
+    widths: [10, 20, 70]
+    header: ["No", 구분, 사업목적]
+    empty_rows: 5
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "추가", "전자상거래업"]
+      - ["2", "추가", "소프트웨어 개발 및 공급업"]
+      - ["3", "삭제", "도소매업"]
+  - type: subtitle
+    text: 3. 결의 방법
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["결의 기관", "", "참석 주주 수", ""]
+      - ["찬성 수", "", "반대 수", ""]
+    sample_rows:
+      - ["", "임시 주주총회", "", "3명"]
+      - ["", "3명", "", "0명"]
+  - type: para
+    text: 위와 같이 사업목적 변경을 결의하였음을 확인합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월   10 일
+  - type: sign_line
+    label: 대표이사
+    sample_names: [홍길동]
+  - type: notice
+    text: 정관 변경과 등기 절차는 법인 형태와 정관 규정에 따라 다르므로 등기소·법무사 안내를 확인하십시오.

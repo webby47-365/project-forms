@@ -3,10 +3,50 @@
 <channel>
 <title>무료서식 다운로드 — 최근 추가 서식</title>
 <link>https://freeforms.kr/</link>
-<description>회원가입 없이 내려받는 무료 문서 양식 634종. 새로 추가된 서식을 알려드립니다.</description>
+<description>회원가입 없이 내려받는 무료 문서 양식 639종. 새로 추가된 서식을 알려드립니다.</description>
 <language>ko</language>
 <atom:link href="https://freeforms.kr/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0900</lastBuildDate>
+<item>
+<title>이웃 주차 협조 요청서</title>
+<link>https://freeforms.kr/form/neighbor-parking-cooperation-request/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/neighbor-parking-cooperation-request/</guid>
+<category>개인 · 생활·가정</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+<description>주차 때문에 불편이 생겼을 때 이웃에게 정중하게 협조를 부탁하는 이웃 주차 협조 요청서 양식입니다.</description>
+</item>
+<item>
+<title>임대차 열쇠·출입수단 인수인계 확인서</title>
+<link>https://freeforms.kr/form/lease-key-handover-confirmation/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/lease-key-handover-confirmation/</guid>
+<category>부동산 · 임대·매매</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+<description>입주나 퇴거 때 열쇠·카드키·도어락 등 출입수단을 주고받은 내역을 적는 임대차 열쇠·출입수단 인수인계 확인서 양식입니다.</description>
+</item>
+<item>
+<title>법인 대표이사 변경 결의서</title>
+<link>https://freeforms.kr/form/corporate-representative-change-resolution/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/corporate-representative-change-resolution/</guid>
+<category>기업 · 창업·법인</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+<description>법인이 대표이사를 새로 선임하거나 교체하기로 결의한 내용을 기록하는 법인 대표이사 변경 결의서 양식입니다.</description>
+</item>
+<item>
+<title>법인 사업목적 변경 결의서</title>
+<link>https://freeforms.kr/form/corporate-purpose-change-resolution/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/corporate-purpose-change-resolution/</guid>
+<category>기업 · 창업·법인</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+<description>법인이 사업목적을 추가하거나 삭제하기로 결의한 내용을 기록하는 법인 사업목적 변경 결의서 양식입니다.</description>
+</item>
+<item>
+<title>연말정산 부양가족 재학 확인서</title>
+<link>https://freeforms.kr/form/year-end-dependent-student-enrollment-confirmation/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/year-end-dependent-student-enrollment-confirmation/</guid>
+<category>공공 · 가족·주민등록</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+<description>연말정산에서 학교에 다니는 부양가족의 학교·학년·재학 기간을 적어 회사에 내는 연말정산 부양가족 재학 확인서 양식입니다.</description>
+</item>
 <item>
 <title>연말정산 근로소득 원천징수영수증 수령 확인서</title>
 <link>https://freeforms.kr/form/year-end-withholding-receipt-delivery-confirmation/</link>
@@ -206,46 +246,6 @@
 <category>공공 · 인허가·영업신고</category>
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
 <description>영업장 지도·점검에서 받은 지적사항을 고친 뒤 조치 내용과 증빙을 담당 기관에 알리는 시정 결과 보고서 양식입니다.</description>
-</item>
-<item>
-<title>법인 본점 이전 결의서</title>
-<link>https://freeforms.kr/form/corporate-headquarters-relocation-resolution/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/corporate-headquarters-relocation-resolution/</guid>
-<category>기업 · 창업·법인</category>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-<description>법인이 본점 소재지를 옮기기로 결정할 때 이전 장소와 시기, 정관 변경 여부를 기록하는 결의서 양식입니다.</description>
-</item>
-<item>
-<title>준공(완료) 검사 요청서</title>
-<link>https://freeforms.kr/form/completion-inspection-request/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/completion-inspection-request/</guid>
-<category>공공 · 조달·입찰</category>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-<description>계약한 공사·용역을 마친 뒤 발주 기관에 준공(완료) 검사를 요청하는 요청서 양식입니다.</description>
-</item>
-<item>
-<title>복지시설 사진·영상 촬영 및 이용 동의서</title>
-<link>https://freeforms.kr/form/welfare-facility-photo-video-consent/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/welfare-facility-photo-video-consent/</guid>
-<category>의료·복지 · 동의·신청</category>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-<description>복지시설이 이용자의 행사·프로그램 사진과 영상을 찍고 쓰기 전에 이용자나 보호자에게 받는 촬영·이용 동의서 양식입니다.</description>
-</item>
-<item>
-<title>기부금 영수증 재발급 요청서</title>
-<link>https://freeforms.kr/form/year-end-donation-receipt-reissue-request/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/year-end-donation-receipt-reissue-request/</guid>
-<category>기업 · 회계·세무</category>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-<description>연말정산에 쓸 기부금 영수증을 잃어버렸거나 내용이 틀렸을 때 기부 단체에 재발급·정정을 요청하는 요청서 양식입니다.</description>
-</item>
-<item>
-<title>통학버스 이용 신청서</title>
-<link>https://freeforms.kr/form/school-bus-use-application/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/school-bus-use-application/</guid>
-<category>교육 · 학교·학원</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
-<description>학생의 승하차 장소와 이용 요일, 보호자 연락처를 적어 학교나 학원에 내는 통학버스 이용 신청서 양식입니다.</description>
 </item>
 </channel>
 </rss>
