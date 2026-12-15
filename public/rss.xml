@@ -3,10 +3,18 @@
 <channel>
 <title>무료서식 다운로드 — 최근 추가 서식</title>
 <link>https://freeforms.kr/</link>
-<description>회원가입 없이 내려받는 무료 문서 양식 639종. 새로 추가된 서식을 알려드립니다.</description>
+<description>회원가입 없이 내려받는 무료 문서 양식 640종. 새로 추가된 서식을 알려드립니다.</description>
 <language>ko</language>
 <atom:link href="https://freeforms.kr/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0900</lastBuildDate>
+<item>
+<title>연말정산 비과세 수당 수령 확인서</title>
+<link>https://freeforms.kr/form/year-end-nontaxable-allowance-confirmation/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/year-end-nontaxable-allowance-confirmation/</guid>
+<category>기업 · 회계·세무</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+<description>연말정산 전에 근로자가 올해 받은 식대·자가운전보조금·육아수당 등 비과세 수당의 항목과 월별 금액을 회사와 맞춰 보는 비과세 수당 수령 확인서 양식입니다.</description>
+</item>
 <item>
 <title>이웃 주차 협조 요청서</title>
 <link>https://freeforms.kr/form/neighbor-parking-cooperation-request/</link>
@@ -238,14 +246,6 @@
 <category>법률 · 통지·증명</category>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
 <description>위촉 업무·위촉기간·보수를 위촉한 기관이 증명하는 위촉증명서 양식으로, 금융기관 제출용으로 쓸 수 있습니다.</description>
-</item>
-<item>
-<title>지도·점검 지적사항 시정 결과 보고서</title>
-<link>https://freeforms.kr/form/inspection-corrective-action-report/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/inspection-corrective-action-report/</guid>
-<category>공공 · 인허가·영업신고</category>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-<description>영업장 지도·점검에서 받은 지적사항을 고친 뒤 조치 내용과 증빙을 담당 기관에 알리는 시정 결과 보고서 양식입니다.</description>
 </item>
 </channel>
 </rss>

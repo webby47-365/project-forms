@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:38:56+09:00",
-  "count": 639,
+  "generated_at": "2026-12-16T01:37:29+09:00",
+  "count": 640,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -65645,6 +65645,112 @@
       "warnings": [],
       "created_at": "2026-11-17T14:02:16+09:00",
       "updated_at": "2026-11-17T14:02:16+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-nontaxable-allowance-confirmation",
+      "title": "연말정산 비과세 수당 수령 확인서",
+      "category": "corp",
+      "subcategory": "finance",
+      "tags": [
+        "연말정산",
+        "비과세",
+        "식대",
+        "자가운전보조금",
+        "수당확인"
+      ],
+      "summary": "연말정산 전에 근로자가 올해 받은 식대·자가운전보조금·육아수당 등 비과세 수당의 항목과 월별 금액을 회사와 맞춰 보는 비과세 수당 수령 확인서 양식입니다.",
+      "usage": "급여명세서에 비과세로 처리된 수당이 실제 수령 내역과 맞는지 연말정산 전에 확인하는 서식입니다. 수당 항목, 지급 기간, 월 지급액, 연간 합계를 한 줄씩 적고 회사 담당자와 근로자가 각각 확인합니다. 이직이나 중도 입사로 근무 기간이 나뉜 경우에는 근무 기간을 따로 적으십시오. 비과세 한도와 요건은 세법과 회사 규정에 따라 달라지므로 담당 부서와 국세청 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 60503,
+        "docx": 38843,
+        "hwpx": 10275
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "근로자 성명과 소속, 귀속 연도를 적습니다.",
+        "급여명세서를 보고 비과세 수당 항목을 한 줄씩 적습니다.",
+        "지급 기간과 월 지급액, 연간 합계를 적습니다.",
+        "서로 다른 점은 비고란에 적고 담당자 확인을 받습니다."
+      ],
+      "faq": [
+        {
+          "q": "월별 금액이 달라도 한 줄에 적나요?",
+          "a": "월마다 다르면 평균이 아니라 연간 합계를 적고 비고란에 변동 사유를 남깁니다."
+        },
+        {
+          "q": "중도 입사자는 어떻게 적나요?",
+          "a": "입사일부터 연말까지 기간을 지급 기간에 적습니다. 전 직장 수당은 전 직장 근로소득 자료로 따로 냅니다."
+        },
+        {
+          "q": "회사 기록과 금액이 다르면 어떻게 하나요?",
+          "a": "비고란에 차이를 적고 급여명세서를 첨부해 담당 부서에 정정을 요청하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 근로자 정보",
+          "items": [
+            "성명",
+            "소속",
+            "직위",
+            "귀속 연도",
+            "근무 기간",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 비과세 수당 내역",
+          "items": [
+            "수당 항목",
+            "지급 기간",
+            "월 지급액",
+            "연간 합계",
+            "비과세 합계",
+            "첨부 자료"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 확인 사항",
+          "items": [],
+          "note": "회사 기록과 다른 점이나 중간에 바뀐 수당이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-previous-employer-withholding-submission",
+        "year-end-correction-request",
+        "year-end-tax-checklist",
+        "year-end-document-receipt-ledger"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-16T01:37:29+09:00",
+      "updated_at": "2026-12-16T01:37:29+09:00",
       "downloads": 0
     },
     {

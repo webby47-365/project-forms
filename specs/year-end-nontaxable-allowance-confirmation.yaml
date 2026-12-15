@@ -1,0 +1,77 @@
+id: year-end-nontaxable-allowance-confirmation
+title: 연말정산 비과세 수당 수령 확인서
+category: corp
+subcategory: finance
+tags: [연말정산, 비과세, 식대, 자가운전보조금, 수당확인]
+summary: 연말정산 전에 근로자가 올해 받은 식대·자가운전보조금·육아수당 등 비과세 수당의 항목과 월별 금액을 회사와 맞춰 보는 비과세 수당 수령 확인서 양식입니다.
+usage: >
+  급여명세서에 비과세로 처리된 수당이 실제 수령 내역과 맞는지 연말정산 전에 확인하는 서식입니다.
+  수당 항목, 지급 기간, 월 지급액, 연간 합계를 한 줄씩 적고 회사 담당자와 근로자가 각각 확인합니다.
+  이직이나 중도 입사로 근무 기간이 나뉜 경우에는 근무 기간을 따로 적으십시오.
+  비과세 한도와 요건은 세법과 회사 규정에 따라 달라지므로 담당 부서와 국세청 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 근로자 성명과 소속, 귀속 연도를 적습니다.
+  - 급여명세서를 보고 비과세 수당 항목을 한 줄씩 적습니다.
+  - 지급 기간과 월 지급액, 연간 합계를 적습니다.
+  - 서로 다른 점은 비고란에 적고 담당자 확인을 받습니다.
+faq:
+  - q: 월별 금액이 달라도 한 줄에 적나요?
+    a: 월마다 다르면 평균이 아니라 연간 합계를 적고 비고란에 변동 사유를 남깁니다.
+  - q: 중도 입사자는 어떻게 적나요?
+    a: 입사일부터 연말까지 기간을 지급 기간에 적습니다. 전 직장 수당은 전 직장 근로소득 자료로 따로 냅니다.
+  - q: 회사 기록과 금액이 다르면 어떻게 하나요?
+    a: 비고란에 차이를 적고 급여명세서를 첨부해 담당 부서에 정정을 요청하십시오.
+related: [year-end-previous-employer-withholding-submission, year-end-correction-request, year-end-tax-checklist, year-end-document-receipt-ledger]
+blocks:
+  - type: doc_title
+    text: 연말정산 비과세 수당 수령 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 근로자 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속", ""]
+      - ["직위", "", "귀속 연도", ""]
+      - ["근무 기간", "", "연락처", ""]
+    sample_rows:
+      - ["", "홍길동", "", "(주)한빛커머스 영업팀"]
+      - ["", "과장", "", "2026년"]
+      - ["", "2026.01~12", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 비과세 수당 내역
+  - type: table
+    widths: [7, 22, 21, 16, 17, 17]
+    header: ["No", 수당 항목, 지급 기간, 월 지급액, 연간 합계, 비고]
+    empty_rows: 5
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "식대", "2026.01~12", "200,000", "2,400,000", ""]
+      - ["2", "자가운전보조금", "2026.01~12", "200,000", "2,400,000", ""]
+      - ["3", "육아수당", "2026.03~12", "100,000", "1,000,000", "3월부터"]
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["비과세 합계", "", "첨부 자료", ""]
+    sample_rows:
+      - ["", "5,800,000원", "", "급여명세서 12부"]
+  - type: subtitle
+    text: 3. 확인 사항
+  - type: textbox
+    hint: "회사 기록과 다른 점이나 중간에 바뀐 수당이 있으면 적으십시오."
+    height_mm: 22
+    sample_text: "육아수당은 3월부터 지급되어 연간 합계가 10개월분입니다. 그 외 항목은 급여명세서와 같습니다."
+  - type: date_line
+    sample_text: 2026 년   12 월   15 일
+  - type: sign_line
+    labels: ["근로자", "담당자"]
+    sample_names: [홍길동, 김서연]
+  - type: notice
+    text: 비과세 한도와 요건은 세법과 회사 규정을 확인하십시오.
