@@ -1,0 +1,70 @@
+id: credit-inquiry-consent
+title: 거래처 신용 조회 동의서
+category: corp
+subcategory: sales
+tags: [신용조회, 거래처, 여신, 동의서, 신용평가]
+summary: 외상 거래나 여신 한도를 정하기 전에 거래처의 신용 정보를 조회하는 것에 대해 상대 사업자의 동의를 받는 신용 조회 동의서 양식입니다.
+usage: >
+  거래를 시작하기 전 상대 사업자의 신용 상태를 확인하려면 먼저 동의를 받아 두는 것이 안전합니다.
+  조회 목적, 조회 항목, 보유·이용 기간을 구체적으로 적고 거래처 대표가 서명합니다.
+  조회 가능한 정보와 절차는 신용정보 관련 법령과 조회 기관의 규정을 따르므로 기관 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 조회하는 회사와 동의하는 거래처 정보를 적습니다.
+  - 조회 목적과 조회할 정보 범위를 적습니다.
+  - 정보를 보관하고 쓰는 기간을 적습니다.
+  - 거래처 대표가 날짜를 적고 서명합니다.
+faq:
+  - q: 동의를 거절하면 거래할 수 없나요?
+    a: 동의는 자유롭게 정할 수 있습니다. 다만 거절하면 외상 한도 등 거래 조건이 달라질 수 있음을 미리 알려 주십시오.
+  - q: 조회 기간은 얼마로 적나요?
+    a: 거래 목적에 필요한 최소 기간으로 적습니다. 거래가 끝나면 지체 없이 파기하는 것을 원칙으로 합니다.
+related: [credit-limit-request, vendor-registration, sales-contract, privacy-consent-third]
+blocks:
+  - type: doc_title
+    text: 거래처 신용 조회 동의서
+    spaced: false
+  - type: subtitle
+    text: 1. 당사자 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["조회 회사", "", "담당자", ""]
+      - ["거래처 상호", "", "대표자", ""]
+      - ["사업자번호", "", "연락처", ""]
+    sample_rows:
+      - ["", "(주)한빛커머스", "", "김서연"]
+      - ["", "(주)새길데이터", "", "박민준"]
+      - ["", "000-00-00000", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 조회 목적과 범위
+  - type: grid
+    widths: [16, 84]
+    label_cols: [0]
+    row_height_mm: 10
+    rows:
+      - ["조회 목적", ""]
+      - ["조회 항목", ""]
+      - ["보유·이용 기간", ""]
+    sample_rows:
+      - ["", "외상 거래 및 여신 한도 결정"]
+      - ["", "기업 신용등급, 연체 여부, 거래 이력"]
+      - ["", "거래 종료 후 1개월까지"]
+  - type: subtitle
+    text: 3. 동의 사항
+  - type: kv_list
+    items:
+      - "위 목적에 한하여 신용 정보를 조회하는 것에 동의합니다."
+      - "조회한 정보는 목적 외로 쓰지 않으며 기간이 지나면 파기합니다."
+      - "동의를 거절할 수 있으며, 거절 시 거래 조건이 달라질 수 있음을 안내받았습니다."
+  - type: date_line
+    sample_text: 2026 년   12 월   16 일
+  - type: sign_line
+    labels: ["거래처 대표"]
+    sample_names: [박민준]
+  - type: notice
+    text: 조회 가능한 정보와 절차는 관련 법령과 조회 기관의 안내를 확인하십시오.

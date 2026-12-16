@@ -1,0 +1,76 @@
+id: civil-petition-receipt-certificate-request
+title: 민원 접수 확인서 발급 요청서
+category: public
+subcategory: civil
+tags: [민원접수, 접수확인서, 접수증, 민원발급, 민원처리]
+summary: 이미 낸 민원이 언제 어떤 번호로 접수되었는지 확인하는 접수 확인서를 관할 기관에 요청할 때 쓰는 발급 요청서 양식입니다.
+usage: >
+  민원을 제출한 뒤 접수 사실을 증빙해야 할 때 접수 확인서 발급을 요청하는 서식입니다.
+  민원 제목, 접수일, 접수번호(알고 있다면), 제출 방법을 적고 확인서가 필요한 이유와 제출처를 밝힙니다.
+  접수번호를 모르면 접수일과 제목만 정확히 적어도 됩니다. 발급 가능 여부와 수수료는 기관마다 다르므로 담당 부서에 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 요청인의 성명과 연락처를 적습니다.
+  - 민원 제목과 접수일, 접수번호를 적습니다.
+  - 확인서가 필요한 이유와 제출처를 적습니다.
+  - 받을 방법(방문·우편·전자우편)을 고르고 서명합니다.
+faq:
+  - q: 접수번호를 몰라도 요청할 수 있나요?
+    a: 접수일과 민원 제목, 제출 방법을 적으면 담당자가 찾아 줍니다. 가능하면 제출 당시 받은 안내 문자를 함께 보관하십시오.
+  - q: 대리인이 요청해도 되나요?
+    a: 대리 요청은 위임장과 신분 확인이 필요할 수 있습니다. 기관 안내를 먼저 확인하십시오.
+related: [civil-petition-reply-request, civil-petition-delay-reminder, civil-petition-supplement-submission, civil-petition-objection]
+blocks:
+  - type: doc_title
+    text: 민원 접수 확인서 발급 요청서
+    spaced: false
+  - type: subtitle
+    text: 1. 요청인 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [2, 1, 2, 3]
+    rows:
+      - ["성명", "", "연락처", ""]
+      - ["생년월일", "", "전자우편", ""]
+      - ["주소", "", "", ""]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "1985-05-20", "", "gildong@example.com"]
+      - ["", "서울시 ○○구 ○○로 1", "", ""]
+  - type: subtitle
+    text: 2. 민원 접수 내용
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [0, 1, 0, 3]
+    rows:
+      - ["민원 제목", "", "", ""]
+      - ["접수일", "", "접수번호", ""]
+      - ["제출 방법", "", "접수 기관", ""]
+    sample_rows:
+      - ["", "골목길 가로등 보수 요청", "", ""]
+      - ["", "2026-12-01", "", "2026-000123"]
+      - ["", "온라인 제출", "", "○○구청 민원과"]
+  - type: subtitle
+    text: 3. 발급 사유 및 제출처
+  - type: textbox
+    hint: "확인서가 필요한 이유와 제출할 곳을 적으십시오."
+    height_mm: 24
+    sample_text: "민원 제출 사실을 증빙하기 위해 필요하며, 마을 자치회에 제출할 예정입니다."
+  - type: para
+    text: 위와 같이 민원 접수 확인서의 발급을 요청합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월   16 일
+  - type: sign_line
+    labels: ["요청인"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 발급 가능 여부와 수수료는 접수 기관의 안내를 확인하십시오.
