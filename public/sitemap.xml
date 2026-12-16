@@ -14,7 +14,7 @@
   <url><loc>https://freeforms.kr/category/public/family/</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/tax/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/insurance/</loc><lastmod>2026-12-10</lastmod><priority>0.6</priority></url>
-  <url><loc>https://freeforms.kr/category/public/procure/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://freeforms.kr/category/public/procure/</loc><lastmod>2026-12-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/vehicle/</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/permit/</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/estate/lease/</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
@@ -510,6 +510,7 @@
   <url><loc>https://freeforms.kr/form/return-exchange-request/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/road-repair-request/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/roommate-living-agreement/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeforms.kr/form/safety-manager-change-report/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/salary-account-change-request/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/sales-commission-statement/</loc><lastmod>2026-11-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/sales-contract/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
