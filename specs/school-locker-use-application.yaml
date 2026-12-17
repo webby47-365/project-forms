@@ -1,0 +1,61 @@
+id: school-locker-use-application
+title: 사물함 사용 신청서
+category: edu
+subcategory: school
+tags: [사물함, 사물함신청, 학교, 학원, 사용신청]
+summary: 학교나 학원에서 사물함을 배정받기 위해 학생 정보와 사용 기간을 적어 내는 신청서입니다.
+usage: >
+  사물함을 쓰려는 학생이 학교나 학원에 내는 신청 서식입니다.
+  학생 정보와 학년·반, 사용 기간, 희망 위치를 적고 보호자 확인란에 서명을 받습니다.
+  배정은 신청 순서나 기관 기준에 따라 달라질 수 있으니 안내문을 확인하십시오.
+  귀중품은 보관하지 않는 것이 좋으며 열쇠나 비밀번호는 서식에 적지 않습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 학생 이름과 학년·반을 적습니다.
+  - 사용 기간과 희망 위치를 적습니다.
+  - 보관할 물품 종류를 간단히 적습니다.
+  - 날짜를 적고 학생과 보호자가 서명합니다.
+faq:
+  - q: 사물함 번호는 직접 고르나요?
+    a: 대개 기관이 배정합니다. 희망 위치는 참고용으로만 적습니다.
+  - q: 비밀번호도 적나요?
+    a: 적지 않습니다. 열쇠와 비밀번호는 본인이 따로 관리합니다.
+related: [school-bus-use-application, student-record-card, afterschool-program-application, course-registration]
+blocks:
+  - type: doc_title
+    text: 사물함 사용 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 신청자 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["학생 성명", "", "학년·반", ""]
+      - ["사용 기간", "", "희망 위치", ""]
+    sample_rows:
+      - ["", "박민준", "", "2학년 3반"]
+      - ["", "2027-03-02 ~ 2028-02-29", "", "1층 복도"]
+  - type: subtitle
+    text: 2. 보관 물품
+  - type: textbox
+    hint: "보관할 물품 종류를 간단히 적으십시오. 귀중품은 보관하지 않습니다."
+    height_mm: 20
+    sample_text: "교과서, 체육복, 실내화"
+  - type: subtitle
+    text: 3. 사용 약속
+  - type: kv_list
+    items:
+      - "사물함은 정해진 용도로만 사용하고 청결하게 관리합니다."
+      - "분실이나 파손이 생기면 바로 담당자에게 알립니다."
+      - "사용 기간이 끝나면 비우고 반납합니다."
+  - type: date_line
+    sample_text: 2027 년   2 월   20 일
+  - type: sign_line
+    labels: ["학생", "보호자"]
+    sample_names: [박민준, 이수현]
+  - type: notice
+    text: 배정 기준과 방법은 학교·학원 안내를 확인하십시오.

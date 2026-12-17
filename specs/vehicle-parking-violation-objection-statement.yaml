@@ -1,0 +1,71 @@
+id: vehicle-parking-violation-objection-statement
+title: 주정차 위반 이의 소명서
+category: public
+subcategory: vehicle
+tags: [주정차위반, 과태료, 이의신청, 소명서, 주차단속]
+summary: 주정차 위반 단속에 이의가 있을 때 단속 정보와 당시 상황, 소명 내용을 적어 내는 서식입니다.
+usage: >
+  주정차 위반 통지를 받고 사정을 설명하려는 차량 소유자가 담당 기관에 내는 소명 서식입니다.
+  통지서의 단속 일시·장소와 차량번호를 적고 당시 상황과 소명 내용을 사실대로 씁니다.
+  받아들여지는지는 기관이 판단하며 제출 기한과 방법은 통지서 안내를 따라야 합니다.
+  사진이나 영수증 같은 자료가 있으면 목록에 적어 함께 냅니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 통지서에 적힌 단속 일시와 장소를 옮겨 적습니다.
+  - 차량번호와 소유자 정보를 적습니다.
+  - 당시 상황과 이의 이유를 사실대로 적습니다.
+  - 첨부 자료를 적고 날짜와 서명을 합니다.
+faq:
+  - q: 제출 기한이 있나요?
+    a: 통지서에 안내된 기한을 따릅니다. 기한과 제출처는 통지서에서 확인하십시오.
+  - q: 사진이 없어도 낼 수 있나요?
+    a: 낼 수 있지만 자료가 있으면 상황을 설명하기 쉽습니다.
+related: [traffic-fine-payment-proxy-confirmation, traffic-violation-driver-confirmation, toll-fee-unpaid-objection-statement, vehicle-dashcam-footage-request]
+blocks:
+  - type: doc_title
+    text: 주정차 위반 이의 소명서
+    spaced: false
+  - type: subtitle
+    text: 1. 단속 및 차량 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [2, 1, 2, 3]
+    rows:
+      - ["소유자 성명", "", "차량번호", ""]
+      - ["단속 일시", "", "통지서 번호", ""]
+      - ["단속 장소", "", "", ""]
+    sample_rows:
+      - ["", "이수현", "", "00가 0000"]
+      - ["", "2026-11-18 14:20", "", "예시-0000"]
+      - ["", "서울특별시 예시구 예시로 30 앞", "", ""]
+  - type: subtitle
+    text: 2. 소명 내용
+  - type: textbox
+    hint: "당시 상황과 이의 이유를 사실대로 적으십시오."
+    height_mm: 40
+    sample_text: "짐을 내리기 위해 잠시 정차했고 운전자는 차량 곁에 있었습니다. 단속 시간과 실제 정차 시간이 다르다고 생각해 소명합니다."
+  - type: subtitle
+    text: 3. 첨부 자료
+  - type: table
+    widths: [10, 50, 40]
+    header: ["No", 자료명, 비고]
+    empty_rows: 3
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "현장 사진", "2장"]
+  - type: para
+    text: 위 내용이 사실과 다름이 없음을 소명합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   11 월   25 일
+  - type: sign_line
+    label: 소명인
+    sample_names: [이수현]
+  - type: notice
+    text: 제출 기한과 방법은 통지서 안내를 확인하십시오.

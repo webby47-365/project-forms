@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T19:11:08+09:00",
-  "count": 646,
+  "generated_at": "2026-12-17T12:10:11+09:00",
+  "count": 651,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -6669,6 +6669,198 @@
       "warnings": [],
       "created_at": "2026-09-26T08:33:41+09:00",
       "updated_at": "2026-09-26T08:34:17+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "business-hours-change-confirmation",
+      "title": "영업시간 변경 사실 확인서",
+      "category": "public",
+      "subcategory": "permit",
+      "tags": [
+        "영업시간",
+        "영업시간변경",
+        "확인서",
+        "영업장",
+        "운영시간"
+      ],
+      "summary": "영업장의 영업시간과 휴무일이 바뀐 사실을 변경 전후로 나눠 적어 두는 확인서입니다.",
+      "usage": "매장이나 영업장의 영업시간·정기휴무일을 바꾸었을 때 변경 내용을 기록해 두거나 관련 기관, 거래처에 내는 서식입니다. 영업장 정보와 변경 전·후 시간, 적용일, 변경 사유를 적고 대표자가 서명합니다. 신고가 필요한 업종인지는 업종별 규정이 다르므로 관할 기관에 확인하십시오. 사업자등록번호 대신 상호와 소재지로 영업장을 구분합니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 49538,
+        "docx": 38543,
+        "hwpx": 9660
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "상호와 영업장 소재지를 적습니다.",
+        "변경 전 영업시간과 휴무일을 적습니다.",
+        "변경 후 영업시간과 적용일을 적습니다.",
+        "변경 사유를 적고 대표자가 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "영업시간을 바꾸면 신고해야 하나요?",
+          "a": "업종마다 다릅니다. 신고 대상인지는 관할 기관에 확인하십시오."
+        },
+        {
+          "q": "임시로 하루만 바꿔도 적나요?",
+          "a": "임시 변경은 사유란에 기간과 함께 적어 두면 됩니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 영업장 정보",
+          "items": [
+            "상호",
+            "대표자",
+            "소재지"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 변경 내용",
+          "items": [
+            "변경 전",
+            "변경 후",
+            "적용일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 변경 사유",
+          "items": [],
+          "note": "변경하게 된 사유를 간단히 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "business-name-change-confirmation",
+        "business-self-inspection-checklist",
+        "business-relocation-confirmation",
+        "business-suspension-confirmation"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-17T12:10:04+09:00",
+      "updated_at": "2026-12-17T12:10:04+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "business-item-addition-confirmation",
+      "title": "영업 품목 추가 사실 확인서",
+      "category": "public",
+      "subcategory": "permit",
+      "tags": [
+        "영업품목",
+        "품목추가",
+        "업종추가",
+        "영업확인서",
+        "취급품목"
+      ],
+      "summary": "기존 영업에 새 취급 품목이나 서비스를 추가한 사실을 날짜와 함께 기록하는 확인서입니다.",
+      "usage": "영업을 하던 중 메뉴, 상품, 서비스를 새로 추가했을 때 그 내용을 정리해 두거나 거래처·관련 기관에 내는 서식입니다. 영업장 정보, 기존 품목, 추가 품목, 추가일을 적고 대표자가 서명합니다. 품목 추가에 신고나 허가가 필요한지는 업종마다 다르므로 관할 기관에 확인하십시오. 이 확인서만으로 허가나 신고가 완료되는 것은 아닙니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 51996,
+        "docx": 38606,
+        "hwpx": 9787
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "상호와 대표자, 소재지를 적습니다.",
+        "기존에 취급하던 품목을 적습니다.",
+        "추가한 품목과 추가일을 표에 적습니다.",
+        "날짜를 적고 대표자가 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "품목을 추가하면 신고가 필요한가요?",
+          "a": "업종과 품목에 따라 다릅니다. 관할 기관에 먼저 확인하십시오."
+        },
+        {
+          "q": "추가 품목은 몇 개까지 적나요?",
+          "a": "표에 있는 칸만큼 적고, 더 많으면 별지에 이어 적습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 영업장 정보",
+          "items": [
+            "상호",
+            "대표자",
+            "소재지",
+            "기존 품목"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 추가 품목",
+          "items": [
+            "추가 품목",
+            "추가일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 추가 사유",
+          "items": [],
+          "note": "품목을 추가한 이유를 간단히 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "business-name-change-confirmation",
+        "business-premises-area-change-confirmation",
+        "business-self-inspection-checklist",
+        "permit-supplement-submission"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-17T12:10:06+09:00",
+      "updated_at": "2026-12-17T12:10:06+09:00",
       "downloads": 0
     },
     {
@@ -49549,6 +49741,94 @@
       "downloads": 0
     },
     {
+      "id": "school-locker-use-application",
+      "title": "사물함 사용 신청서",
+      "category": "edu",
+      "subcategory": "school",
+      "tags": [
+        "사물함",
+        "사물함신청",
+        "학교",
+        "학원",
+        "사용신청"
+      ],
+      "summary": "학교나 학원에서 사물함을 배정받기 위해 학생 정보와 사용 기간을 적어 내는 신청서입니다.",
+      "usage": "사물함을 쓰려는 학생이 학교나 학원에 내는 신청 서식입니다. 학생 정보와 학년·반, 사용 기간, 희망 위치를 적고 보호자 확인란에 서명을 받습니다. 배정은 신청 순서나 기관 기준에 따라 달라질 수 있으니 안내문을 확인하십시오. 귀중품은 보관하지 않는 것이 좋으며 열쇠나 비밀번호는 서식에 적지 않습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 48968,
+        "docx": 38505,
+        "hwpx": 9347
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "학생 이름과 학년·반을 적습니다.",
+        "사용 기간과 희망 위치를 적습니다.",
+        "보관할 물품 종류를 간단히 적습니다.",
+        "날짜를 적고 학생과 보호자가 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "사물함 번호는 직접 고르나요?",
+          "a": "대개 기관이 배정합니다. 희망 위치는 참고용으로만 적습니다."
+        },
+        {
+          "q": "비밀번호도 적나요?",
+          "a": "적지 않습니다. 열쇠와 비밀번호는 본인이 따로 관리합니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 신청자 정보",
+          "items": [
+            "학생 성명",
+            "학년·반",
+            "사용 기간",
+            "희망 위치"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 보관 물품",
+          "items": [],
+          "note": "보관할 물품 종류를 간단히 적으십시오. 귀중품은 보관하지 않습니다."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "school-bus-use-application",
+        "student-record-card",
+        "afterschool-program-application",
+        "course-registration"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-17T12:10:11+09:00",
+      "updated_at": "2026-12-17T12:10:11+09:00",
+      "downloads": 0
+    },
+    {
       "id": "school-transfer-request",
       "title": "전학 신청서",
       "category": "edu",
@@ -58773,6 +59053,102 @@
       "seal": true
     },
     {
+      "id": "vehicle-parking-violation-objection-statement",
+      "title": "주정차 위반 이의 소명서",
+      "category": "public",
+      "subcategory": "vehicle",
+      "tags": [
+        "주정차위반",
+        "과태료",
+        "이의신청",
+        "소명서",
+        "주차단속"
+      ],
+      "summary": "주정차 위반 단속에 이의가 있을 때 단속 정보와 당시 상황, 소명 내용을 적어 내는 서식입니다.",
+      "usage": "주정차 위반 통지를 받고 사정을 설명하려는 차량 소유자가 담당 기관에 내는 소명 서식입니다. 통지서의 단속 일시·장소와 차량번호를 적고 당시 상황과 소명 내용을 사실대로 씁니다. 받아들여지는지는 기관이 판단하며 제출 기한과 방법은 통지서 안내를 따라야 합니다. 사진이나 영수증 같은 자료가 있으면 목록에 적어 함께 냅니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 46902,
+        "docx": 38558,
+        "hwpx": 9621
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "통지서에 적힌 단속 일시와 장소를 옮겨 적습니다.",
+        "차량번호와 소유자 정보를 적습니다.",
+        "당시 상황과 이의 이유를 사실대로 적습니다.",
+        "첨부 자료를 적고 날짜와 서명을 합니다."
+      ],
+      "faq": [
+        {
+          "q": "제출 기한이 있나요?",
+          "a": "통지서에 안내된 기한을 따릅니다. 기한과 제출처는 통지서에서 확인하십시오."
+        },
+        {
+          "q": "사진이 없어도 낼 수 있나요?",
+          "a": "낼 수 있지만 자료가 있으면 상황을 설명하기 쉽습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 단속 및 차량 정보",
+          "items": [
+            "소유자 성명",
+            "차량번호",
+            "단속 일시",
+            "통지서 번호",
+            "단속 장소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 소명 내용",
+          "items": [],
+          "note": "당시 상황과 이의 이유를 사실대로 적으십시오."
+        },
+        {
+          "title": "3. 첨부 자료",
+          "items": [
+            "자료명"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "traffic-fine-payment-proxy-confirmation",
+        "traffic-violation-driver-confirmation",
+        "toll-fee-unpaid-objection-statement",
+        "vehicle-dashcam-footage-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-17T12:10:08+09:00",
+      "updated_at": "2026-12-17T12:10:08+09:00",
+      "downloads": 0
+    },
+    {
       "id": "vehicle-registration-poa",
       "title": "차량 이전등록 위임장",
       "category": "public",
@@ -65322,6 +65698,103 @@
       "warnings": [],
       "created_at": "2026-11-23T12:39:59+09:00",
       "updated_at": "2026-11-23T12:39:59+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-foster-child-dependent-confirmation",
+      "title": "연말정산 위탁아동 부양 확인서",
+      "category": "public",
+      "subcategory": "family",
+      "tags": [
+        "연말정산",
+        "위탁아동",
+        "부양가족",
+        "인적공제",
+        "부양확인"
+      ],
+      "summary": "연말정산에서 위탁받아 양육한 아동을 부양가족으로 올릴 때 양육 기간과 위탁 사실을 적어 회사에 내는 확인서입니다.",
+      "usage": "가정위탁 등으로 아동을 맡아 키운 근로자가 연말정산 담당자에게 내는 서식입니다. 아동의 성명과 생년월일, 위탁을 맡은 기간, 함께 산 주소, 위탁 기관명을 적고 서명합니다. 공제 가능 여부는 요건에 따라 달라지므로 국세청 기준과 회사 안내를 확인하십시오. 주민등록번호는 적지 않으며 위탁 사실을 보여 주는 증빙은 회사 안내에 따라 별도로 냅니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 45908,
+        "docx": 38464,
+        "hwpx": 9375
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "근로자 성명과 소속 부서를 적습니다.",
+        "아동의 성명과 생년월일을 적습니다.",
+        "위탁 기간과 함께 산 주소를 적습니다.",
+        "위탁 기관명을 적고 날짜와 서명을 합니다."
+      ],
+      "faq": [
+        {
+          "q": "올해 중간에 위탁이 끝났어도 적나요?",
+          "a": "위탁 기간란에 실제 시작일과 종료일을 적습니다. 공제 여부는 회사 안내와 국세청 기준을 확인하십시오."
+        },
+        {
+          "q": "증빙 서류도 같이 내야 하나요?",
+          "a": "필요한 증빙은 회사마다 다르니 담당자에게 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 근로자 정보",
+          "items": [
+            "근로자 성명",
+            "소속 부서"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 위탁아동 정보",
+          "items": [
+            "아동 성명",
+            "생년월일",
+            "위탁 기간",
+            "위탁 기관",
+            "함께 산 주소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 전달 사항",
+          "items": [],
+          "note": "위탁 상황 중 담당자에게 알릴 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-dependent-change-notice",
+        "year-end-dependent-duplicate-check",
+        "year-end-child-tax-credit-confirmation",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-17T12:10:01+09:00",
+      "updated_at": "2026-12-17T12:10:01+09:00",
       "downloads": 0
     },
     {

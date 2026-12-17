@@ -1,0 +1,73 @@
+id: business-item-addition-confirmation
+title: 영업 품목 추가 사실 확인서
+category: public
+subcategory: permit
+tags: [영업품목, 품목추가, 업종추가, 영업확인서, 취급품목]
+summary: 기존 영업에 새 취급 품목이나 서비스를 추가한 사실을 날짜와 함께 기록하는 확인서입니다.
+usage: >
+  영업을 하던 중 메뉴, 상품, 서비스를 새로 추가했을 때 그 내용을 정리해 두거나 거래처·관련 기관에 내는 서식입니다.
+  영업장 정보, 기존 품목, 추가 품목, 추가일을 적고 대표자가 서명합니다.
+  품목 추가에 신고나 허가가 필요한지는 업종마다 다르므로 관할 기관에 확인하십시오.
+  이 확인서만으로 허가나 신고가 완료되는 것은 아닙니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 상호와 대표자, 소재지를 적습니다.
+  - 기존에 취급하던 품목을 적습니다.
+  - 추가한 품목과 추가일을 표에 적습니다.
+  - 날짜를 적고 대표자가 서명합니다.
+faq:
+  - q: 품목을 추가하면 신고가 필요한가요?
+    a: 업종과 품목에 따라 다릅니다. 관할 기관에 먼저 확인하십시오.
+  - q: 추가 품목은 몇 개까지 적나요?
+    a: 표에 있는 칸만큼 적고, 더 많으면 별지에 이어 적습니다.
+related: [business-name-change-confirmation, business-premises-area-change-confirmation, business-self-inspection-checklist, permit-supplement-submission]
+blocks:
+  - type: doc_title
+    text: 영업 품목 추가 사실 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 영업장 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [1, 1, 1, 3]
+      - [2, 1, 2, 3]
+    rows:
+      - ["상호", "", "대표자", ""]
+      - ["소재지", "", "", ""]
+      - ["기존 품목", "", "", ""]
+    sample_rows:
+      - ["", "새길마켓", "", "김서연"]
+      - ["", "서울특별시 예시구 예시로 20", "", ""]
+      - ["", "과일, 채소, 음료", "", ""]
+  - type: subtitle
+    text: 2. 추가 품목
+  - type: table
+    widths: [10, 40, 25, 25]
+    header: ["No", 추가 품목, 추가일, 비고]
+    empty_rows: 5
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "냉동 간편식", "2026-11-15", "냉동고 설치"]
+      - ["2", "생활용품", "2026-11-15", ""]
+  - type: subtitle
+    text: 3. 추가 사유
+  - type: textbox
+    hint: "품목을 추가한 이유를 간단히 적으십시오."
+    height_mm: 18
+    sample_text: "고객 요청이 많아 취급 품목을 늘렸습니다."
+  - type: para
+    text: 위와 같이 영업 품목이 추가되었음을 확인합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   11 월   20 일
+  - type: sign_line
+    label: 대표자
+    sample_names: [김서연]
+  - type: notice
+    text: 허가·신고 필요 여부는 업종별 규정과 관할 기관 안내를 확인하십시오.
