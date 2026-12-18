@@ -1,0 +1,87 @@
+id: year-end-postpartum-care-expense-submission
+title: 연말정산 산후조리원 비용 제출서
+category: public
+subcategory: consent
+tags: [연말정산산후조리원, 산후조리원비용, 출산비용공제, 연말정산의료비, 산후조리원영수증]
+summary: 연말정산에서 산후조리원 이용 비용을 의료비로 신고하기 위해 이용 기간·결제 금액·영수증 번호를 정리해 회사에 내는 제출서 양식입니다.
+usage: >
+  산후조리원에 낸 비용을 연말정산에 반영하려면 결제 내역을 회사 급여 담당자에게 정리해 알려야 합니다.
+  신고인과 산모의 인적사항, 산후조리원 이름과 이용 기간, 결제 일자와 금액을 표에 적고 영수증을 함께 냅니다.
+  공제 대상 여부와 한도는 매년 달라질 수 있으므로 국세청 안내와 회사 급여 담당 부서의 기준을 먼저 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 신고인의 성명과 소속, 연락처를 적습니다.
+  - 산모의 성명과 신고인과의 관계를 적습니다.
+  - 산후조리원 이름과 이용 기간을 적습니다.
+  - 결제 일자와 금액을 표에 한 줄씩 적습니다.
+  - 날짜를 적고 서명한 뒤 영수증 사본을 붙여 냅니다.
+faq:
+  - q: 영수증은 꼭 함께 내야 하나요?
+    a: 대부분의 회사가 결제 사실을 확인할 영수증을 요구합니다. 담당 부서가 안내한 서류를 확인하십시오.
+  - q: 실손보험으로 받은 금액도 적나요?
+    a: 보험금으로 돌려받은 금액은 따로 적어 두는 편이 좋습니다. 반영 방식은 담당 부서에 문의하십시오.
+  - q: 배우자가 대신 결제했으면 어떻게 하나요?
+    a: 결제자와 공제받을 사람이 다르면 반영 여부가 달라질 수 있습니다. 비고란에 적고 담당 부서에 확인하십시오.
+related: [year-end-medical-expense-submission, year-end-birth-adoption-credit-confirmation, year-end-medical-insurance-reimbursement-confirmation, year-end-tax-checklist]
+blocks:
+  - type: doc_title
+    text: 연말정산 산후조리원 비용 제출서
+    spaced: false
+  - type: subtitle
+    text: 1. 신고인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속 부서", ""]
+      - ["사번", "", "연락처", ""]
+    sample_rows:
+      - ["", "홍길동", "", "경영지원팀"]
+      - ["", "A-10442", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 산모 및 산후조리원
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["산모 성명", "", "신고인과의 관계", ""]
+      - ["산후조리원명", "", "사업자 구분", ""]
+      - ["이용 기간", "", "", ""]
+    merges:
+      - [2, 1, 2, 3]
+    sample_rows:
+      - ["", "김서연", "", "배우자"]
+      - ["", "새봄산후조리원", "", "법인"]
+      - ["", "2026-08-03 ~ 2026-08-17", "", ""]
+  - type: subtitle
+    text: 3. 결제 내역
+  - type: table
+    widths: [10, 24, 26, 22, 18]
+    header: ["No", 결제 일자, 결제 항목, 결제 금액, 결제 수단]
+    empty_rows: 4
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "2026-08-03", "이용 계약금", "1,000,000원", "카드"]
+      - ["2", "2026-08-17", "이용 잔금", "2,000,000원", "카드"]
+      - ["3", "", "", "", ""]
+  - type: subtitle
+    text: 4. 비고
+  - type: textbox
+    hint: "보험금 수령 여부나 결제자가 다른 경우 등 알릴 사항을 적으십시오."
+    height_mm: 16
+    sample_text: 결제는 모두 신고인 명의 카드로 했으며 보험금 수령 내역은 없습니다.
+  - type: para
+    text: 위 내용은 사실과 다름이 없음을 확인하고 영수증을 첨부하여 제출합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월   18 일
+  - type: sign_line
+    label: 신고인
+    sample_names: [홍길동]
+  - type: notice
+    text: 공제 대상과 한도는 국세청 안내와 회사 급여 담당 부서 기준을 확인하십시오.

@@ -3,10 +3,50 @@
 <channel>
 <title>무료서식 다운로드 — 최근 추가 서식</title>
 <link>https://freeforms.kr/</link>
-<description>회원가입 없이 내려받는 무료 문서 양식 651종. 새로 추가된 서식을 알려드립니다.</description>
+<description>회원가입 없이 내려받는 무료 문서 양식 656종. 새로 추가된 서식을 알려드립니다.</description>
 <language>ko</language>
 <atom:link href="https://freeforms.kr/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0900</lastBuildDate>
+<item>
+<title>임대차 보증금 영수증</title>
+<link>https://freeforms.kr/form/lease-deposit-receipt/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/lease-deposit-receipt/</guid>
+<category>부동산 · 임대·매매</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+<description>임대차 계약금·중도금·잔금처럼 보증금을 받은 때마다 받은 금액과 남은 금액을 적어 주는 임대차 보증금 영수증 양식입니다.</description>
+</item>
+<item>
+<title>간병비 정산서</title>
+<link>https://freeforms.kr/form/caregiver-fee-settlement/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/caregiver-fee-settlement/</guid>
+<category>의료·복지 · 동의·신청</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+<description>간병인을 쓴 기간과 일당·추가 비용·지급 내역을 날짜별로 정리해 보호자와 간병인이 함께 확인하는 간병비 정산서 양식입니다.</description>
+</item>
+<item>
+<title>포장이사 계약서</title>
+<link>https://freeforms.kr/form/moving-service-contract/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/moving-service-contract/</guid>
+<category>개인 · 생활·가정</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+<description>이사 일시·작업 범위·비용·파손 보상 방법을 이사업체와 미리 정해 두는 포장이사 계약서 양식입니다.</description>
+</item>
+<item>
+<title>소송비용액 확정 신청서</title>
+<link>https://freeforms.kr/form/litigation-cost-determination-application/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/litigation-cost-determination-application/</guid>
+<category>법률 · 소송·민원</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+<description>판결에서 상대방이 부담하기로 정해진 소송비용의 금액을 법원에 확정해 달라고 신청할 때 쓰는 소송비용액 확정 신청서 양식입니다.</description>
+</item>
+<item>
+<title>연말정산 산후조리원 비용 제출서</title>
+<link>https://freeforms.kr/form/year-end-postpartum-care-expense-submission/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/year-end-postpartum-care-expense-submission/</guid>
+<category>공공 · 신청·동의</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+<description>연말정산에서 산후조리원 이용 비용을 의료비로 신고하기 위해 이용 기간·결제 금액·영수증 번호를 정리해 회사에 내는 제출서 양식입니다.</description>
+</item>
 <item>
 <title>사물함 사용 신청서</title>
 <link>https://freeforms.kr/form/school-locker-use-application/</link>
@@ -206,46 +246,6 @@
 <category>공공 · 세금·사업자</category>
 <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
 <description>연말정산에서 일부 공제 항목의 증빙을 내지 않기로 한 직원이 해당 항목과 사유를 적어 회사에 확인해 주는 양식입니다.</description>
-</item>
-<item>
-<title>연말정산 자료 대리 제출 위임장</title>
-<link>https://freeforms.kr/form/year-end-document-proxy-submission-poa/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/year-end-document-proxy-submission-poa/</guid>
-<category>기업 · 인사·노무</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-<description>연말정산 증빙 서류를 직원 본인 대신 가족이나 동료가 회사에 제출할 때 위임 범위와 서류 목록을 적는 위임장 양식입니다.</description>
-</item>
-<item>
-<title>공원·공공시설 파손 신고서</title>
-<link>https://freeforms.kr/form/public-facility-damage-report/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/public-facility-damage-report/</guid>
-<category>공공 · 민원·신고</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-<description>공원 벤치·놀이시설·운동기구 등 공공시설의 파손이나 고장을 발견했을 때 위치와 상태를 적어 관리 기관에 알리는 신고서 양식입니다.</description>
-</item>
-<item>
-<title>택배 분실·파손 보상 요청서</title>
-<link>https://freeforms.kr/form/parcel-loss-damage-compensation-request/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/parcel-loss-damage-compensation-request/</guid>
-<category>개인 · 생활·가정</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-<description>택배가 분실되거나 파손됐을 때 운송장 정보와 피해 내용, 요청 금액을 적어 택배사에 보상을 청구하는 요청서 양식입니다.</description>
-</item>
-<item>
-<title>감정 신청서</title>
-<link>https://freeforms.kr/form/expert-appraisal-application/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/expert-appraisal-application/</guid>
-<category>법률 · 소송·민원</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-<description>소송 중 전문 지식이 필요한 사실을 감정인에게 확인받도록 법원에 신청할 때 쓰는 감정 신청서 양식입니다.</description>
-</item>
-<item>
-<title>문서제출명령 신청서</title>
-<link>https://freeforms.kr/form/document-production-order-application/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/document-production-order-application/</guid>
-<category>법률 · 소송·민원</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-<description>소송 중 상대방이나 제3자가 가진 문서를 법원이 제출하도록 명해 달라고 신청할 때 쓰는 문서제출명령 신청서 양식입니다.</description>
 </item>
 </channel>
 </rss>

@@ -29,8 +29,8 @@
       "lead": "집을 구할 때부터 보증금을 돌려받을 때까지 필요한 계약·확인·통지 서식입니다.",
       "ids": [
         "housing-lease-contract", "commercial-lease-contract",
-        "lease-renewal-contract", "unpaid-rent-demand-notice", "rent-increase-notice", "lease-renewal-refusal-notice", "move-in-checklist", "monthly-rent-receipt",
-        "moving-in-report", "household-member-move-out-consent", "move-in-report-poa", "moving-checklist", "lease-termination-notice", "lease-repair-request",
+        "lease-renewal-contract", "unpaid-rent-demand-notice", "rent-increase-notice", "lease-renewal-refusal-notice", "move-in-checklist", "monthly-rent-receipt", "lease-deposit-receipt",
+        "moving-in-report", "household-member-move-out-consent", "move-in-report-poa", "moving-checklist", "moving-service-contract", "lease-termination-notice", "lease-repair-request",
         "move-out-checklist", "moving-damage-claim-request", "management-fee-settlement-confirmation",
         "lease-early-termination-agreement", "lease-deposit-return-schedule-agreement", "deposit-return-notice", "resident-registration-request"
       ]
@@ -90,7 +90,7 @@
         "blood-transfusion-consent", "vaccination-consent",
         "medical-record-request", "hospitalization-confirmation-request", "medical-bill-itemization-request", "hospital-transfer-request",
         "medical-expense-support", "long-term-care-application",
-        "care-service-application", "home-care-visit-record", "welfare-facility-belongings-list", "welfare-facility-visit-request", "welfare-facility-withdrawal-request", "caregiver-contract"
+        "care-service-application", "home-care-visit-record", "welfare-facility-belongings-list", "welfare-facility-visit-request", "welfare-facility-withdrawal-request", "caregiver-contract", "caregiver-fee-settlement"
       ]
     },
     {
@@ -100,7 +100,7 @@
       "ids": [
         "certified-notice", "certified-notice-goods-payment", "certified-notice-damages", "certified-notice-reply", "fact-confirmation", "settlement-agreement",
         "statement-of-facts", "damage-calculation-statement", "civil-conciliation", "civil-conciliation-withdrawal", "small-claims-complaint",
-        "complaint-goods-payment", "answer-brief", "preparatory-brief", "witness-application", "document-production-order-application", "expert-appraisal-application", "hearing-date-change-request",
+        "complaint-goods-payment", "answer-brief", "preparatory-brief", "witness-application", "document-production-order-application", "expert-appraisal-application", "hearing-date-change-request", "litigation-cost-determination-application",
         "petition-letter"
       ]
     },

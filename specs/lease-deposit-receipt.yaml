@@ -1,0 +1,92 @@
+id: lease-deposit-receipt
+title: 임대차 보증금 영수증
+category: estate
+subcategory: lease
+tags: [보증금영수증, 임대차보증금, 계약금영수증, 전세보증금영수증, 잔금영수증]
+summary: 임대차 계약금·중도금·잔금처럼 보증금을 받은 때마다 받은 금액과 남은 금액을 적어 주는 임대차 보증금 영수증 양식입니다.
+usage: >
+  보증금은 계약금, 중도금, 잔금으로 나눠 오가는 경우가 많아 낸 사람과 받은 사람이 같은 내용을 서로 확인해 두어야 합니다.
+  임대 목적물 주소와 계약 내용, 이번에 받은 금액과 누적 금액, 남은 금액을 적고 받은 사람이 서명해 건넵니다.
+  이체로 지급했다면 이체 내역도 함께 보관하고, 계약서 내용과 금액이 맞는지 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 임대 목적물 주소와 계약일을 적습니다.
+  - 임대인과 임차인의 성명과 연락처를 적습니다.
+  - 전체 보증금과 이번에 받은 금액, 종류를 적습니다.
+  - 누적 수령액과 남은 금액을 계산해 적습니다.
+  - 받은 사람이 날짜를 적고 서명합니다.
+faq:
+  - q: 계좌로 이체했는데도 영수증이 필요한가요?
+    a: 이체 내역이 있어도 어떤 돈인지 적힌 영수증이 있으면 확인이 쉽습니다. 이체 확인증과 함께 보관하십시오.
+  - q: 분할해서 낼 때마다 한 장씩 쓰나요?
+    a: 계약금·중도금·잔금을 낼 때마다 한 장씩 받아 두면 누적 금액을 맞춰 보기 좋습니다.
+  - q: 임대인 대리인이 받아도 되나요?
+    a: 대리인이 받을 때는 위임 사실이 분명해야 합니다. 비고란에 대리 수령 사실을 적고 위임장을 확인하십시오.
+related: [housing-lease-contract, monthly-rent-receipt, lease-deposit-return-schedule-agreement, moving-in-report]
+blocks:
+  - type: doc_title
+    text: 임대차 보증금 영수증
+    spaced: false
+  - type: subtitle
+    text: 1. 임대 목적물 및 계약
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["소재지", "", "", ""]
+      - ["계약일", "", "전체 보증금", ""]
+    merges:
+      - [0, 1, 0, 3]
+    sample_rows:
+      - ["", "서울시 ○○구 ○○로 10, 301호", "", ""]
+      - ["", "2026-11-20", "", "120,000,000원"]
+  - type: subtitle
+    text: 2. 당사자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["임대인", "", "연락처", ""]
+      - ["임차인", "", "연락처", ""]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "김서연", "", "010-9876-5432"]
+  - type: subtitle
+    text: 3. 수령 내역
+  - type: table
+    widths: [10, 20, 22, 24, 24]
+    header: ["No", 구분, 수령일, 이번 수령액, 지급 방법]
+    empty_rows: 4
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "계약금", "2026-11-20", "12,000,000원", "계좌이체"]
+      - ["2", "잔금", "2026-12-20", "108,000,000원", "계좌이체"]
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["누적 수령액", "", "남은 금액", ""]
+    sample_rows:
+      - ["", "12,000,000원", "", "108,000,000원"]
+  - type: subtitle
+    text: 4. 비고
+  - type: textbox
+    hint: "대리 수령 여부나 잔금 지급 약속 등 알릴 사항을 적으십시오."
+    height_mm: 14
+    sample_text: 잔금은 2026년 12월 20일 입주일에 지급하기로 계약서에 정한 대로 합니다.
+  - type: para
+    text: 위 금액을 정히 영수합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   11 월   20 일
+  - type: sign_line
+    label: 영수인 (임대인)
+    sample_names: [홍길동]
+  - type: notice
+    text: 계약서 내용과 금액이 맞는지 확인하고 이체 내역을 함께 보관하십시오.
