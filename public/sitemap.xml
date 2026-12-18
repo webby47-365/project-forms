@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://freeforms.kr/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority></url>
   <url><loc>https://freeforms.kr/category/corp/hr/</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
-  <url><loc>https://freeforms.kr/category/corp/admin/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://freeforms.kr/category/corp/admin/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/corp/finance/</loc><lastmod>2026-12-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/corp/sales/</loc><lastmod>2026-12-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/corp/startup/</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
@@ -352,6 +352,7 @@
   <url><loc>https://freeforms.kr/form/insurance-enrollment-confirmation-request/</loc><lastmod>2026-10-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/insurance-office-manager-change-request/</loc><lastmod>2026-10-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/integrity-pledge-bidding/</loc><lastmod>2026-09-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeforms.kr/form/inter-company-cooperation-memo/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/internal-announcement/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/internal-memo/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/interview-evaluation/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
