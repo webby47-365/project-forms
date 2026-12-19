@@ -1,0 +1,78 @@
+id: sales-order-confirmation
+title: 주문 확인서
+category: corp
+subcategory: sales
+tags: [주문확인서, 주문서확인, 판매주문확인, 납품주문, order confirmation]
+summary: 판매자가 고객의 주문 품목·수량·금액·납기를 확인해 회신하는 주문 확인서 양식입니다.
+usage: >
+  주문을 받은 판매자가 주문 내용을 다시 정리해 고객에게 보내, 품목과 수량, 금액, 납기 인식 차이를 줄이는 문서입니다.
+  주문처와 판매처 정보, 주문 번호와 품목 목록, 납기와 결제 조건을 적고 담당자가 서명합니다.
+  고객이 내용을 확인한 뒤 이상이 있으면 정한 기한 안에 알리도록 하단에 적어 두면 분쟁을 줄일 수 있습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 주문처와 판매처 정보를 적습니다.
+  - 주문 번호와 주문일, 납기를 적습니다.
+  - 품목별 수량과 단가, 금액을 적습니다.
+  - 결제 조건을 적고 담당자가 서명합니다.
+faq:
+  - q: 주문서와 어떻게 다른가요?
+    a: 주문서는 사는 쪽이 보내고, 주문 확인서는 파는 쪽이 받은 내용을 되돌려 확인하는 문서입니다.
+  - q: 금액에 부가세를 포함하나요?
+    a: 합계란 옆에 부가세 포함 여부를 적어 구분합니다. 세금 처리는 거래 조건에 따릅니다.
+  - q: 고객 서명도 받아야 하나요?
+    a: 필수는 아닙니다. 필요하면 확인란에 고객 서명을 받아 증빙으로 보관합니다.
+related: [delivery-confirmation, transaction-statement-correction-request, payment-due-extension-request]
+blocks:
+  - type: doc_title
+    text: 주문 확인서
+    spaced: true
+  - type: subtitle
+    text: 1. 주문 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["주문처", "", "담당자", ""]
+      - ["판매처", "", "담당자", ""]
+      - ["주문 번호", "", "주문일", ""]
+      - ["납기", "", "납품 장소", ""]
+    sample_rows:
+      - ["", "(주)한빛커머스", "", "김서연"]
+      - ["", "(주)새길데이터", "", "박민준"]
+      - ["", "PO-2026-0412", "", "2026-12-15"]
+      - ["", "2026-12-28", "", "한빛커머스 물류센터"]
+  - type: subtitle
+    text: 2. 주문 내역
+  - type: table
+    widths: [8, 32, 12, 16, 16, 16]
+    header: ["No", 품목, 수량, 단가, 금액, 비고]
+    empty_rows: 5
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "사무용 의자", "10", "120,000", "1,200,000", ""]
+      - ["2", "서류 보관함", "5", "80,000", "400,000", ""]
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["합계 금액", "", "부가세", ""]
+      - ["결제 조건", "", "결제 기한", ""]
+    sample_rows:
+      - ["", "1,600,000원", "", "별도"]
+      - ["", "계좌이체", "", "납품 후 30일 이내"]
+  - type: para
+    text: 위 주문 내용을 확인합니다. 내용에 이상이 있으면 수령 후 3일 이내에 알려 주십시오.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월   16 일
+  - type: sign_line
+    labels: ["판매처 담당자", "주문처 확인"]
+    sample_names: [박민준, 김서연]
+  - type: notice
+    text: 확인 기한과 결제 조건은 거래 당사자가 합의한 내용에 맞게 고치십시오.

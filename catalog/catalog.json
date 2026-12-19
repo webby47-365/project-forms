@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T23:53:51+09:00",
-  "count": 657,
+  "generated_at": "2026-12-19T10:59:58+09:00",
+  "count": 660,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -11511,6 +11511,108 @@
         "repayment-plan"
       ],
       "seal": true
+    },
+    {
+      "id": "certified-notice-receipt-confirmation",
+      "title": "내용증명 수령 확인서",
+      "category": "legal",
+      "subcategory": "notice",
+      "tags": [
+        "내용증명수령",
+        "수령확인서",
+        "통지서수령확인",
+        "내용증명받았을때",
+        "문서수령증"
+      ],
+      "summary": "내용증명 등 통지 문서를 받은 사람이 수령 일시와 문서 이름을 적어 보내는 내용증명 수령 확인서 양식입니다.",
+      "usage": "통지를 보낸 쪽이 상대가 문서를 받았음을 확인하려 할 때, 받은 쪽이 수령 사실만 간단히 적어 돌려주는 문서입니다. 수령인과 발신인, 받은 문서의 이름과 발송일, 실제로 받은 날짜를 적고 서명합니다. 수령 확인은 문서를 받았다는 사실만 밝히는 것이며 내용에 동의한다는 뜻이 아님을 적어 두는 편이 안전합니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 50267,
+        "docx": 38563,
+        "hwpx": 9571
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "발신인과 수령인의 이름과 주소를 적습니다.",
+        "받은 문서의 이름과 발송일을 적습니다.",
+        "실제로 받은 날짜와 방법을 적습니다.",
+        "날짜를 적고 서명해 발신인에게 보냅니다."
+      ],
+      "faq": [
+        {
+          "q": "수령 확인서를 내면 내용에 동의한 건가요?",
+          "a": "문서를 받았다는 사실만 확인하는 문서입니다. 동의 여부는 별도로 판단하며, 서식 하단에 그 취지를 적어 둡니다."
+        },
+        {
+          "q": "꼭 보내야 하나요?",
+          "a": "법으로 정해진 의무는 아닙니다. 상대의 요청이 있을 때 사실대로 적어 보내면 됩니다."
+        },
+        {
+          "q": "내용에 반박하려면 어떻게 하나요?",
+          "a": "수령 확인서와 별개로 회신서를 보냅니다. 회신 서식을 함께 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 당사자",
+          "items": [
+            "수령인",
+            "연락처",
+            "수령인 주소",
+            "발신인",
+            "발신인 주소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 수령한 문서",
+          "items": [
+            "문서 이름",
+            "발송일",
+            "수령일",
+            "수령 방법"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 비고",
+          "items": [],
+          "note": "받은 문서의 쪽수나 첨부물 등 확인할 사항이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "certified-notice-reply",
+        "statement-of-facts",
+        "fact-confirmation"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-19T10:59:47+09:00",
+      "updated_at": "2026-12-19T10:59:58+09:00",
+      "downloads": 0
     },
     {
       "id": "certified-notice-reply",
@@ -49869,6 +49971,109 @@
       "seal": true
     },
     {
+      "id": "sales-order-confirmation",
+      "title": "주문 확인서",
+      "category": "corp",
+      "subcategory": "sales",
+      "tags": [
+        "주문확인서",
+        "주문서확인",
+        "판매주문확인",
+        "납품주문",
+        "order confirmation"
+      ],
+      "summary": "판매자가 고객의 주문 품목·수량·금액·납기를 확인해 회신하는 주문 확인서 양식입니다.",
+      "usage": "주문을 받은 판매자가 주문 내용을 다시 정리해 고객에게 보내, 품목과 수량, 금액, 납기 인식 차이를 줄이는 문서입니다. 주문처와 판매처 정보, 주문 번호와 품목 목록, 납기와 결제 조건을 적고 담당자가 서명합니다. 고객이 내용을 확인한 뒤 이상이 있으면 정한 기한 안에 알리도록 하단에 적어 두면 분쟁을 줄일 수 있습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 62832,
+        "docx": 38848,
+        "hwpx": 10315
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "주문처와 판매처 정보를 적습니다.",
+        "주문 번호와 주문일, 납기를 적습니다.",
+        "품목별 수량과 단가, 금액을 적습니다.",
+        "결제 조건을 적고 담당자가 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "주문서와 어떻게 다른가요?",
+          "a": "주문서는 사는 쪽이 보내고, 주문 확인서는 파는 쪽이 받은 내용을 되돌려 확인하는 문서입니다."
+        },
+        {
+          "q": "금액에 부가세를 포함하나요?",
+          "a": "합계란 옆에 부가세 포함 여부를 적어 구분합니다. 세금 처리는 거래 조건에 따릅니다."
+        },
+        {
+          "q": "고객 서명도 받아야 하나요?",
+          "a": "필수는 아닙니다. 필요하면 확인란에 고객 서명을 받아 증빙으로 보관합니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 주문 정보",
+          "items": [
+            "주문처",
+            "담당자",
+            "판매처",
+            "주문 번호",
+            "주문일",
+            "납기",
+            "납품 장소"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 주문 내역",
+          "items": [
+            "품목",
+            "수량",
+            "단가",
+            "금액",
+            "합계 금액",
+            "부가세",
+            "결제 조건",
+            "결제 기한"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "delivery-confirmation",
+        "transaction-statement-correction-request",
+        "payment-due-extension-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-19T10:59:49+09:00",
+      "updated_at": "2026-12-19T10:59:49+09:00",
+      "downloads": 0
+    },
+    {
       "id": "sales-plan",
       "title": "영업 계획서",
       "category": "corp",
@@ -66267,6 +66472,109 @@
       "warnings": [],
       "created_at": "2026-11-23T12:39:59+09:00",
       "updated_at": "2026-11-23T12:39:59+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-foreign-worker-flat-tax-election",
+      "title": "외국인 근로자 단일세율 적용 신청서",
+      "category": "public",
+      "subcategory": "tax",
+      "tags": [
+        "외국인근로자단일세율",
+        "단일세율신청",
+        "외국인근로자세금",
+        "원천징수신청",
+        "연말정산외국인"
+      ],
+      "summary": "외국인 근로자가 근로소득에 단일세율 적용을 선택할 때 인적사항·체류 정보·적용 희망 기간을 적어 회사에 내는 신청서 양식입니다.",
+      "usage": "외국인 근로자는 요건을 갖추면 일반 근로소득 세율 대신 단일세율을 선택할 수 있는 제도가 있어, 회사는 근로자의 선택 의사를 서면으로 받아 두는 경우가 많습니다. 근로자의 인적사항, 입사일과 체류 자격, 적용을 희망하는 기간을 적고 서명해 급여 담당 부서에 냅니다. 적용 가능 여부와 세율은 세법 요건에 따라 달라지므로 회사 급여 담당자나 관할 세무서·국세청 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 50161,
+        "docx": 38554,
+        "hwpx": 9568
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "성명과 국적, 소속 부서를 적습니다.",
+        "입사일과 체류 자격을 적습니다.",
+        "단일세율을 적용받고 싶은 시작 시점을 적습니다.",
+        "날짜를 적고 서명해 급여 담당자에게 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "신청하면 바로 적용되나요?",
+          "a": "적용 여부는 요건 확인 후 회사가 판단합니다. 급여 담당자나 세무서 안내를 확인하십시오."
+        },
+        {
+          "q": "중간에 선택을 바꿀 수 있나요?",
+          "a": "변경 가능 여부와 시기는 세법 규정에 따르므로 급여 담당 부서에 먼저 문의하십시오."
+        },
+        {
+          "q": "신청서는 언제 내나요?",
+          "a": "회사가 정한 마감일 안에 냅니다. 마감일은 급여 담당 부서에 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 신청인",
+          "items": [
+            "성명",
+            "국적",
+            "소속 부서",
+            "사번",
+            "생년월일",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 근무 및 체류 정보",
+          "items": [
+            "입사일",
+            "체류 자격",
+            "적용 시작",
+            "적용 종료"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 신청 내용",
+          "items": [],
+          "note": "단일세율 적용을 희망하는 사유와 회사에 알릴 사항을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-tax-checklist",
+        "year-end-previous-employer-withholding-submission",
+        "year-end-correction-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-19T10:59:44+09:00",
+      "updated_at": "2026-12-19T10:59:44+09:00",
       "downloads": 0
     },
     {

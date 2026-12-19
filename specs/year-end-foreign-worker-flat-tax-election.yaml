@@ -1,0 +1,73 @@
+id: year-end-foreign-worker-flat-tax-election
+title: 외국인 근로자 단일세율 적용 신청서
+category: public
+subcategory: tax
+tags: [외국인근로자단일세율, 단일세율신청, 외국인근로자세금, 원천징수신청, 연말정산외국인]
+summary: 외국인 근로자가 근로소득에 단일세율 적용을 선택할 때 인적사항·체류 정보·적용 희망 기간을 적어 회사에 내는 신청서 양식입니다.
+usage: >
+  외국인 근로자는 요건을 갖추면 일반 근로소득 세율 대신 단일세율을 선택할 수 있는 제도가 있어, 회사는 근로자의 선택 의사를 서면으로 받아 두는 경우가 많습니다.
+  근로자의 인적사항, 입사일과 체류 자격, 적용을 희망하는 기간을 적고 서명해 급여 담당 부서에 냅니다.
+  적용 가능 여부와 세율은 세법 요건에 따라 달라지므로 회사 급여 담당자나 관할 세무서·국세청 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 성명과 국적, 소속 부서를 적습니다.
+  - 입사일과 체류 자격을 적습니다.
+  - 단일세율을 적용받고 싶은 시작 시점을 적습니다.
+  - 날짜를 적고 서명해 급여 담당자에게 냅니다.
+faq:
+  - q: 신청하면 바로 적용되나요?
+    a: 적용 여부는 요건 확인 후 회사가 판단합니다. 급여 담당자나 세무서 안내를 확인하십시오.
+  - q: 중간에 선택을 바꿀 수 있나요?
+    a: 변경 가능 여부와 시기는 세법 규정에 따르므로 급여 담당 부서에 먼저 문의하십시오.
+  - q: 신청서는 언제 내나요?
+    a: 회사가 정한 마감일 안에 냅니다. 마감일은 급여 담당 부서에 확인하십시오.
+related: [year-end-tax-checklist, year-end-previous-employer-withholding-submission, year-end-correction-request]
+blocks:
+  - type: doc_title
+    text: 외국인 근로자 단일세율 적용 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 신청인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "국적", ""]
+      - ["소속 부서", "", "사번", ""]
+      - ["생년월일", "", "연락처", ""]
+    sample_rows:
+      - ["", "존 스미스", "", "미국"]
+      - ["", "연구개발팀", "", "A-20315"]
+      - ["", "1990-05-21", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 근무 및 체류 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["입사일", "", "체류 자격", ""]
+      - ["적용 시작", "", "적용 종료", ""]
+    sample_rows:
+      - ["", "2026-03-02", "", "E-7"]
+      - ["", "2026-03-02", "", "회사 지정일까지"]
+  - type: subtitle
+    text: 3. 신청 내용
+  - type: textbox
+    hint: "단일세율 적용을 희망하는 사유와 회사에 알릴 사항을 적으십시오."
+    height_mm: 24
+    sample_text: 입사일부터 단일세율 적용을 희망하며, 관련 확인 서류가 필요하면 추가로 제출하겠습니다.
+  - type: para
+    text: 위와 같이 외국인 근로자 단일세율 적용을 신청합니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월   19 일
+  - type: sign_line
+    label: 신청인
+    sample_names: [John Smith]
+  - type: notice
+    text: 적용 가능 여부와 세율은 세법 요건에 따라 달라지므로 회사 급여 담당 부서와 국세청 안내를 확인하십시오.

@@ -3,10 +3,34 @@
 <channel>
 <title>무료서식 다운로드 — 최근 추가 서식</title>
 <link>https://freeforms.kr/</link>
-<description>회원가입 없이 내려받는 무료 문서 양식 657종. 새로 추가된 서식을 알려드립니다.</description>
+<description>회원가입 없이 내려받는 무료 문서 양식 660종. 새로 추가된 서식을 알려드립니다.</description>
 <language>ko</language>
 <atom:link href="https://freeforms.kr/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0900</lastBuildDate>
+<item>
+<title>주문 확인서</title>
+<link>https://freeforms.kr/form/sales-order-confirmation/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/sales-order-confirmation/</guid>
+<category>기업 · 영업·마케팅</category>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+<description>판매자가 고객의 주문 품목·수량·금액·납기를 확인해 회신하는 주문 확인서 양식입니다.</description>
+</item>
+<item>
+<title>내용증명 수령 확인서</title>
+<link>https://freeforms.kr/form/certified-notice-receipt-confirmation/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/certified-notice-receipt-confirmation/</guid>
+<category>법률 · 통지·증명</category>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+<description>내용증명 등 통지 문서를 받은 사람이 수령 일시와 문서 이름을 적어 보내는 내용증명 수령 확인서 양식입니다.</description>
+</item>
+<item>
+<title>외국인 근로자 단일세율 적용 신청서</title>
+<link>https://freeforms.kr/form/year-end-foreign-worker-flat-tax-election/</link>
+<guid isPermaLink="true">https://freeforms.kr/form/year-end-foreign-worker-flat-tax-election/</guid>
+<category>공공 · 세금·사업자</category>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+<description>외국인 근로자가 근로소득에 단일세율 적용을 선택할 때 인적사항·체류 정보·적용 희망 기간을 적어 회사에 내는 신청서 양식입니다.</description>
+</item>
 <item>
 <title>기업간 업무협조전</title>
 <link>https://freeforms.kr/form/inter-company-cooperation-memo/</link>
@@ -222,30 +246,6 @@
 <category>기업 · 총무·행정</category>
 <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
 <description>회의실 사용 일시·인원·필요한 장비를 적어 총무 담당자에게 신청하는 회의실 사용 신청서 양식입니다.</description>
-</item>
-<item>
-<title>복지시설 이용료 감면 신청서</title>
-<link>https://freeforms.kr/form/welfare-facility-fee-reduction-request/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/welfare-facility-fee-reduction-request/</guid>
-<category>의료·복지 · 동의·신청</category>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-<description>복지시설 이용자의 보호자가 이용료 감면을 요청하며 신청 사유와 첨부 서류를 적어 시설에 내는 신청서 양식입니다.</description>
-</item>
-<item>
-<title>방과후학교 수강 취소 신청서</title>
-<link>https://freeforms.kr/form/afterschool-program-cancellation-request/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/afterschool-program-cancellation-request/</guid>
-<category>교육 · 학교·학원</category>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-<description>방과후학교 강좌를 중간에 그만두려는 학생의 보호자가 강좌와 취소 사유, 환불 계좌를 적어 학교에 내는 취소 신청서입니다.</description>
-</item>
-<item>
-<title>블랙박스 영상 제공 요청서</title>
-<link>https://freeforms.kr/form/vehicle-dashcam-footage-request/</link>
-<guid isPermaLink="true">https://freeforms.kr/form/vehicle-dashcam-footage-request/</guid>
-<category>공공 · 자동차·교통</category>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-<description>교통사고나 접촉 사고 뒤 상대 운전자나 목격 차량에 블랙박스 영상 제공을 정중히 요청할 때 쓰는 요청서 양식입니다.</description>
 </item>
 </channel>
 </rss>
