@@ -1,0 +1,85 @@
+id: claim-offset-agreement
+title: 채권·채무 상계 합의서
+category: legal
+subcategory: contract
+tags: [상계합의서, 채권채무상계, 대금상계, 상계약정, 정산합의]
+summary: 서로 주고받을 돈이 있는 두 사람이나 두 회사가 같은 금액만큼 서로 정리하고 남은 금액만 지급하기로 합의할 때 쓰는 상계 합의서 양식입니다.
+usage: >
+  거래 과정에서 서로 받을 돈과 줄 돈이 함께 생기면 각각 입금하지 않고 겹치는 금액만큼 정리할 수 있습니다.
+  각자의 채권 내용과 금액, 상계할 금액, 상계 후 남은 금액과 지급 기한을 적고 양쪽이 서명합니다.
+  상계하지 않는 부분과 이후 정산 방법을 분명히 적어야 나중에 다툼이 줄어듭니다. 거래 내용에 따라 효력이 달라질 수 있으므로
+  계약서와 증빙을 확인하고 필요하면 전문가에게 문의하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 합의하는 두 당사자의 이름과 연락처를 적습니다.
+  - 각자가 받을 돈의 내용과 금액을 적습니다.
+  - 서로 정리할 상계 금액과 남은 금액을 계산해 적습니다.
+  - 남은 금액의 지급 기한과 방법을 적고 양쪽이 서명합니다.
+faq:
+  - q: 금액이 정확히 같아야 상계할 수 있나요?
+    a: 같지 않아도 됩니다. 겹치는 금액만큼 정리하고 차액을 남은 금액으로 적으면 됩니다.
+  - q: 상계 합의서에 증빙을 붙여야 하나요?
+    a: 거래명세서나 계약서 사본을 함께 두면 금액을 확인하기 쉽습니다. 붙이는 서류는 비고란에 적어 두십시오.
+related: [payment-installment-agreement, payment-confirmation, contract-amendment-agreement, contract-termination-agreement]
+blocks:
+  - type: doc_title
+    text: 채권·채무 상계 합의서
+    spaced: false
+  - type: subtitle
+    text: 1. 당사자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["갑", "", "연락처", ""]
+      - ["을", "", "연락처", ""]
+    sample_rows:
+      - ["", "(주)한빛커머스", "", "02-1234-5678"]
+      - ["", "(주)새길데이터", "", "02-9876-5432"]
+  - type: subtitle
+    text: 2. 서로 받을 돈
+  - type: table
+    widths: [10, 18, 42, 30]
+    header: ["No", 채권자, 채권 내용, 금액(원)]
+    empty_rows: 2
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "갑", "2026년 10월 물품 공급대금", "5,000,000"]
+      - ["2", "을", "2026년 11월 용역대금", "3,200,000"]
+  - type: subtitle
+    text: 3. 상계 내용
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["상계 금액", "", "남은 금액", ""]
+      - ["남은 금액의 지급자", "", "지급 기한", ""]
+      - ["지급 방법", "", "", ""]
+    merges:
+      - [2, 1, 2, 3]
+    sample_rows:
+      - ["", "3,200,000원", "", "1,800,000원"]
+      - ["", "을", "", "2026-12-31"]
+      - ["", "을의 계좌로 이체", "", ""]
+  - type: subtitle
+    text: 4. 합의 사항
+  - type: kv_list
+    items:
+      - "갑과 을은 위 상계 금액만큼 서로의 채권과 채무가 정리된 것으로 확인한다."
+      - "상계하지 않은 남은 금액은 위 기한까지 지급한다."
+      - "상계 후 이 합의서에 적지 않은 채권과 채무는 별도로 정산한다."
+  - type: textbox
+    hint: "첨부하는 거래명세서나 계약서, 그 밖에 알릴 사항을 적으십시오."
+    height_mm: 12
+    sample_text: "2026년 10월 거래명세서 1부와 11월 용역 확인서 1부를 첨부합니다."
+  - type: date_line
+    sample_text: 2026 년   12 월   20 일
+  - type: sign_line
+    labels: ["갑", "을"]
+    sample_names: [한빛커머스, 새길데이터]
+  - type: notice
+    text: 거래 내용에 따라 효력이 달라질 수 있으므로 계약서와 증빙을 확인하십시오.

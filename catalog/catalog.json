@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:59:58+09:00",
-  "count": 660,
+  "generated_at": "2026-12-20T10:47:53+09:00",
+  "count": 664,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -13491,6 +13491,113 @@
         "repayment-plan"
       ],
       "seal": true
+    },
+    {
+      "id": "claim-offset-agreement",
+      "title": "채권·채무 상계 합의서",
+      "category": "legal",
+      "subcategory": "contract",
+      "tags": [
+        "상계합의서",
+        "채권채무상계",
+        "대금상계",
+        "상계약정",
+        "정산합의"
+      ],
+      "summary": "서로 주고받을 돈이 있는 두 사람이나 두 회사가 같은 금액만큼 서로 정리하고 남은 금액만 지급하기로 합의할 때 쓰는 상계 합의서 양식입니다.",
+      "usage": "거래 과정에서 서로 받을 돈과 줄 돈이 함께 생기면 각각 입금하지 않고 겹치는 금액만큼 정리할 수 있습니다. 각자의 채권 내용과 금액, 상계할 금액, 상계 후 남은 금액과 지급 기한을 적고 양쪽이 서명합니다. 상계하지 않는 부분과 이후 정산 방법을 분명히 적어야 나중에 다툼이 줄어듭니다. 거래 내용에 따라 효력이 달라질 수 있으므로 계약서와 증빙을 확인하고 필요하면 전문가에게 문의하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 59651,
+        "docx": 38847,
+        "hwpx": 10039
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "합의하는 두 당사자의 이름과 연락처를 적습니다.",
+        "각자가 받을 돈의 내용과 금액을 적습니다.",
+        "서로 정리할 상계 금액과 남은 금액을 계산해 적습니다.",
+        "남은 금액의 지급 기한과 방법을 적고 양쪽이 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "금액이 정확히 같아야 상계할 수 있나요?",
+          "a": "같지 않아도 됩니다. 겹치는 금액만큼 정리하고 차액을 남은 금액으로 적으면 됩니다."
+        },
+        {
+          "q": "상계 합의서에 증빙을 붙여야 하나요?",
+          "a": "거래명세서나 계약서 사본을 함께 두면 금액을 확인하기 쉽습니다. 붙이는 서류는 비고란에 적어 두십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 당사자",
+          "items": [
+            "갑",
+            "연락처",
+            "을"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 서로 받을 돈",
+          "items": [
+            "채권자",
+            "채권 내용",
+            "금액(원)"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 상계 내용",
+          "items": [
+            "상계 금액",
+            "남은 금액",
+            "남은 금액의 지급자",
+            "지급 기한",
+            "지급 방법"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 합의 사항",
+          "items": [],
+          "note": "첨부하는 거래명세서나 계약서, 그 밖에 알릴 사항을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "payment-installment-agreement",
+        "payment-confirmation",
+        "contract-amendment-agreement",
+        "contract-termination-agreement"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-20T10:47:44+09:00",
+      "updated_at": "2026-12-20T10:47:53+09:00",
+      "downloads": 0
     },
     {
       "id": "class-timetable",
@@ -32942,6 +33049,205 @@
       "warnings": [],
       "created_at": "2026-12-04T07:05:18+09:00",
       "updated_at": "2026-12-04T07:05:18+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "job-offer-terms-confirmation-request",
+      "title": "채용 조건 확인 요청서",
+      "category": "personal",
+      "subcategory": "career",
+      "tags": [
+        "채용조건",
+        "입사조건확인",
+        "처우확인",
+        "오퍼확인",
+        "근로조건요청"
+      ],
+      "summary": "최종 합격 후 입사를 결정하기 전에 연봉·근무지·입사일 같은 채용 조건을 문서로 확인해 달라고 회사에 요청할 때 쓰는 채용 조건 확인 요청서 양식입니다.",
+      "usage": "합격 통보를 구두나 메시지로만 받으면 입사 뒤에 조건이 달라졌다고 느끼는 일이 생길 수 있습니다. 입사를 승낙하기 전에 확인하고 싶은 항목을 적어 회사에 보내면 답변을 문서로 남길 수 있습니다. 직무, 근무지, 입사일, 급여, 근무시간, 수습 기간을 한 표에 정리하고 회사의 답변란을 비워 두어 그대로 회신받습니다. 최종 근로조건은 근로계약서로 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 56916,
+        "docx": 38761,
+        "hwpx": 10148
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "지원자와 지원한 회사, 직무를 적습니다.",
+        "확인하고 싶은 항목마다 내가 알고 있는 내용을 적습니다.",
+        "회사가 답할 회신 기한과 방법을 적어 보냅니다.",
+        "받은 답변을 근로계약서와 맞춰 본 뒤 입사를 결정합니다."
+      ],
+      "faq": [
+        {
+          "q": "이 요청서를 보내면 불리해지지 않을까요?",
+          "a": "조건 확인은 입사 전에 흔히 하는 절차입니다. 정중하게 항목만 적어 보내면 부담이 크지 않습니다."
+        },
+        {
+          "q": "회신을 받으면 근로계약서는 필요 없나요?",
+          "a": "필요합니다. 회신은 확인용이고 최종 조건은 근로계약서에 명시되는지 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 요청자 및 회사",
+          "items": [
+            "성명",
+            "연락처",
+            "회사명",
+            "지원 직무",
+            "수신 부서",
+            "요청일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 확인을 요청하는 조건",
+          "items": [
+            "항목",
+            "제가 안내받은 내용",
+            "회사 확인 내용",
+            "확인"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 회신 요청",
+          "items": [
+            "회신 기한",
+            "회신 방법"
+          ],
+          "note": "추가로 확인하고 싶은 사항이나 요청 사유를 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "job-offer-acceptance-letter",
+        "labor-contract-standard",
+        "career-certificate",
+        "resignation-letter"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-20T10:47:46+09:00",
+      "updated_at": "2026-12-20T10:47:46+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "job-search-activity-report",
+      "title": "구직활동 내역 제출서",
+      "category": "public",
+      "subcategory": "insurance",
+      "tags": [
+        "구직활동",
+        "구직활동내역",
+        "실업인정",
+        "재취업활동",
+        "구직활동보고"
+      ],
+      "summary": "실업급여 수급 중 실업인정을 받기 위해 지난 기간의 구직활동을 날짜별로 정리해 제출할 때 쓰는 구직활동 내역 제출서 양식입니다.",
+      "usage": "실업인정은 정해진 기간마다 재취업을 위해 어떤 활동을 했는지 확인받는 절차입니다. 이 서식은 입사 지원, 면접, 직업훈련 상담 같은 활동을 날짜별로 정리해 두는 용도입니다. 활동일, 활동 내용, 지원처, 결과를 표에 적고 증빙을 함께 보관하면 인정 신청 때 편합니다. 인정되는 활동의 종류와 횟수는 고용센터 안내가 기준이므로 반드시 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 61071,
+        "docx": 38951,
+        "hwpx": 10295
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "이름과 실업인정 대상 기간을 적습니다.",
+        "활동한 날짜와 내용, 지원처를 한 줄씩 적습니다.",
+        "결과와 증빙 자료의 종류를 적습니다.",
+        "활동 횟수를 세어 적고 날짜와 서명을 남깁니다."
+      ],
+      "faq": [
+        {
+          "q": "어떤 활동이 구직활동으로 인정되나요?",
+          "a": "인정 범위와 횟수는 고용센터 안내에 따릅니다. 신청 전에 고용24 안내나 담당 센터에 확인하십시오."
+        },
+        {
+          "q": "증빙은 어떤 것을 보관하나요?",
+          "a": "지원 확인 메일, 면접 안내 문자, 상담 확인서처럼 날짜가 보이는 자료를 보관하면 좋습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "연락처",
+            "대상 기간",
+            "제출 기관"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 구직활동 내역",
+          "items": [
+            "활동일",
+            "활동 내용",
+            "지원처·기관",
+            "결과",
+            "증빙",
+            "활동 횟수",
+            "증빙 첨부"
+          ],
+          "note": "활동 내용을 보충하거나 알릴 사항이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "unemployment-recognition-date-change-request",
+        "separation-certificate-request",
+        "job-application-withdrawal-notice",
+        "resume-basic"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-20T10:47:37+09:00",
+      "updated_at": "2026-12-20T10:47:37+09:00",
       "downloads": 0
     },
     {
@@ -67299,6 +67605,109 @@
       "warnings": [],
       "created_at": "2026-12-10T20:13:53+09:00",
       "updated_at": "2026-12-10T20:13:53+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-medical-expense-claimant-designation",
+      "title": "연말정산 의료비 공제 신청자 지정 확인서",
+      "category": "public",
+      "subcategory": "tax",
+      "tags": [
+        "연말정산",
+        "의료비공제",
+        "공제신청자",
+        "의료비몰아주기",
+        "부부합산"
+      ],
+      "summary": "가족이 쓴 의료비를 누가 연말정산에서 공제받을지 가족끼리 정해 회사에 알릴 때 쓰는 의료비 공제 신청자 지정 확인서 양식입니다.",
+      "usage": "의료비는 지출한 가족의 명세가 따로 있어도 한 사람이 모아 신청하는 경우가 많습니다. 누가 신청하는 것이 유리한지는 급여와 공제 한도에 따라 달라지므로, 가족이 합의한 신청자와 대상 금액을 이 서식에 적어 증빙과 함께 담당 부서에 냅니다. 같은 의료비를 두 사람이 중복해서 신청하지 않도록 합의 내용과 서명을 남겨 두는 용도입니다. 공제 대상 여부와 한도는 세법과 회사 안내, 국세청 자료를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 65578,
+        "docx": 38896,
+        "hwpx": 10325
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "신청자와 의료비를 쓴 가족의 이름을 적습니다.",
+        "의료기관과 지출일, 금액을 한 줄씩 적습니다.",
+        "보험금으로 돌려받은 금액이 있으면 따로 적습니다.",
+        "가족이 모두 합의했음을 확인하고 날짜와 서명을 적습니다."
+      ],
+      "faq": [
+        {
+          "q": "의료비를 쓴 사람과 신청자가 달라도 되나요?",
+          "a": "부양가족의 의료비는 신청 요건에 따라 달라질 수 있습니다. 대상 여부는 담당 부서나 국세청 안내로 확인하십시오."
+        },
+        {
+          "q": "두 사람이 같은 영수증으로 각각 신청하면 어떻게 되나요?",
+          "a": "중복 공제는 나중에 정정이나 추가 납부로 이어질 수 있습니다. 이 서식으로 신청자를 한 명으로 정해 두십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 신청자",
+          "items": [
+            "성명",
+            "소속",
+            "귀속 연도",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 의료비 지출 내역",
+          "items": [
+            "지출한 가족",
+            "의료기관",
+            "지출일",
+            "지출액(원)",
+            "보험금 수령액(원)",
+            "지출 합계",
+            "보험금 합계",
+            "신청 대상액",
+            "증빙 첨부"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 지정 내용",
+          "items": [],
+          "note": "위 의료비를 누가 공제 신청하기로 했는지, 합의 사유와 함께 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-medical-expense-submission",
+        "year-end-medical-insurance-reimbursement-confirmation",
+        "year-end-couple-dependent-allocation",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-20T10:47:39+09:00",
+      "updated_at": "2026-12-20T10:47:39+09:00",
       "downloads": 0
     },
     {

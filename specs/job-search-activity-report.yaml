@@ -1,0 +1,70 @@
+id: job-search-activity-report
+title: 구직활동 내역 제출서
+category: public
+subcategory: insurance
+tags: [구직활동, 구직활동내역, 실업인정, 재취업활동, 구직활동보고]
+summary: 실업급여 수급 중 실업인정을 받기 위해 지난 기간의 구직활동을 날짜별로 정리해 제출할 때 쓰는 구직활동 내역 제출서 양식입니다.
+usage: >
+  실업인정은 정해진 기간마다 재취업을 위해 어떤 활동을 했는지 확인받는 절차입니다. 이 서식은 입사 지원, 면접,
+  직업훈련 상담 같은 활동을 날짜별로 정리해 두는 용도입니다. 활동일, 활동 내용, 지원처, 결과를 표에 적고 증빙을 함께
+  보관하면 인정 신청 때 편합니다. 인정되는 활동의 종류와 횟수는 고용센터 안내가 기준이므로 반드시 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 이름과 실업인정 대상 기간을 적습니다.
+  - 활동한 날짜와 내용, 지원처를 한 줄씩 적습니다.
+  - 결과와 증빙 자료의 종류를 적습니다.
+  - 활동 횟수를 세어 적고 날짜와 서명을 남깁니다.
+faq:
+  - q: 어떤 활동이 구직활동으로 인정되나요?
+    a: 인정 범위와 횟수는 고용센터 안내에 따릅니다. 신청 전에 고용24 안내나 담당 센터에 확인하십시오.
+  - q: 증빙은 어떤 것을 보관하나요?
+    a: 지원 확인 메일, 면접 안내 문자, 상담 확인서처럼 날짜가 보이는 자료를 보관하면 좋습니다.
+related: [unemployment-recognition-date-change-request, separation-certificate-request, job-application-withdrawal-notice, resume-basic]
+blocks:
+  - type: doc_title
+    text: 구직활동 내역 제출서
+    spaced: false
+  - type: subtitle
+    text: 1. 제출자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "연락처", ""]
+      - ["대상 기간", "", "제출 기관", ""]
+    sample_rows:
+      - ["", "박민준", "", "010-1234-5678"]
+      - ["", "2026-11-23~2026-12-20", "", "○○ 고용센터"]
+  - type: subtitle
+    text: 2. 구직활동 내역
+  - type: table
+    widths: [8, 15, 24, 25, 14, 14]
+    header: ["No", 활동일, 활동 내용, 지원처·기관, 결과, 증빙]
+    empty_rows: 7
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "2026-11-26", "온라인 입사 지원", "(주)새길데이터", "접수", "확인 메일"]
+      - ["2", "2026-12-03", "면접 참석", "(주)한빛커머스", "대기", "안내 문자"]
+      - ["3", "2026-12-10", "취업 상담", "○○ 고용센터", "완료", "상담 확인"]
+  - type: grid
+    widths: [20, 30, 20, 30]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["활동 횟수", "", "증빙 첨부", ""]
+    sample_rows:
+      - ["", "3회", "", "3건"]
+  - type: textbox
+    hint: "활동 내용을 보충하거나 알릴 사항이 있으면 적으십시오."
+    height_mm: 16
+    sample_text: "12월 17일 직업훈련 상담은 예약 후 방문 예정입니다."
+  - type: date_line
+    sample_text: 2026 년   12 월   20 일
+  - type: sign_line
+    label: 제출자
+    sample_names: [박민준]
+  - type: notice
+    text: 인정되는 구직활동의 종류와 횟수는 고용센터 안내를 확인하십시오.
