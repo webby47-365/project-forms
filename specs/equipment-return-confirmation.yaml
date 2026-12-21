@@ -1,0 +1,67 @@
+id: equipment-return-confirmation
+title: 비품 반납 확인서
+category: corp
+subcategory: admin
+tags: [비품반납, 반납확인, 대여비품, 장비반납, 총무]
+summary: 빌려 간 노트북·장비 등 회사 비품이 제대로 반납되었는지 품목과 상태를 확인하고 서명하는 비품 반납 확인서 양식입니다.
+usage: >
+  대여한 비품을 돌려받을 때 총무 담당자와 반납자가 함께 확인하는 서식입니다. 품목, 수량, 관리번호, 반납 상태를 한 줄씩 적고 파손이나 부족한 점은 비고란에 남깁니다.
+  퇴사나 부서 이동 때 인수인계 근거로도 씁니다. 파손 비용 부담은 회사 규정에 따르므로 이 서식에는 사실만 적으십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 반납자와 반납일, 확인 담당자를 적습니다.
+  - 반납한 품목과 수량, 관리번호를 적습니다.
+  - 각 품목의 상태를 정상·파손 등으로 적습니다.
+  - 반납자와 담당자가 함께 서명합니다.
+faq:
+  - q: 파손된 비품은 어떻게 적나요?
+    a: 비고란에 파손 부위와 상황을 사실대로 적습니다. 비용 처리는 회사 규정에 따릅니다.
+  - q: 일부만 반납해도 작성하나요?
+    a: 반납한 품목만 적고 남은 품목은 비고란에 남기면 이후 확인하기 쉽습니다.
+related: [equipment-loan-request, asset-handover, asset-ledger, supply-purchase-request]
+blocks:
+  - type: doc_title
+    text: 비품 반납 확인서
+    spaced: true
+  - type: subtitle
+    text: 1. 반납 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["반납자", "", "소속·부서", ""]
+      - ["반납일", "", "확인 담당자", ""]
+    sample_rows:
+      - ["", "박민준", "", "영업팀"]
+      - ["", "2026-12-21", "", "이수현"]
+  - type: subtitle
+    text: 2. 반납 품목
+  - type: table
+    widths: [8, 28, 10, 22, 12, 20]
+    header: ["No", 품목, 수량, 관리번호, 상태, 비고]
+    empty_rows: 6
+    row_height_mm: 9
+    body_align: center
+    sample_rows:
+      - ["1", "노트북", "1", "NB-0231", "정상", ""]
+      - ["2", "전원 어댑터", "1", "NB-0231-A", "정상", ""]
+      - ["3", "무선 마우스", "1", "MS-0117", "파손", "휠 불량"]
+  - type: subtitle
+    text: 3. 확인 의견
+  - type: textbox
+    hint: "미반납 품목이나 상태에 관한 특이사항을 적으십시오."
+    height_mm: 22
+    sample_text: "무선 마우스 휠이 작동하지 않아 비고에 기재했습니다. 나머지 품목은 이상 없습니다."
+  - type: para
+    text: 위 비품의 반납을 확인합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월   21 일
+  - type: sign_line
+    labels: ["반납자", "확인 담당자"]
+    sample_names: [박민준, 이수현]
+  - type: notice
+    text: 파손 등의 처리는 회사 규정을 확인하십시오.

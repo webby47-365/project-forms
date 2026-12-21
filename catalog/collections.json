@@ -111,7 +111,7 @@
       "ids": [
         "civil-petition", "civil-petition-supplement-submission", "civil-petition-objection", "info-disclosure-request", "disclosure-objection",
         "parking-fine-objection", "traffic-violation-driver-confirmation", "administrative-objection",
-        "noise-complaint", "illegal-dumping-report", "bulky-waste-disposal-report", "road-repair-request", "streetlight-malfunction-report", "traffic-safety-facility-request", "street-tree-pruning-request", "public-facility-damage-report", "illegal-structure-report",
+        "noise-complaint", "construction-noise-dust-complaint", "illegal-dumping-report", "bulky-waste-disposal-report", "road-repair-request", "streetlight-malfunction-report", "traffic-safety-facility-request", "street-tree-pruning-request", "public-facility-damage-report", "illegal-structure-report", "resident-proposal-form",
         "moving-in-report", "seal-certificate-poa",
         "family-certificate-issuance-poa", "vehicle-registration-poa",
         "vehicle-registration-reissue-poa", "vehicle-deregistration-poa", "permit-application-poa",
@@ -124,7 +124,7 @@
       "lead": "결재·공지·대장 관리 등 총무 업무에서 반복해 쓰는 서식입니다.",
       "ids": [
         "proposal-draft", "official-letter", "cooperation-request",
-        "internal-announcement", "document-register", "asset-ledger",
+        "internal-announcement", "document-register", "asset-ledger", "equipment-return-confirmation",
         "supply-purchase-request", "seal-usage-log", "access-pass-request",
         "meeting-room-reservation-request", "facility-repair-request"
       ]
@@ -135,7 +135,7 @@
       "lead": "학습 계획과 출결 관리, 학부모 제출 서류까지 학교·학원에서 쓰는 서식입니다.",
       "ids": [
         "class-timetable", "study-plan", "weekly-study-plan", "reading-log",
-        "attendance-sheet", "student-absence-notice", "academy-attendance", "course-registration",
+        "attendance-sheet", "student-absence-notice", "school-dismissal-method-application", "academy-attendance", "course-registration",
         "tuition-refund-request", "field-trip-consent", "field-trip-application",
         "scholarship-application"
       ]

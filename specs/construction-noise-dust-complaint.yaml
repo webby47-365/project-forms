@@ -1,0 +1,78 @@
+id: construction-noise-dust-complaint
+title: 공사장 소음·분진 민원 신청서
+category: public
+subcategory: civil
+tags: [공사장소음, 분진민원, 건설현장민원, 소음민원, 공사민원]
+summary: 인근 공사장에서 발생하는 소음과 분진 피해를 구청·시청에 알리고 점검과 조치를 요청하는 민원 신청서 양식입니다.
+usage: >
+  주변 공사로 소음이나 먼지 피해를 겪을 때 관할 지자체에 내는 서식입니다. 공사장 위치와 피해가 생기는 시간대, 피해 내용을 구체적으로 적고 사진·영상 등 자료를 첨부했다고 표시합니다.
+  측정과 조치 여부는 담당 부서가 판단하므로 결과를 단정하지 말고 점검을 요청하는 형태로 씁니다. 접수 방법과 처리 기한은 관할 기관 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 신청인의 성명, 연락처, 피해 장소를 적습니다.
+  - 공사장 위치와 공사 종류를 아는 만큼 적습니다.
+  - 피해 시간대와 내용을 날짜별로 적습니다.
+  - 요청 사항을 적고 서명해 관할 기관에 냅니다.
+faq:
+  - q: 공사 업체 이름을 모르면 어떻게 하나요?
+    a: 공사장 주소와 현장 안내판의 내용만 적어도 됩니다. 담당 부서가 확인합니다.
+  - q: 사진이나 영상이 꼭 필요한가요?
+    a: 필수는 아니지만 날짜와 시간이 보이는 자료가 있으면 피해 상황을 설명하기 쉽습니다.
+related: [noise-complaint, civil-petition, civil-petition-delay-reminder, civil-petition-objection]
+blocks:
+  - type: doc_title
+    text: 공사장 소음·분진 민원 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 신청인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges: [[1, 1, 1, 3]]
+    rows:
+      - ["성명", "", "연락처", ""]
+      - ["피해 장소", "", "", ""]
+    sample_rows:
+      - ["", "홍길동", "", "010-1234-5678"]
+      - ["", "한빛구 새길로 12 한빛아파트 101동", "", ""]
+  - type: subtitle
+    text: 2. 공사장 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges: [[0, 1, 0, 3]]
+    rows:
+      - ["공사장 위치", "", "", ""]
+      - ["공사 종류", "", "시공사(아는 경우)", ""]
+    sample_rows:
+      - ["", "한빛구 새길로 20 (신축 공사 현장)", "", ""]
+      - ["", "신축 건물 골조 공사", "", "(주)새길건설"]
+  - type: subtitle
+    text: 3. 피해 내용
+  - type: table
+    widths: [20, 22, 18, 40]
+    header: [날짜, 시간대, 구분, 피해 내용]
+    empty_rows: 4
+    row_height_mm: 9
+    body_align: center
+    sample_rows:
+      - ["2026-12-14", "07:00~09:00", "소음", "이른 시간 장비 작동음"]
+      - ["2026-12-16", "13:00~17:00", "분진", "창문에 먼지가 쌓임"]
+  - type: textbox
+    hint: "점검과 조치를 바라는 사항을 적으십시오."
+    height_mm: 24
+    sample_text: "작업 시간대 준수 여부와 분진 방지 시설 설치 여부를 점검해 주시기 바랍니다."
+  - type: kv_list
+    items:
+      - "첨부: 사진·영상 등 피해 자료 (있는 경우)"
+  - type: date_line
+    sample_text: 2026 년   12 월   21 일
+  - type: sign_line
+    label: 신청인
+    sample_names: [홍길동]
+  - type: notice
+    text: 접수 방법과 처리 기한은 관할 기관 안내를 확인하십시오.

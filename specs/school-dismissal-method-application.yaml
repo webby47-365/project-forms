@@ -1,0 +1,75 @@
+id: school-dismissal-method-application
+title: 하교 방법 신청서 (학부모 확인)
+category: edu
+subcategory: school
+tags: [하교방법, 귀가방법, 하교신청, 학부모확인, 도보하교]
+summary: 학생이 수업을 마치고 어떻게 집에 가는지와 보호자 인계 여부를 학부모가 미리 알리는 하교 방법 신청서 양식입니다.
+usage: >
+  학기 초나 하교 방식이 바뀔 때 담임교사에게 내는 서식입니다. 요일별로 혼자 걷기, 보호자 동행, 통학버스, 학원 차량 중 어떤 방법으로 하교하는지 적고 비상 연락처를 남깁니다.
+  방법이 바뀌는 날은 따로 연락하는 것이 안전합니다. 세부 확인 절차는 학교 규정에 따라 다르니 학교 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 학교와 학년·반, 학생 이름을 적습니다.
+  - 요일별 하교 방법과 하교 시각을 적습니다.
+  - 인계받는 보호자와 비상 연락처를 적습니다.
+  - 학부모가 서명하고 담임교사에게 냅니다.
+faq:
+  - q: 하교 방법이 바뀌면 다시 내야 하나요?
+    a: 오래 바뀌면 새로 내는 것이 좋고, 하루만 바뀌면 담임교사에게 미리 연락하는 방식이 일반적입니다.
+  - q: 보호자 대신 다른 사람이 데려가도 되나요?
+    a: 인계받을 사람을 신청서에 적어 두는 것이 안전합니다. 확인 방법은 학교 규정을 확인하십시오.
+related: [student-early-leave-request, school-bus-use-application, student-absence-notice, afterschool-program-application]
+blocks:
+  - type: doc_title
+    text: 하교 방법 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 학생 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["학교", "", "학년·반", ""]
+      - ["학생 이름", "", "담임교사", ""]
+    sample_rows:
+      - ["", "한빛초등학교", "", "3학년 2반"]
+      - ["", "이수현", "", "김서연"]
+  - type: subtitle
+    text: 2. 요일별 하교 방법
+  - type: table
+    widths: [14, 24, 22, 40]
+    header: [요일, 하교 방법, 하교 시각, 인계 대상·비고]
+    empty_rows: 5
+    row_height_mm: 9
+    body_align: center
+    sample_rows:
+      - ["월", "보호자 동행", "14:30", "어머니 (교문 앞)"]
+      - ["화", "통학버스", "15:40", "정류장 하차 후 할머니 인계"]
+      - ["수", "학원 차량", "14:30", "한빛영어학원"]
+      - ["목", "혼자 도보", "14:30", "귀가 후 문자 연락"]
+  - type: subtitle
+    text: 3. 비상 연락처와 요청사항
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["보호자", "", "연락처", ""]
+      - ["비상 연락인", "", "연락처", ""]
+    sample_rows:
+      - ["", "박민준", "", "010-1234-5678"]
+      - ["", "김서연 (이모)", "", "010-2345-6789"]
+  - type: textbox
+    hint: "하교 때 선생님이 알아야 할 사항을 적으십시오."
+    height_mm: 20
+    sample_text: "수요일은 학원 차량 탑승 위치가 후문입니다. 변동이 있으면 전날 연락드리겠습니다."
+  - type: date_line
+    sample_text: 2026 년   3 월   4 일
+  - type: sign_line
+    labels: ["학부모", "학생"]
+    sample_names: [박민준, 이수현]
+  - type: notice
+    text: 확인 절차는 학교 규정을 확인하십시오.
