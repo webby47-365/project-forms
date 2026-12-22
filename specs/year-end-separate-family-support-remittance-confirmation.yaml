@@ -1,0 +1,77 @@
+id: year-end-separate-family-support-remittance-confirmation
+title: 연말정산 별거 가족 생활비 송금 확인서
+category: public
+subcategory: family
+tags: [생활비송금, 별거가족, 연말정산, 부양사실, 송금확인]
+summary: 따로 사는 가족에게 생활비를 보낸 내역을 월별로 정리해 연말정산 부양 사실의 보조 자료로 쓰는 송금 확인서 양식입니다.
+usage: >
+  따로 사는 부모나 형제를 부양하고 있다는 사실을 회사에 설명해야 할 때, 송금 내역을 한 장으로 정리하는 서식입니다. 받는 사람과 관계, 송금일과 금액을 이체 기록과 맞게 적고 본인이 서명합니다.
+  이 서식만으로 부양가족 공제가 인정되는 것은 아닙니다. 공제 요건은 국세청 안내와 회사 제출 기준을 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 송금한 사람과 받는 가족의 이름, 관계를 적습니다.
+  - 송금 기간과 보낸 계좌의 은행명을 적습니다.
+  - 송금일과 금액을 이체 기록과 맞춰 적습니다.
+  - 합계를 적고 작성자가 서명합니다.
+faq:
+  - q: 계좌번호 전체를 적어야 하나요?
+    a: 뒷자리 일부만 적어도 됩니다. 제출처가 전체를 요구하는지 먼저 확인하십시오.
+  - q: 현금으로 드린 생활비도 적나요?
+    a: 지급 방법란에 현금으로 적을 수 있으나 증빙 인정 여부는 제출처 기준을 확인하십시오.
+related: [year-end-dependent-separate-residence-reason, year-end-dependent-change-notice, year-end-tax-checklist]
+blocks:
+  - type: doc_title
+    text: 별거 가족 생활비 송금 확인서
+    spaced: false
+  - type: subtitle
+    text: 1. 송금인·수취인
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["송금인", "", "소속", ""]
+      - ["수취 가족", "", "관계", ""]
+      - ["송금 기간", "", "송금 은행", ""]
+    sample_rows:
+      - ["", "홍길동", "", "(주)한빛커머스"]
+      - ["", "박민준", "", "부"]
+      - ["", "2026-07 ~ 2026-09", "", "예시은행"]
+  - type: subtitle
+    text: 2. 송금 내역
+  - type: table
+    widths: [12, 26, 26, 36]
+    header: ["No", 송금일, 금액, 지급 방법]
+    empty_rows: 7
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "2026-07-10", "300,000원", "계좌이체"]
+      - ["2", "2026-08-10", "300,000원", "계좌이체"]
+      - ["3", "2026-09-10", "300,000원", "계좌이체"]
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["송금 횟수", "", "합계 금액", ""]
+    sample_rows:
+      - ["", "3회", "", "900,000원"]
+  - type: subtitle
+    text: 3. 비고
+  - type: textbox
+    hint: "생활비를 보내게 된 사정이나 보충 설명을 적으십시오."
+    height_mm: 20
+    sample_text: "따로 거주하시는 부모님께 매월 생활비를 정기적으로 보내고 있습니다."
+  - type: para
+    text: 위 송금 내역이 사실과 다름이 없음을 확인합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월   22 일
+  - type: sign_line
+    label: 송금인
+    sample_names: [홍길동]
+  - type: notice
+    text: 부양가족 공제 요건은 국세청 안내와 회사 제출 기준을 확인하십시오.

@@ -1,0 +1,60 @@
+id: hiring-document-submission-checklist
+title: 입사 서류 제출 확인표
+category: personal
+subcategory: career
+tags: [입사서류, 제출서류, 서류확인표, 입사준비, 채용서류]
+summary: 입사 확정 후 회사에 내야 하는 서류를 항목별로 챙기고 제출 여부와 제출일을 기록하는 입사 서류 제출 확인표 양식입니다.
+usage: >
+  합격 후 회사가 안내한 입사 서류를 빠뜨리지 않도록 정리하는 개인용 확인표입니다. 서류명과 발급처, 준비 상태, 제출일을 적어 두면 입사일 전에 누락을 확인할 수 있습니다.
+  필요한 서류는 회사마다 다르므로 먼저 채용 안내문을 확인하고 해당하는 항목만 적으십시오. 주민등록번호 같은 민감 정보는 이 표에 적지 않습니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 회사명과 입사 예정일, 제출 기한을 적습니다.
+  - 채용 안내문에 나온 서류를 표에 옮겨 적습니다.
+  - 준비가 끝난 서류는 상태와 제출일을 적습니다.
+  - 입사일 전에 빠진 서류가 없는지 다시 확인합니다.
+faq:
+  - q: 어떤 서류를 내야 하는지 어떻게 아나요?
+    a: 합격 안내 메일이나 채용 담당자 안내문에 적혀 있습니다. 불분명하면 담당자에게 문의하십시오.
+  - q: 아직 못 구한 서류는 어떻게 적나요?
+    a: 상태란에 준비 중이라고 적고 발급 예정일을 비고에 남기면 제출 기한 관리에 편합니다.
+related: [job-offer-terms-confirmation-request, employment-start-date-change-request, career-certificate-request, job-offer-acceptance-letter]
+blocks:
+  - type: doc_title
+    text: 입사 서류 제출 확인표
+    spaced: false
+  - type: subtitle
+    text: 1. 입사 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["회사명", "", "입사 예정일", ""]
+      - ["담당 부서", "", "제출 기한", ""]
+    sample_rows:
+      - ["", "(주)새길데이터", "", "2027-01-04"]
+      - ["", "인사팀", "", "2026-12-31"]
+  - type: subtitle
+    text: 2. 서류별 준비 현황
+  - type: table
+    widths: [8, 30, 20, 16, 14, 12]
+    header: ["No", 서류명, 발급처, 제출일, 상태, 비고]
+    empty_rows: 9
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "경력증명서", "전 직장", "12-28", "완료", ""]
+      - ["2", "졸업증명서", "출신 학교", "12-29", "완료", ""]
+      - ["3", "통장 사본", "거래 은행", "", "준비 중", ""]
+      - ["4", "자격증 사본", "본인 보유", "", "준비 중", ""]
+  - type: subtitle
+    text: 3. 메모
+  - type: textbox
+    hint: "담당자 문의 사항이나 발급 예정일 등을 적으십시오."
+    height_mm: 20
+    sample_text: "통장 사본은 급여 계좌 확정 후 제출 예정입니다. 담당자에게 파일 제출 방식을 문의했습니다."
+  - type: notice
+    text: 필요한 서류는 회사 안내문을 기준으로 하십시오. 민감 정보는 적지 않습니다.

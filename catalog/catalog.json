@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T10:58:47+09:00",
-  "count": 669,
+  "generated_at": "2026-12-22T12:48:23+09:00",
+  "count": 674,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -15586,6 +15586,111 @@
       "downloads": 0
     },
     {
+      "id": "contract-commencement-postponement-request",
+      "title": "계약 이행 착수 연기 신청서",
+      "category": "public",
+      "subcategory": "procure",
+      "tags": [
+        "착수연기",
+        "착수일변경",
+        "계약이행",
+        "용역착수",
+        "조달"
+      ],
+      "summary": "계약 후 이행 착수 예정일을 늦춰야 할 때 연기 사유와 새 착수일을 적어 발주처에 내는 계약 이행 착수 연기 신청서 양식입니다.",
+      "usage": "계약은 체결했지만 자재 수급, 현장 여건, 선행 공정 지연 등으로 정해진 날 착수하기 어려울 때 쓰는 서식입니다. 계약 정보와 당초 착수일, 희망 착수일, 연기 사유를 적고 증빙 자료 목록을 붙입니다. 연기 승인 여부와 계약기간·대금에 미치는 영향은 계약 조건에 따르므로 이 서식에서 단정하지 않습니다. 발주처의 제출 방식을 먼저 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 54343,
+        "docx": 38664,
+        "hwpx": 9856
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "계약명과 계약번호, 발주처를 적습니다.",
+        "당초 착수 예정일과 희망하는 새 착수일을 적습니다.",
+        "연기 사유를 사실대로 적습니다.",
+        "첨부 자료를 적고 대표자가 서명해 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "착수 연기를 신청하면 계약기간도 바뀌나요?",
+          "a": "계약 조건에 따라 달라집니다. 변경이 필요하면 별도로 계약 내용 변경을 협의하십시오."
+        },
+        {
+          "q": "사유를 뒷받침할 자료가 꼭 필요한가요?",
+          "a": "발주처가 요구할 수 있으니 공문, 납품 일정표 같은 자료를 첨부하는 편이 좋습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 계약 정보",
+          "items": [
+            "계약명",
+            "계약번호",
+            "발주처",
+            "계약 상대방",
+            "대표자"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 착수 일정",
+          "items": [
+            "당초 착수일",
+            "희망 착수일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 연기 사유",
+          "items": [],
+          "note": "착수가 어려운 사유와 새 착수일의 근거를 사실대로 적으십시오."
+        },
+        {
+          "title": "4. 첨부 자료",
+          "items": [
+            "자료명",
+            "쪽수"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "work-commencement-report",
+        "contract-period-extension-request",
+        "contract-scope-change-request",
+        "liquidated-damages-exemption-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-22T12:48:08+09:00",
+      "updated_at": "2026-12-22T12:48:08+09:00",
+      "downloads": 0
+    },
+    {
       "id": "contract-completion-confirmation",
       "title": "계약 이행 완료 확인서",
       "category": "public",
@@ -29094,6 +29199,104 @@
       "warnings": [],
       "created_at": "2026-10-13T08:19:28+09:00",
       "updated_at": "2026-10-13T08:20:03+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "hiring-document-submission-checklist",
+      "title": "입사 서류 제출 확인표",
+      "category": "personal",
+      "subcategory": "career",
+      "tags": [
+        "입사서류",
+        "제출서류",
+        "서류확인표",
+        "입사준비",
+        "채용서류"
+      ],
+      "summary": "입사 확정 후 회사에 내야 하는 서류를 항목별로 챙기고 제출 여부와 제출일을 기록하는 입사 서류 제출 확인표 양식입니다.",
+      "usage": "합격 후 회사가 안내한 입사 서류를 빠뜨리지 않도록 정리하는 개인용 확인표입니다. 서류명과 발급처, 준비 상태, 제출일을 적어 두면 입사일 전에 누락을 확인할 수 있습니다. 필요한 서류는 회사마다 다르므로 먼저 채용 안내문을 확인하고 해당하는 항목만 적으십시오. 주민등록번호 같은 민감 정보는 이 표에 적지 않습니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 60251,
+        "docx": 38971,
+        "hwpx": 10534
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "회사명과 입사 예정일, 제출 기한을 적습니다.",
+        "채용 안내문에 나온 서류를 표에 옮겨 적습니다.",
+        "준비가 끝난 서류는 상태와 제출일을 적습니다.",
+        "입사일 전에 빠진 서류가 없는지 다시 확인합니다."
+      ],
+      "faq": [
+        {
+          "q": "어떤 서류를 내야 하는지 어떻게 아나요?",
+          "a": "합격 안내 메일이나 채용 담당자 안내문에 적혀 있습니다. 불분명하면 담당자에게 문의하십시오."
+        },
+        {
+          "q": "아직 못 구한 서류는 어떻게 적나요?",
+          "a": "상태란에 준비 중이라고 적고 발급 예정일을 비고에 남기면 제출 기한 관리에 편합니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 입사 정보",
+          "items": [
+            "회사명",
+            "입사 예정일",
+            "담당 부서",
+            "제출 기한"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 서류별 준비 현황",
+          "items": [
+            "서류명",
+            "발급처",
+            "제출일",
+            "상태"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 메모",
+          "items": [],
+          "note": "담당자 문의 사항이나 발급 예정일 등을 적으십시오."
+        }
+      ],
+      "seal": false,
+      "from_request": false,
+      "related": [
+        "job-offer-terms-confirmation-request",
+        "employment-start-date-change-request",
+        "career-certificate-request",
+        "job-offer-acceptance-letter"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-22T12:47:54+09:00",
+      "updated_at": "2026-12-22T12:47:54+09:00",
       "downloads": 0
     },
     {
@@ -60226,6 +60429,107 @@
       "downloads": 0
     },
     {
+      "id": "vehicle-lease-early-termination-request",
+      "title": "자동차 리스 중도해지 요청서",
+      "category": "public",
+      "subcategory": "vehicle",
+      "tags": [
+        "리스중도해지",
+        "자동차리스",
+        "해지요청",
+        "차량반납",
+        "리스계약"
+      ],
+      "summary": "자동차 리스·장기렌트 계약을 만기 전에 끝내고 싶을 때 계약 정보와 해지 희망일, 사유를 적어 리스사에 내는 중도해지 요청서 양식입니다.",
+      "usage": "리스 계약을 만기 전에 해지하려는 이용자가 리스사에 보내는 요청 서식입니다. 계약번호와 차량 정보, 해지 희망일과 반납 방법을 적고 사유를 간단히 씁니다. 중도해지 수수료와 정산 방식은 계약서 약관에 따르므로 이 서식에 금액을 단정해 적지 않습니다. 접수 방법과 필요 서류는 리스사에 먼저 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 49776,
+        "docx": 38543,
+        "hwpx": 9567
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "계약번호와 차량번호, 계약 기간을 적습니다.",
+        "해지를 희망하는 날짜와 차량 반납 방법을 적습니다.",
+        "해지 사유를 짧게 적습니다.",
+        "요청일을 적고 서명해 리스사에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "중도해지 수수료는 얼마인가요?",
+          "a": "계약서 약관에 따라 달라집니다. 이 서식에는 적지 말고 리스사에 정산 안내를 요청하십시오."
+        },
+        {
+          "q": "해지 희망일은 꼭 정해야 하나요?",
+          "a": "정하는 편이 좋습니다. 협의가 필요하면 희망일을 적고 비고란에 조정 가능 여부를 적습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 계약 정보",
+          "items": [
+            "이용자",
+            "연락처",
+            "리스사",
+            "계약번호",
+            "차량번호",
+            "차종",
+            "계약 기간"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 해지 요청 내용",
+          "items": [
+            "해지 희망일",
+            "반납 방법",
+            "반납 장소",
+            "현재 주행거리"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 해지 사유",
+          "items": [],
+          "note": "중도해지를 요청하는 사유를 간단히 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "vehicle-lease-contract",
+        "rental-car-return-confirmation",
+        "vehicle-delivery-confirmation",
+        "vehicle-insurance-succession-request"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-22T12:48:06+09:00",
+      "updated_at": "2026-12-22T12:48:06+09:00",
+      "downloads": 0
+    },
+    {
       "id": "vehicle-license-plate-reissue-request",
       "title": "자동차 번호판 재발급 신청서",
       "category": "public",
@@ -69151,6 +69455,107 @@
       "downloads": 0
     },
     {
+      "id": "year-end-rent-payment-landlord-confirmation",
+      "title": "연말정산 월세 납부 확인서 (임대인 확인용)",
+      "category": "estate",
+      "subcategory": "lease",
+      "tags": [
+        "월세확인서",
+        "연말정산",
+        "월세세액공제",
+        "임대인확인",
+        "월세납부"
+      ],
+      "summary": "연말정산 월세 세액공제 자료로 쓰기 위해 임대인이 임차인의 월세 수령 사실과 금액을 확인해 주는 월세 납부 확인서 양식입니다.",
+      "usage": "연말정산 때 월세 세액공제를 받으려는 임차인이 임대인에게 받아 회사에 내는 확인 서식입니다. 임대 목적물 주소와 계약 기간, 월 차임, 연간 수령액을 적고 임대인이 서명합니다. 월별 납부 내역은 통장 이체 기록과 맞게 적어야 합니다. 공제 가능 여부와 요건은 국세청 안내와 회사 제출 기준을 먼저 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 56034,
+        "docx": 38688,
+        "hwpx": 10031
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "임대인과 임차인의 이름, 연락처를 적습니다.",
+        "임대 주소와 계약 기간, 월 차임을 적습니다.",
+        "월별 납부일과 금액을 이체 기록과 맞춰 적습니다.",
+        "임대인이 확인 문구를 읽고 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "임대인이 서명을 꺼리면 어떻게 하나요?",
+          "a": "이체 내역 같은 다른 증빙을 쓸 수 있는지 회사와 국세청 안내를 확인하십시오. 이 서식은 확인용 틀입니다."
+        },
+        {
+          "q": "월세를 현금으로 냈다면 적어도 되나요?",
+          "a": "지급 방법란에 현금이라고 적되, 증빙이 필요한지는 제출처 기준을 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 임대인·임차인",
+          "items": [
+            "임대인",
+            "연락처",
+            "임차인"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 임대 내용",
+          "items": [
+            "임대 주소",
+            "계약 기간",
+            "월 차임",
+            "보증금",
+            "지급 방법"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 월별 납부 내역",
+          "items": [
+            "월",
+            "납부일",
+            "납부액"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-rent-tax-credit-submission",
+        "monthly-rent-receipt",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-22T12:47:59+09:00",
+      "updated_at": "2026-12-22T12:48:20+09:00",
+      "downloads": 0
+    },
+    {
       "id": "year-end-rent-tax-credit-submission",
       "title": "연말정산 월세 세액공제 자료 제출서",
       "category": "corp",
@@ -69362,6 +69767,106 @@
       "warnings": [],
       "created_at": "2026-11-25T14:22:03+09:00",
       "updated_at": "2026-11-25T14:22:03+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-separate-family-support-remittance-confirmation",
+      "title": "연말정산 별거 가족 생활비 송금 확인서",
+      "category": "public",
+      "subcategory": "family",
+      "tags": [
+        "생활비송금",
+        "별거가족",
+        "연말정산",
+        "부양사실",
+        "송금확인"
+      ],
+      "summary": "따로 사는 가족에게 생활비를 보낸 내역을 월별로 정리해 연말정산 부양 사실의 보조 자료로 쓰는 송금 확인서 양식입니다.",
+      "usage": "따로 사는 부모나 형제를 부양하고 있다는 사실을 회사에 설명해야 할 때, 송금 내역을 한 장으로 정리하는 서식입니다. 받는 사람과 관계, 송금일과 금액을 이체 기록과 맞게 적고 본인이 서명합니다. 이 서식만으로 부양가족 공제가 인정되는 것은 아닙니다. 공제 요건은 국세청 안내와 회사 제출 기준을 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 60231,
+        "docx": 38775,
+        "hwpx": 10179
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "송금한 사람과 받는 가족의 이름, 관계를 적습니다.",
+        "송금 기간과 보낸 계좌의 은행명을 적습니다.",
+        "송금일과 금액을 이체 기록과 맞춰 적습니다.",
+        "합계를 적고 작성자가 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "계좌번호 전체를 적어야 하나요?",
+          "a": "뒷자리 일부만 적어도 됩니다. 제출처가 전체를 요구하는지 먼저 확인하십시오."
+        },
+        {
+          "q": "현금으로 드린 생활비도 적나요?",
+          "a": "지급 방법란에 현금으로 적을 수 있으나 증빙 인정 여부는 제출처 기준을 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 송금인·수취인",
+          "items": [
+            "송금인",
+            "소속",
+            "수취 가족",
+            "관계",
+            "송금 기간",
+            "송금 은행"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 송금 내역",
+          "items": [
+            "송금일",
+            "금액",
+            "지급 방법",
+            "송금 횟수",
+            "합계 금액"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 비고",
+          "items": [],
+          "note": "생활비를 보내게 된 사정이나 보충 설명을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-dependent-separate-residence-reason",
+        "year-end-dependent-change-notice",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-22T12:48:02+09:00",
+      "updated_at": "2026-12-22T12:48:23+09:00",
       "downloads": 0
     },
     {

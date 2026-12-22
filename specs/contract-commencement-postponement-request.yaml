@@ -1,0 +1,79 @@
+id: contract-commencement-postponement-request
+title: 계약 이행 착수 연기 신청서
+category: public
+subcategory: procure
+tags: [착수연기, 착수일변경, 계약이행, 용역착수, 조달]
+summary: 계약 후 이행 착수 예정일을 늦춰야 할 때 연기 사유와 새 착수일을 적어 발주처에 내는 계약 이행 착수 연기 신청서 양식입니다.
+usage: >
+  계약은 체결했지만 자재 수급, 현장 여건, 선행 공정 지연 등으로 정해진 날 착수하기 어려울 때 쓰는 서식입니다. 계약 정보와 당초 착수일, 희망 착수일, 연기 사유를 적고 증빙 자료 목록을 붙입니다.
+  연기 승인 여부와 계약기간·대금에 미치는 영향은 계약 조건에 따르므로 이 서식에서 단정하지 않습니다. 발주처의 제출 방식을 먼저 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 계약명과 계약번호, 발주처를 적습니다.
+  - 당초 착수 예정일과 희망하는 새 착수일을 적습니다.
+  - 연기 사유를 사실대로 적습니다.
+  - 첨부 자료를 적고 대표자가 서명해 냅니다.
+faq:
+  - q: 착수 연기를 신청하면 계약기간도 바뀌나요?
+    a: 계약 조건에 따라 달라집니다. 변경이 필요하면 별도로 계약 내용 변경을 협의하십시오.
+  - q: 사유를 뒷받침할 자료가 꼭 필요한가요?
+    a: 발주처가 요구할 수 있으니 공문, 납품 일정표 같은 자료를 첨부하는 편이 좋습니다.
+related: [work-commencement-report, contract-period-extension-request, contract-scope-change-request, liquidated-damages-exemption-request]
+blocks:
+  - type: doc_title
+    text: 계약 이행 착수 연기 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 계약 정보
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [0, 1, 0, 3]
+    rows:
+      - ["계약명", "", "", ""]
+      - ["계약번호", "", "발주처", ""]
+      - ["계약 상대방", "", "대표자", ""]
+    sample_rows:
+      - ["", "사무용 가구 납품 설치", "", ""]
+      - ["", "2026-0000", "", "예시시청"]
+      - ["", "(주)한빛물산", "", "박민준"]
+  - type: subtitle
+    text: 2. 착수 일정
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["당초 착수일", "", "희망 착수일", ""]
+    sample_rows:
+      - ["", "2026-12-28", "", "2027-01-11"]
+  - type: subtitle
+    text: 3. 연기 사유
+  - type: textbox
+    hint: "착수가 어려운 사유와 새 착수일의 근거를 사실대로 적으십시오."
+    height_mm: 30
+    sample_text: "납품 예정 자재의 입고가 지연되어 당초 일정에 착수가 어렵습니다. 입고 확정일 기준으로 새 착수일을 신청합니다."
+  - type: subtitle
+    text: 4. 첨부 자료
+  - type: table
+    widths: [10, 50, 20, 20]
+    header: ["No", 자료명, 쪽수, 비고]
+    empty_rows: 3
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "자재 입고 일정 회신 공문", "1", ""]
+  - type: para
+    text: 위와 같이 계약 이행 착수의 연기를 신청합니다.
+    align: center
+  - type: date_line
+    sample_text: 2026 년   12 월   22 일
+  - type: sign_line
+    label: 계약 상대방 대표자
+    sample_names: [박민준]
+  - type: notice
+    text: 승인 여부와 계약기간 영향은 계약 조건과 발주처 안내를 확인하십시오.
