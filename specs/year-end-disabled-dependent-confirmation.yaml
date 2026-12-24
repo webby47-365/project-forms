@@ -1,0 +1,114 @@
+id: year-end-disabled-dependent-confirmation
+title: 연말정산 장애인 부양가족 확인서
+category: public
+subcategory: tax
+tags:
+- 연말정산
+- 장애인공제
+- 부양가족
+- 장애인증명서
+- 인적공제
+summary: 연말정산에서 장애인 공제를 받기 위해 장애인 부양가족의 관계와 증빙 종류를 정리해 회사에 내는 장애인 부양가족 확인서 양식입니다.
+usage: 부양가족 중 장애인이 있을 때 공제 신청 내용을 담당 부서에 알리는 서식입니다. 대상자의 관계, 생년월일, 장애 증빙 종류와 발급일을 한 줄씩 적고 증빙 사본을 붙입니다. 공제 대상과 한도는 세법과 회사 안내에 따라 달라지므로 담당 부서와 국세청 안내를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+- 제출자의 성명과 소속, 제출일을 적습니다.
+- 장애인 부양가족의 관계와 생년월일을 한 줄씩 적습니다.
+- 장애 증빙 종류와 발급일을 적습니다.
+- 증빙 사본을 붙여 담당 부서에 냅니다.
+faq:
+- q: 장애인증명서가 꼭 있어야 하나요?
+  a: 증빙 종류는 회사와 국세청 안내에 따라 다릅니다. 담당 부서에 인정되는 서류를 먼저 확인하십시오.
+- q: 소득이 있는 가족도 적나요?
+  a: 소득 요건은 세법과 회사 안내를 따릅니다. 해당 여부가 불확실하면 담당 부서에 확인하십시오.
+related:
+- year-end-tax-checklist
+- year-end-dependent-income-statement
+- year-end-medical-expense-submission
+- year-end-simplified-data-consent
+blocks:
+- type: doc_title
+  text: 연말정산 장애인 부양가족 확인서
+  spaced: false
+- type: subtitle
+  text: 1. 제출자
+- type: grid
+  widths:
+  - 16
+  - 34
+  - 16
+  - 34
+  label_cols:
+  - 0
+  - 2
+  row_height_mm: 9
+  rows:
+  - - 성명
+    - ''
+    - 소속·부서
+    - ''
+  - - 귀속 연도
+    - ''
+    - 제출일
+    - ''
+  sample_rows:
+  - - ''
+    - 홍길동
+    - ''
+    - 경영지원팀
+  - - ''
+    - 2026년
+    - ''
+    - '2026-12-24'
+- type: subtitle
+  text: 2. 장애인 부양가족 내역
+- type: table
+  widths:
+  - 8
+  - 14
+  - 18
+  - 18
+  - 24
+  - 18
+  header:
+  - 'No'
+  - 관계
+  - 대상자 성명
+  - 생년월일
+  - 증빙 종류
+  - 발급일
+  empty_rows: 5
+  row_height_mm: 9
+  body_align: center
+  sample_rows:
+  - - '1'
+    - 직계존속
+    - 홍어머니
+    - '1950-03-01'
+    - 장애인증명서
+    - '2026-11-20'
+  - - '2'
+    - 배우자
+    - 김서연
+    - '1985-07-15'
+    - 장애인등록증
+    - '2026-11-20'
+- type: subtitle
+  text: 3. 첨부 서류와 특이사항
+- type: textbox
+  hint: 첨부한 증빙 종류와 회사에 알릴 내용을 적으십시오.
+  height_mm: 22
+  sample_text: 장애인증명서 사본 1부를 첨부합니다. 증빙 발급일은 표에 적은 날짜와 같습니다.
+- type: para
+  text: 위 내용은 사실과 다름이 없음을 확인하여 제출합니다.
+  align: center
+- type: date_line
+  sample_text: 2026 년   12 월   24 일
+- type: sign_line
+  label: 제출자
+  sample_names:
+  - 홍길동
+- type: notice
+  text: 공제 가능 여부와 한도는 회사 담당 부서와 국세청 안내를 확인하십시오.

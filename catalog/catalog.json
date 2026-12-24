@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T12:48:23+09:00",
-  "count": 674,
+  "generated_at": "2026-12-24T12:07:45+09:00",
+  "count": 679,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -65435,6 +65435,104 @@
       "downloads": 0
     },
     {
+      "id": "year-end-card-deduction-owner-confirmation",
+      "title": "연말정산 신용카드 등 사용액 공제 귀속 확인서",
+      "category": "public",
+      "subcategory": "tax",
+      "tags": [
+        "연말정산",
+        "신용카드",
+        "사용액",
+        "공제귀속",
+        "부양가족"
+      ],
+      "summary": "연말정산에서 가족이 쓴 신용카드·체크카드 사용액을 누가 공제받을지 정리해 회사에 내는 카드 사용액 공제 귀속 확인서 양식입니다.",
+      "usage": "부부나 부양가족의 카드 사용액을 한 사람에게 모아 공제받을 때 쓰는 서식입니다. 사용자, 관계, 카드 종류, 사용 금액과 공제받을 사람을 한 줄씩 적습니다. 공제 대상과 한도는 세법과 회사 안내에 따라 달라지므로 담당 부서와 국세청 안내를 확인하십시오.",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 56857,
+        "docx": 38728,
+        "hwpx": 9979
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "제출자의 성명과 소속, 제출일을 적습니다.",
+        "카드 사용자와 관계를 한 줄씩 적습니다.",
+        "카드 종류와 사용 금액을 적습니다.",
+        "공제받을 사람을 확인해 담당 부서에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "부부 카드 사용액은 합쳐도 되나요?",
+          "a": "공제 요건과 합산 가능 여부는 세법과 회사 안내를 따릅니다. 담당 부서에 확인하십시오."
+        },
+        {
+          "q": "가족 카드로 쓴 금액은 누구 몫인가요?",
+          "a": "카드 명의와 사용자 기준은 안내에 따라 다릅니다. 간소화 자료의 표시를 먼저 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "소속·부서",
+            "귀속 연도",
+            "제출일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 카드 사용 내역",
+          "items": [
+            "사용자",
+            "관계",
+            "카드 종류",
+            "사용액(원)"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 첨부 서류와 특이사항",
+          "items": [],
+          "note": "공제받을 사람과 합산 사유를 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-card-usage-supplement-submission",
+        "year-end-couple-dependent-allocation",
+        "year-end-traditional-market-transit-expense-submission",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-24T12:07:45+09:00",
+      "updated_at": "2026-12-24T12:07:45+09:00",
+      "downloads": 0
+    },
+    {
       "id": "year-end-card-usage-supplement-submission",
       "title": "연말정산 신용카드 사용액 보완 제출서",
       "category": "corp",
@@ -65629,6 +65727,104 @@
       "warnings": [],
       "created_at": "2026-11-19T13:06:11+09:00",
       "updated_at": "2026-11-19T13:06:11+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-childcare-expense-submission",
+      "title": "연말정산 보육료·유치원비 납입 확인 제출서",
+      "category": "public",
+      "subcategory": "tax",
+      "tags": [
+        "연말정산",
+        "보육료",
+        "유치원비",
+        "교육비",
+        "납입확인"
+      ],
+      "summary": "연말정산을 위해 미취학 자녀의 보육료·유치원비 납입 내역을 기관별로 정리해 회사에 내는 보육료·유치원비 납입 확인 제출서 양식입니다.",
+      "usage": "어린이집·유치원에 낸 비용을 연말정산 자료로 낼 때 쓰는 서식입니다. 자녀 이름, 기관명, 납입 기간과 금액을 한 줄씩 적고 기관에서 받은 납입증명서를 붙입니다. 공제 대상과 한도는 세법과 회사 안내에 따라 달라지므로 담당 부서와 국세청 안내를 확인하십시오.",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 58744,
+        "docx": 38732,
+        "hwpx": 9984
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "제출자의 성명과 소속, 제출일을 적습니다.",
+        "자녀 이름과 기관명을 한 줄씩 적습니다.",
+        "납입 기간과 납입 금액을 적습니다.",
+        "납입증명서를 붙여 담당 부서에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "간소화 서비스에 나오면 또 내야 하나요?",
+          "a": "간소화 자료로 조회되는 항목은 따로 내지 않는 경우가 많습니다. 누락분만 낼지 담당 부서에 확인하십시오."
+        },
+        {
+          "q": "방과후 비용도 적나요?",
+          "a": "인정 범위는 세법과 회사 안내에 따라 다릅니다. 기관에서 받은 증명서와 함께 담당 부서에 문의하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "소속·부서",
+            "귀속 연도",
+            "제출일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 보육료·유치원비 납입 내역",
+          "items": [
+            "자녀 성명",
+            "기관명",
+            "납입 기간",
+            "납입액(원)"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 첨부 서류와 특이사항",
+          "items": [],
+          "note": "첨부한 납입증명서 종류와 회사에 알릴 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-education-expense-submission",
+        "year-end-child-tax-credit-confirmation",
+        "year-end-tax-checklist",
+        "year-end-simplified-data-consent"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-24T12:07:39+09:00",
+      "updated_at": "2026-12-24T12:07:39+09:00",
       "downloads": 0
     },
     {
@@ -66762,6 +66958,105 @@
       "warnings": [],
       "created_at": "2026-12-14T19:38:46+09:00",
       "updated_at": "2026-12-14T19:38:46+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-disabled-dependent-confirmation",
+      "title": "연말정산 장애인 부양가족 확인서",
+      "category": "public",
+      "subcategory": "tax",
+      "tags": [
+        "연말정산",
+        "장애인공제",
+        "부양가족",
+        "장애인증명서",
+        "인적공제"
+      ],
+      "summary": "연말정산에서 장애인 공제를 받기 위해 장애인 부양가족의 관계와 증빙 종류를 정리해 회사에 내는 장애인 부양가족 확인서 양식입니다.",
+      "usage": "부양가족 중 장애인이 있을 때 공제 신청 내용을 담당 부서에 알리는 서식입니다. 대상자의 관계, 생년월일, 장애 증빙 종류와 발급일을 한 줄씩 적고 증빙 사본을 붙입니다. 공제 대상과 한도는 세법과 회사 안내에 따라 달라지므로 담당 부서와 국세청 안내를 확인하십시오.",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 61037,
+        "docx": 38777,
+        "hwpx": 10072
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "제출자의 성명과 소속, 제출일을 적습니다.",
+        "장애인 부양가족의 관계와 생년월일을 한 줄씩 적습니다.",
+        "장애 증빙 종류와 발급일을 적습니다.",
+        "증빙 사본을 붙여 담당 부서에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "장애인증명서가 꼭 있어야 하나요?",
+          "a": "증빙 종류는 회사와 국세청 안내에 따라 다릅니다. 담당 부서에 인정되는 서류를 먼저 확인하십시오."
+        },
+        {
+          "q": "소득이 있는 가족도 적나요?",
+          "a": "소득 요건은 세법과 회사 안내를 따릅니다. 해당 여부가 불확실하면 담당 부서에 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "소속·부서",
+            "귀속 연도",
+            "제출일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 장애인 부양가족 내역",
+          "items": [
+            "관계",
+            "대상자 성명",
+            "생년월일",
+            "증빙 종류",
+            "발급일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 첨부 서류와 특이사항",
+          "items": [],
+          "note": "첨부한 증빙 종류와 회사에 알릴 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-tax-checklist",
+        "year-end-dependent-income-statement",
+        "year-end-medical-expense-submission",
+        "year-end-simplified-data-consent"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-24T12:07:37+09:00",
+      "updated_at": "2026-12-24T12:07:37+09:00",
       "downloads": 0
     },
     {
@@ -69770,6 +70065,105 @@
       "downloads": 0
     },
     {
+      "id": "year-end-senior-dependent-confirmation",
+      "title": "연말정산 경로우대 부양가족 확인서",
+      "category": "public",
+      "subcategory": "tax",
+      "tags": [
+        "연말정산",
+        "경로우대",
+        "70세이상",
+        "부양가족",
+        "인적공제"
+      ],
+      "summary": "연말정산에서 만 70세 이상 부양가족의 공제를 신청하기 위해 대상자의 관계와 동거 여부를 정리해 회사에 내는 경로우대 부양가족 확인서 양식입니다.",
+      "usage": "고령 부양가족이 있을 때 공제 신청 내용을 담당 부서에 알리는 서식입니다. 대상자의 관계, 생년월일, 동거 여부, 연간 소득 여부를 한 줄씩 적습니다. 공제 대상과 요건은 세법과 회사 안내에 따라 달라지므로 담당 부서와 국세청 안내를 확인하십시오.",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 60647,
+        "docx": 38790,
+        "hwpx": 10087
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "제출자의 성명과 소속, 제출일을 적습니다.",
+        "부양가족의 관계와 생년월일을 한 줄씩 적습니다.",
+        "동거 여부와 소득 여부를 적습니다.",
+        "특이사항을 적어 담당 부서에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "따로 사시는 부모님도 적나요?",
+          "a": "별거 부양 인정 요건은 세법과 회사 안내를 따릅니다. 해당 사유를 특이사항에 적고 담당 부서에 확인하십시오."
+        },
+        {
+          "q": "형제와 중복되면 어떻게 하나요?",
+          "a": "같은 사람을 두 곳에서 공제받을 수 없습니다. 가족과 먼저 정한 뒤 한 사람만 적습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "소속·부서",
+            "귀속 연도",
+            "제출일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 부양가족 내역",
+          "items": [
+            "관계",
+            "대상자 성명",
+            "생년월일",
+            "동거 여부",
+            "소득 여부"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 첨부 서류와 특이사항",
+          "items": [],
+          "note": "별거 사유 등 회사에 알릴 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-dependent-duplicate-check",
+        "year-end-lineal-ascendant-cohabitation-confirmation",
+        "year-end-dependent-separate-residence-reason",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-24T12:07:41+09:00",
+      "updated_at": "2026-12-24T12:07:41+09:00",
+      "downloads": 0
+    },
+    {
       "id": "year-end-separate-family-support-remittance-confirmation",
       "title": "연말정산 별거 가족 생활비 송금 확인서",
       "category": "public",
@@ -70085,6 +70479,104 @@
       "warnings": [],
       "created_at": "2026-11-06T12:21:43+09:00",
       "updated_at": "2026-11-06T12:22:24+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-simplified-data-error-report",
+      "title": "연말정산 간소화 자료 누락·오류 신고서",
+      "category": "public",
+      "subcategory": "tax",
+      "tags": [
+        "연말정산",
+        "간소화자료",
+        "누락",
+        "오류",
+        "수정요청"
+      ],
+      "summary": "연말정산 간소화 서비스에서 조회되지 않거나 금액이 다른 항목을 정리해 회사와 발급기관에 알리는 간소화 자료 누락·오류 신고서 양식입니다.",
+      "usage": "간소화 자료에 빠진 항목이나 잘못된 금액을 발견했을 때 쓰는 서식입니다. 항목, 간소화 자료상 금액, 실제 금액, 증빙 종류를 한 줄씩 적고 증빙을 붙입니다. 처리 방법과 기한은 회사 안내와 국세청 안내에 따라 다르므로 담당 부서에 확인하십시오.",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 58235,
+        "docx": 38741,
+        "hwpx": 9992
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "제출자의 성명과 소속, 제출일을 적습니다.",
+        "누락되거나 다른 항목을 한 줄씩 적습니다.",
+        "간소화 자료 금액과 실제 금액을 적습니다.",
+        "증빙을 붙여 담당 부서에 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "자료가 늦게 올라오는 항목도 있나요?",
+          "a": "발급기관 제출이 늦으면 조회가 늦어질 수 있습니다. 기한 안에 증빙으로 내는 방법을 담당 부서에 확인하십시오."
+        },
+        {
+          "q": "금액 차이는 어디에 적나요?",
+          "a": "표에 간소화 자료 금액과 실제 금액을 나란히 적고, 사유는 특이사항에 짧게 적습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "소속·부서",
+            "귀속 연도",
+            "제출일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 누락·오류 항목",
+          "items": [
+            "항목",
+            "간소화 금액(원)",
+            "실제 금액(원)",
+            "증빙 종류"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 첨부 서류와 특이사항",
+          "items": [],
+          "note": "발급기관 정정 요청 여부 등 회사에 알릴 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-simplified-data-consent",
+        "year-end-document-supplement-request",
+        "year-end-correction-request",
+        "year-end-tax-checklist"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-24T12:07:43+09:00",
+      "updated_at": "2026-12-24T12:07:43+09:00",
       "downloads": 0
     },
     {

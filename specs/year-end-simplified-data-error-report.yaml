@@ -1,0 +1,110 @@
+id: year-end-simplified-data-error-report
+title: 연말정산 간소화 자료 누락·오류 신고서
+category: public
+subcategory: tax
+tags:
+- 연말정산
+- 간소화자료
+- 누락
+- 오류
+- 수정요청
+summary: 연말정산 간소화 서비스에서 조회되지 않거나 금액이 다른 항목을 정리해 회사와 발급기관에 알리는 간소화 자료 누락·오류 신고서 양식입니다.
+usage: 간소화 자료에 빠진 항목이나 잘못된 금액을 발견했을 때 쓰는 서식입니다. 항목, 간소화 자료상 금액, 실제 금액, 증빙 종류를 한 줄씩 적고 증빙을 붙입니다. 처리 방법과 기한은 회사 안내와 국세청 안내에 따라 다르므로 담당 부서에 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+- 제출자의 성명과 소속, 제출일을 적습니다.
+- 누락되거나 다른 항목을 한 줄씩 적습니다.
+- 간소화 자료 금액과 실제 금액을 적습니다.
+- 증빙을 붙여 담당 부서에 냅니다.
+faq:
+- q: 자료가 늦게 올라오는 항목도 있나요?
+  a: 발급기관 제출이 늦으면 조회가 늦어질 수 있습니다. 기한 안에 증빙으로 내는 방법을 담당 부서에 확인하십시오.
+- q: 금액 차이는 어디에 적나요?
+  a: 표에 간소화 자료 금액과 실제 금액을 나란히 적고, 사유는 특이사항에 짧게 적습니다.
+related:
+- year-end-simplified-data-consent
+- year-end-document-supplement-request
+- year-end-correction-request
+- year-end-tax-checklist
+blocks:
+- type: doc_title
+  text: 연말정산 간소화 자료 누락·오류 신고서
+  spaced: false
+- type: subtitle
+  text: 1. 제출자
+- type: grid
+  widths:
+  - 16
+  - 34
+  - 16
+  - 34
+  label_cols:
+  - 0
+  - 2
+  row_height_mm: 9
+  rows:
+  - - 성명
+    - ''
+    - 소속·부서
+    - ''
+  - - 귀속 연도
+    - ''
+    - 제출일
+    - ''
+  sample_rows:
+  - - ''
+    - 홍길동
+    - ''
+    - 경영지원팀
+  - - ''
+    - 2026년
+    - ''
+    - '2026-12-24'
+- type: subtitle
+  text: 2. 누락·오류 항목
+- type: table
+  widths:
+  - 8
+  - 22
+  - 24
+  - 24
+  - 22
+  header:
+  - 'No'
+  - 항목
+  - 간소화 금액(원)
+  - 실제 금액(원)
+  - 증빙 종류
+  empty_rows: 5
+  row_height_mm: 9
+  body_align: center
+  sample_rows:
+  - - '1'
+    - 의료비
+    - '0'
+    - 350,000
+    - 진료비 영수증
+  - - '2'
+    - 교육비
+    - 1,200,000
+    - 1,500,000
+    - 납입증명서
+- type: subtitle
+  text: 3. 첨부 서류와 특이사항
+- type: textbox
+  hint: 발급기관 정정 요청 여부 등 회사에 알릴 내용을 적으십시오.
+  height_mm: 22
+  sample_text: 의료비는 간소화 자료에 없어 영수증을 첨부합니다. 교육비는 금액이 달라 확인을 요청합니다.
+- type: para
+  text: 위 내용은 사실과 다름이 없음을 확인하여 제출합니다.
+  align: center
+- type: date_line
+  sample_text: 2026 년   12 월   24 일
+- type: sign_line
+  label: 제출자
+  sample_names:
+  - 홍길동
+- type: notice
+  text: 공제 가능 여부와 한도는 회사 담당 부서와 국세청 안내를 확인하십시오.

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://freeforms.kr/</loc><lastmod>2026-12-22</lastmod><priority>1.0</priority></url>
+  <url><loc>https://freeforms.kr/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority></url>
   <url><loc>https://freeforms.kr/category/corp/hr/</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/corp/admin/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/corp/finance/</loc><lastmod>2026-12-16</lastmod><priority>0.6</priority></url>
@@ -12,7 +12,7 @@
   <url><loc>https://freeforms.kr/category/public/civil/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/consent/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/family/</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
-  <url><loc>https://freeforms.kr/category/public/tax/</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
+  <url><loc>https://freeforms.kr/category/public/tax/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/insurance/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/procure/</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
   <url><loc>https://freeforms.kr/category/public/vehicle/</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
@@ -674,8 +674,10 @@
   <url><loc>https://freeforms.kr/form/written-statement/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-additional-tax-installment-request/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-birth-adoption-credit-confirmation/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeforms.kr/form/year-end-card-deduction-owner-confirmation/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-card-usage-supplement-submission/</loc><lastmod>2026-11-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-child-tax-credit-confirmation/</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeforms.kr/form/year-end-childcare-expense-submission/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-correction-request/</loc><lastmod>2026-11-12</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-couple-dependent-allocation/</loc><lastmod>2026-11-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-culture-sports-expense-submission/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -687,6 +689,7 @@
   <url><loc>https://freeforms.kr/form/year-end-dependent-info-consent/</loc><lastmod>2026-11-21</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-dependent-separate-residence-reason/</loc><lastmod>2026-11-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-dependent-student-enrollment-confirmation/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeforms.kr/form/year-end-disabled-dependent-confirmation/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-document-proxy-submission-poa/</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-document-receipt-ledger/</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-document-supplement-request/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
@@ -716,9 +719,11 @@
   <url><loc>https://freeforms.kr/form/year-end-rent-payment-landlord-confirmation/</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-rent-tax-credit-submission/</loc><lastmod>2026-11-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-school-uniform-purchase-submission/</loc><lastmod>2026-11-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeforms.kr/form/year-end-senior-dependent-confirmation/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-separate-family-support-remittance-confirmation/</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-sibling-dependent-confirmation/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-simplified-data-consent/</loc><lastmod>2026-11-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeforms.kr/form/year-end-simplified-data-error-report/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-single-parent-deduction-confirmation/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-sme-youth-tax-reduction-request/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-spouse-income-confirmation/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
@@ -728,9 +733,9 @@
   <url><loc>https://freeforms.kr/form/year-end-traditional-market-transit-expense-submission/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-withholding-rate-change-request/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/form/year-end-withholding-receipt-delivery-confirmation/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-  <url><loc>https://freeforms.kr/about/</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
-  <url><loc>https://freeforms.kr/privacy/</loc><lastmod>2026-12-22</lastmod><priority>0.3</priority></url>
-  <url><loc>https://freeforms.kr/request/</loc><lastmod>2026-12-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://freeforms.kr/about/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://freeforms.kr/privacy/</loc><lastmod>2026-12-24</lastmod><priority>0.3</priority></url>
+  <url><loc>https://freeforms.kr/request/</loc><lastmod>2026-12-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://freeforms.kr/tools/</loc><lastmod>2026-09-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeforms.kr/tools/stamp/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeforms.kr/tools/salary/</loc><lastmod>2026-09-14</lastmod><priority>0.8</priority></url>
