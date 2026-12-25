@@ -1,0 +1,74 @@
+id: group-dues-settlement
+title: 모임 회비 정산서
+category: personal
+subcategory: life
+tags: [모임회비, 회비정산, 동호회, 총무, 회계보고]
+summary: 동호회·동창회·계모임의 회비 수입과 지출, 남은 잔액을 항목별로 적어 회원에게 보고하는 모임 회비 정산서 양식입니다.
+usage: >
+  모임의 총무가 일정 기간의 회비 수입과 지출을 정리해 회원에게 알릴 때 쓰는 서식입니다. 이월금과 걷은 회비를 먼저 적고, 지출은 날짜순으로 내용과 금액을 적은 뒤 잔액을 계산합니다. 영수증은 따로 모아 두고 회원이 요청하면 보여 줄 수 있게 하십시오. 계산은 통장 거래내역과 맞는지 한 번 더 확인합니다.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 모임 이름과 정산 기간, 총무를 적습니다.
+  - 이월금과 걷은 회비를 수입란에 적습니다.
+  - 지출을 날짜순으로 내용과 금액을 적습니다.
+  - 잔액을 계산해 적고 회원에게 알립니다.
+faq:
+  - q: 잔액은 어떻게 계산하나요?
+    a: 수입 합계에서 지출 합계를 뺀 금액이 잔액입니다. 통장 잔액과 같은지 확인하십시오.
+  - q: 영수증이 없는 지출은 어떻게 적나요?
+    a: 지출 내용과 날짜를 구체적으로 적고 비고에 영수증 없음이라고 남깁니다. 가능하면 사후에 회원 확인을 받으십시오.
+related: [petty-cash-ledger, household-budget-yearly, receipt, meeting-minutes]
+blocks:
+  - type: doc_title
+    text: 모임 회비 정산서
+  - type: subtitle
+    text: 1. 정산 개요
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["모임 이름", "", "총무", ""]
+      - ["정산 기간", "", "작성일", ""]
+    sample_rows:
+      - ["", "새길 등산모임", "", "박민준"]
+      - ["", "2026-01 ~ 2026-12", "", "2026-12-20"]
+  - type: subtitle
+    text: 2. 수입
+  - type: table
+    widths: [20, 40, 20, 20]
+    header: [일자, 내용, 금액(원), 비고]
+    empty_rows: 4
+    row_height_mm: 8
+    sample_rows:
+      - ["2026-01-01", "전년도 이월금", "320,000", ""]
+      - ["2026-01-10", "연회비 (20명)", "400,000", "1인 2만원"]
+  - type: subtitle
+    text: 3. 지출
+  - type: table
+    widths: [20, 40, 20, 20]
+    header: [일자, 내용, 금액(원), 비고]
+    empty_rows: 6
+    row_height_mm: 8
+    sample_rows:
+      - ["2026-04-12", "봄 산행 점심", "180,000", "영수증"]
+      - ["2026-10-25", "가을 산행 버스 대절", "250,000", "영수증"]
+  - type: subtitle
+    text: 4. 정산 결과
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["수입 합계", "", "지출 합계", ""]
+      - ["잔액", "", "이월 처리", ""]
+    sample_rows:
+      - ["", "720,000원", "", "430,000원"]
+      - ["", "290,000원", "", "다음 해 이월"]
+  - type: sign_line
+    label: 총무
+    sample_names: [박민준]
+  - type: notice
+    text: 영수증은 모아 두고 회원이 요청하면 확인할 수 있게 하십시오.

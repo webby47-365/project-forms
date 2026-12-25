@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:07:45+09:00",
-  "count": 679,
+  "generated_at": "2026-12-25T12:00:23+09:00",
+  "count": 684,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -28134,6 +28134,108 @@
       "downloads": 0
     },
     {
+      "id": "group-dues-settlement",
+      "title": "모임 회비 정산서",
+      "category": "personal",
+      "subcategory": "life",
+      "tags": [
+        "모임회비",
+        "회비정산",
+        "동호회",
+        "총무",
+        "회계보고"
+      ],
+      "summary": "동호회·동창회·계모임의 회비 수입과 지출, 남은 잔액을 항목별로 적어 회원에게 보고하는 모임 회비 정산서 양식입니다.",
+      "usage": "모임의 총무가 일정 기간의 회비 수입과 지출을 정리해 회원에게 알릴 때 쓰는 서식입니다. 이월금과 걷은 회비를 먼저 적고, 지출은 날짜순으로 내용과 금액을 적은 뒤 잔액을 계산합니다. 영수증은 따로 모아 두고 회원이 요청하면 보여 줄 수 있게 하십시오. 계산은 통장 거래내역과 맞는지 한 번 더 확인합니다.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 59032,
+        "docx": 38752,
+        "hwpx": 10222
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "모임 이름과 정산 기간, 총무를 적습니다.",
+        "이월금과 걷은 회비를 수입란에 적습니다.",
+        "지출을 날짜순으로 내용과 금액을 적습니다.",
+        "잔액을 계산해 적고 회원에게 알립니다."
+      ],
+      "faq": [
+        {
+          "q": "잔액은 어떻게 계산하나요?",
+          "a": "수입 합계에서 지출 합계를 뺀 금액이 잔액입니다. 통장 잔액과 같은지 확인하십시오."
+        },
+        {
+          "q": "영수증이 없는 지출은 어떻게 적나요?",
+          "a": "지출 내용과 날짜를 구체적으로 적고 비고에 영수증 없음이라고 남깁니다. 가능하면 사후에 회원 확인을 받으십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 정산 개요",
+          "items": [
+            "모임 이름",
+            "총무",
+            "정산 기간",
+            "작성일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 수입",
+          "items": [
+            "일자",
+            "내용",
+            "금액(원)"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 정산 결과",
+          "items": [
+            "수입 합계",
+            "지출 합계",
+            "잔액",
+            "이월 처리"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "petty-cash-ledger",
+        "household-budget-yearly",
+        "receipt",
+        "meeting-minutes"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-25T12:00:04+09:00",
+      "updated_at": "2026-12-25T12:00:04+09:00",
+      "downloads": 0
+    },
+    {
       "id": "guardian-consent",
       "title": "보호자 동의서",
       "category": "public",
@@ -31313,6 +31415,108 @@
       "warnings": [],
       "created_at": "2026-09-19T08:24:41+09:00",
       "updated_at": "2026-09-19T08:24:41+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "incorporation-cost-settlement",
+      "title": "법인 설립 준비 비용 정산서",
+      "category": "corp",
+      "subcategory": "startup",
+      "tags": [
+        "법인설립",
+        "설립비용",
+        "발기인",
+        "비용정산",
+        "창업비용"
+      ],
+      "summary": "법인 설립 전에 발기인이나 창업자가 먼저 낸 등기·인지·임차·집기 비용을 항목별로 적고 법인이 돌려줄 금액을 정리하는 정산서 양식입니다.",
+      "usage": "법인을 세우기 전에 창업자들이 각자 낸 비용을 설립 뒤 법인이 정산할 때 쓰는 서식입니다. 비용을 낸 사람, 항목, 금액, 증빙 종류를 한 줄씩 적고 합계와 상환 방법을 정합니다. 설립 전 비용의 처리 범위와 세무상 취급은 달라질 수 있으므로 증빙을 모아 두고 세무 전문가나 관련 기관에 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 60693,
+        "docx": 38999,
+        "hwpx": 10319
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "법인 이름과 정산 기준일을 적습니다.",
+        "비용을 낸 사람별로 항목과 금액, 증빙을 적습니다.",
+        "합계와 상환 방법, 상환 예정일을 적습니다.",
+        "대표와 비용 부담자가 확인하고 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "영수증이 없는 비용도 정산되나요?",
+          "a": "증빙이 없으면 비용 인정이 어려울 수 있습니다. 세무 전문가나 관련 기관에 처리 방법을 확인하십시오."
+        },
+        {
+          "q": "상환은 언제 하나요?",
+          "a": "법인 계좌가 생긴 뒤 합의한 날짜에 상환하는 경우가 많습니다. 방법과 날짜를 서식에 적어 두십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 정산 개요",
+          "items": [
+            "법인명",
+            "대표자",
+            "설립 등기일",
+            "정산 기준일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 비용 내역",
+          "items": [
+            "부담자",
+            "항목",
+            "금액(원)",
+            "증빙"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 상환",
+          "items": [
+            "비용 합계",
+            "상환 방법",
+            "상환 예정일"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "founders-agreement",
+        "articles-of-incorporation",
+        "shareholder-register",
+        "expense-report"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-25T12:00:08+09:00",
+      "updated_at": "2026-12-25T12:00:23+09:00",
       "downloads": 0
     },
     {
@@ -47061,6 +47265,109 @@
       "seal": true
     },
     {
+      "id": "receivable-payment-request",
+      "title": "대금 지급 요청서",
+      "category": "legal",
+      "subcategory": "notice",
+      "tags": [
+        "대금독촉",
+        "미수금",
+        "지급요청서",
+        "납부기한",
+        "독촉장"
+      ],
+      "summary": "지급일이 지난 거래대금을 상대방에게 정중히 청구하며 금액·계좌·지급 기한을 적어 보내는 대금 지급 요청서 양식입니다.",
+      "usage": "거래대금이 약속한 날까지 들어오지 않았을 때 상대방에게 지급을 요청하는 서식입니다. 거래 내역과 미지급 금액, 지급 기한, 입금 계좌를 분명히 적습니다. 보낸 날짜와 방법을 남겨 두면 이후 절차에서 근거가 됩니다. 이 서식은 요청 문서의 틀일 뿐 법적 판단을 하지 않으므로 소송이나 내용증명이 필요한지는 전문가나 관련 기관에 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 48338,
+        "docx": 38579,
+        "hwpx": 9656
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "받는 사람과 보내는 사람의 상호·연락처를 적습니다.",
+        "거래 내역과 약정 지급일, 미지급 금액을 적습니다.",
+        "새 지급 기한과 입금 계좌를 적습니다.",
+        "날짜를 적고 서명해 이메일이나 우편으로 보냅니다."
+      ],
+      "faq": [
+        {
+          "q": "이 요청서가 내용증명과 같은가요?",
+          "a": "아닙니다. 일반 요청 문서입니다. 발송 사실을 증명하려면 우체국 내용증명 같은 별도 방법을 확인하십시오."
+        },
+        {
+          "q": "일부만 받았다면 어떻게 적나요?",
+          "a": "총 대금과 받은 금액, 남은 금액을 나눠 적고 남은 금액만 요청합니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 당사자",
+          "items": [
+            "수신 상호",
+            "담당자",
+            "발신 상호",
+            "발신 연락처",
+            "발송일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 거래 및 미지급 내역",
+          "items": [
+            "거래 내용",
+            "총 거래대금",
+            "약정 지급일",
+            "기수령 금액",
+            "미지급 금액"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 요청 내용",
+          "items": [
+            "지급 기한",
+            "입금 계좌"
+          ],
+          "note": "지급을 요청하는 취지와 연락 방법을 정중하게 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "contract-performance-demand-notice",
+        "balance-confirmation",
+        "payment-order-application",
+        "certified-notice-terminate"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-25T12:00:06+09:00",
+      "updated_at": "2026-12-25T12:00:06+09:00",
+      "downloads": 0
+    },
+    {
       "id": "recommendation-letter",
       "title": "추천서",
       "category": "personal",
@@ -51092,6 +51399,112 @@
       "warnings": [],
       "created_at": "2026-10-31T11:14:07+09:00",
       "updated_at": "2026-10-31T11:14:07+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "sample-shipment-confirmation",
+      "title": "견본 발송·수령 확인서",
+      "category": "corp",
+      "subcategory": "sales",
+      "tags": [
+        "견본",
+        "샘플",
+        "발송확인서",
+        "수령확인서",
+        "시제품"
+      ],
+      "summary": "거래 제안이나 품질 검토를 위해 보낸 견본의 품목·수량·반환 조건과 수령 사실을 서로 확인하는 견본 발송·수령 확인서 양식입니다.",
+      "usage": "신규 거래처에 견본(샘플)을 보내거나 받을 때 품목과 수량, 비용 부담, 반환 여부를 문서로 남기는 서식입니다. 발송자가 앞부분을 적어 보내고 수령자가 상태를 확인해 회신합니다. 견본이 유상인지 무상인지, 반환이 필요한지를 분명히 적어 두면 나중에 대금 청구나 반환 다툼을 줄일 수 있습니다. 시험 결과의 사용 범위나 비밀 유지는 별도 합의를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 60250,
+        "docx": 38816,
+        "hwpx": 10082
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "발송자와 수령자의 상호·담당자를 적습니다.",
+        "견본의 품목, 규격, 수량을 한 줄씩 적습니다.",
+        "무상·유상 여부와 반환 조건을 체크합니다.",
+        "수령자가 상태를 확인하고 서명해 회신합니다."
+      ],
+      "faq": [
+        {
+          "q": "견본 비용은 누가 내나요?",
+          "a": "당사자끼리 정하는 사항입니다. 무상 제공인지, 유상이면 금액과 정산 시점을 적어 두십시오."
+        },
+        {
+          "q": "견본을 돌려받아야 하면 어떻게 적나요?",
+          "a": "반환 필요에 체크하고 반환 기한과 운송비 부담을 적습니다. 파손된 경우의 처리도 함께 정해 두면 좋습니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 당사자",
+          "items": [
+            "발송자 상호",
+            "담당자",
+            "수령자 상호",
+            "발송일",
+            "수령일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 견본 내역",
+          "items": [
+            "품목명",
+            "규격·모델",
+            "수량"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 제공 조건",
+          "items": [
+            "비용",
+            "반환",
+            "사용 목적"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 수령 확인",
+          "items": [],
+          "note": "수령 시 포장·수량·상태를 확인하고 이상이 있으면 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "quotation-request",
+        "quotation",
+        "transaction-statement"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-25T12:00:03+09:00",
+      "updated_at": "2026-12-25T12:00:14+09:00",
       "downloads": 0
     },
     {
@@ -67677,6 +68090,112 @@
       "warnings": [],
       "created_at": "2026-11-11T11:40:53+09:00",
       "updated_at": "2026-11-11T11:40:53+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-evidence-loss-statement",
+      "title": "연말정산 증빙서류 분실 사유서",
+      "category": "public",
+      "subcategory": "tax",
+      "tags": [
+        "연말정산",
+        "증빙서류",
+        "분실",
+        "사유서",
+        "재발급"
+      ],
+      "summary": "연말정산에 내야 할 영수증·증명서를 잃어버렸을 때 분실 경위와 대체 자료를 적어 회사 담당 부서에 내는 사유서 양식입니다.",
+      "usage": "연말정산 증빙서류를 분실해 원본을 낼 수 없을 때 회사 담당 부서에 내는 서식입니다. 분실한 서류의 종류와 금액, 분실 경위를 적고 재발급 신청이나 대체 자료 제출 계획을 함께 밝힙니다. 간소화 자료로 대체되는 항목인지, 별도 증빙이 필요한지는 회사와 국세청 안내에 따라 다르므로 담당 부서에 먼저 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 62787,
+        "docx": 38874,
+        "hwpx": 10086
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "제출자 성명과 소속, 제출일을 적습니다.",
+        "분실한 서류의 종류와 발급처, 금액을 한 줄씩 적습니다.",
+        "분실 경위를 간단히 적습니다.",
+        "재발급 신청 여부와 대체 자료를 체크하고 서명해 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "분실 사유서만 내면 공제를 받을 수 있나요?",
+          "a": "사유서만으로 공제가 인정된다고 단정할 수 없습니다. 발급처에서 재발급받거나 대체 자료를 내야 하는지 담당 부서에 확인하십시오."
+        },
+        {
+          "q": "간소화 자료에 있는 항목도 적어야 하나요?",
+          "a": "간소화 자료로 확인되는 항목은 따로 증빙이 필요 없는 경우가 많습니다. 제출 대상인지 회사 안내를 먼저 보십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 제출자",
+          "items": [
+            "성명",
+            "소속·부서",
+            "귀속 연도",
+            "제출일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 분실한 서류",
+          "items": [
+            "서류 종류",
+            "발급처",
+            "금액(원)",
+            "발급 연월"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 분실 경위",
+          "items": [],
+          "note": "언제, 어디서 잃어버렸는지와 분실을 안 시점을 적으십시오."
+        },
+        {
+          "title": "4. 처리 계획",
+          "items": [
+            "재발급 신청",
+            "대체 자료"
+          ],
+          "note": ""
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-document-supplement-request",
+        "year-end-donation-receipt-reissue-request",
+        "year-end-tax-checklist",
+        "year-end-document-receipt-ledger"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-25T11:59:59+09:00",
+      "updated_at": "2026-12-25T12:00:12+09:00",
       "downloads": 0
     },
     {

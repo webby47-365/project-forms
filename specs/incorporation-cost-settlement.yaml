@@ -1,0 +1,68 @@
+id: incorporation-cost-settlement
+title: 법인 설립 준비 비용 정산서
+category: corp
+subcategory: startup
+tags: [법인설립, 설립비용, 발기인, 비용정산, 창업비용]
+summary: 법인 설립 전에 발기인이나 창업자가 먼저 낸 등기·인지·임차·집기 비용을 항목별로 적고 법인이 돌려줄 금액을 정리하는 정산서 양식입니다.
+usage: >
+  법인을 세우기 전에 창업자들이 각자 낸 비용을 설립 뒤 법인이 정산할 때 쓰는 서식입니다. 비용을 낸 사람, 항목, 금액, 증빙 종류를 한 줄씩 적고 합계와 상환 방법을 정합니다. 설립 전 비용의 처리 범위와 세무상 취급은 달라질 수 있으므로 증빙을 모아 두고 세무 전문가나 관련 기관에 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 법인 이름과 정산 기준일을 적습니다.
+  - 비용을 낸 사람별로 항목과 금액, 증빙을 적습니다.
+  - 합계와 상환 방법, 상환 예정일을 적습니다.
+  - 대표와 비용 부담자가 확인하고 서명합니다.
+faq:
+  - q: 영수증이 없는 비용도 정산되나요?
+    a: 증빙이 없으면 비용 인정이 어려울 수 있습니다. 세무 전문가나 관련 기관에 처리 방법을 확인하십시오.
+  - q: 상환은 언제 하나요?
+    a: 법인 계좌가 생긴 뒤 합의한 날짜에 상환하는 경우가 많습니다. 방법과 날짜를 서식에 적어 두십시오.
+related: [founders-agreement, articles-of-incorporation, shareholder-register, expense-report]
+blocks:
+  - type: doc_title
+    text: 법인 설립 준비 비용 정산서
+    spaced: false
+  - type: subtitle
+    text: 1. 정산 개요
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["법인명", "", "대표자", ""]
+      - ["설립 등기일", "", "정산 기준일", ""]
+    sample_rows:
+      - ["", "(주)새길데이터", "", "김서연"]
+      - ["", "2026-11-20", "", "2026-12-20"]
+  - type: subtitle
+    text: 2. 비용 내역
+  - type: table
+    widths: [8, 16, 30, 18, 18, 10]
+    header: ["No", 부담자, 항목, 금액(원), 증빙, 비고]
+    empty_rows: 7
+    row_height_mm: 8
+    sample_rows:
+      - ["1", "홍길동", "등기 수수료", "420,000", "영수증", ""]
+      - ["2", "김서연", "사무실 보증금", "2,000,000", "계약서", ""]
+      - ["3", "홍길동", "사무용 집기 구입", "650,000", "카드전표", ""]
+  - type: subtitle
+    text: 3. 상환
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["비용 합계", "", "상환 방법", ""]
+      - ["상환 예정일", "", "비고", ""]
+    sample_rows:
+      - ["", "3,070,000원", "", "법인 계좌이체"]
+      - ["", "2027-01-15", "", ""]
+  - type: date_line
+    sample_text: 2026 년    12 월    20 일
+  - type: sign_line
+    labels: ["대표자", "비용 부담자"]
+    sample_names: [김서연, 홍길동]
+  - type: notice
+    text: 설립 전 비용의 세무상 처리는 세무 전문가나 관련 기관에 확인하십시오.
