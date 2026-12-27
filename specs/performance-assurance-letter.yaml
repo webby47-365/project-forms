@@ -1,0 +1,71 @@
+id: performance-assurance-letter
+title: 계약 이행 확약서
+category: legal
+subcategory: contract
+tags: [이행확약서, 계약이행, 확약서, 납기확약, 이행약속]
+summary: 계약상 의무를 정해진 기한까지 이행하겠다고 상대방에게 약속하는 계약 이행 확약서 양식입니다.
+usage: >
+  납품이나 공사, 용역이 늦어지거나 조건이 바뀐 상황에서 계약 의무를 언제까지 어떻게 이행할지 서면으로 약속할 때 씁니다.
+  대상 계약과 이행할 내용, 이행 기한, 이행하지 못할 때의 조치를 적고 확약하는 사람이 서명합니다.
+  이 서식은 약속의 내용을 정리하는 틀이며 법적 효과나 손해배상의 범위는 계약 내용에 따라 달라집니다.
+  중요한 계약이라면 서명 전에 전문가의 검토를 받으십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 계약명과 계약일, 상대방을 적습니다.
+  - 이행할 내용과 이행 기한을 구체적으로 적습니다.
+  - 이행하지 못할 때 어떻게 조치할지 적습니다.
+  - 날짜를 적고 서명해 상대방에게 줍니다.
+faq:
+  - q: 기한은 날짜로 적어야 하나요?
+    a: 네. 가능하면 "2026-12-31까지"처럼 날짜로 적어야 나중에 다툼이 적습니다.
+  - q: 확약서를 쓰면 원래 계약이 바뀌나요?
+    a: 이 서식은 기존 계약을 이행하겠다는 약속입니다. 계약 조건을 바꾸려면 별도의 변경 합의가 필요합니다.
+  - q: 이행 못 할 때의 조치는 꼭 적어야 하나요?
+    a: 필수는 아니지만 적어 두면 약속의 무게가 분명해집니다. 계약서에 정한 내용과 어긋나지 않게 쓰십시오.
+related: [contract-amendment-agreement, payment-pledge, written-pledge]
+blocks:
+  - type: doc_title
+    text: 계약 이행 확약서
+    spaced: true
+  - type: subtitle
+    text: 1. 대상 계약
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [0, 1, 0, 3]
+    rows:
+      - ["계약명", "", "", ""]
+      - ["계약일", "", "상대방", ""]
+      - ["확약인", "", "연락처", ""]
+    sample_rows:
+      - ["", "사무용 가구 납품 계약", "", ""]
+      - ["", "2026-10-05", "", "(주)한빛물산"]
+      - ["", "(주)새길데이터", "", "010-1234-5678"]
+  - type: subtitle
+    text: 2. 이행 내용과 기한
+  - type: table
+    widths: [8, 42, 28, 22]
+    header: ["No", "이행할 내용", "이행 기한", "비고"]
+    empty_rows: 4
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "책상 20대 납품", "2026-12-31", "설치 포함"]
+      - ["2", "의자 20개 납품", "2027-01-10", ""]
+  - type: subtitle
+    text: 3. 확약 내용
+  - type: textbox
+    hint: "위 내용을 이행하겠다는 약속과, 이행하지 못할 때의 조치를 적으십시오."
+    height_mm: 32
+    sample_text: "위 내용을 기한까지 이행하겠습니다. 기한 안에 이행하지 못하면 사전에 서면으로 알리고 상대방과 협의해 조치하겠습니다."
+  - type: date_line
+    sample_text: 2026 년   12 월   27 일
+  - type: sign_line
+    labels: ["확약인", "상대방 확인"]
+    sample_names: [김서연, 박민준]
+  - type: notice
+    text: 법적 효과는 계약 내용에 따라 달라지므로 중요한 계약은 전문가의 검토를 받으십시오.

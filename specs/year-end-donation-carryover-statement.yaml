@@ -1,0 +1,78 @@
+id: year-end-donation-carryover-statement
+title: 연말정산 기부금 이월공제 내역서
+category: public
+subcategory: consent
+tags: [기부금이월, 이월공제, 연말정산, 기부금내역, 기부금공제]
+summary: 연말정산을 앞두고 지난 연도에서 넘어온 기부금과 올해 기부금을 연도별로 정리해 회사나 세무 담당자에게 내는 기부금 이월공제 내역서 양식입니다.
+usage: >
+  연말정산 때 기부금 공제를 받으려는 근로자가 지난 연도에 공제받지 못하고 남은 기부금과 올해 낸 기부금을 한 장에 정리하는 서식입니다.
+  기부 연도별로 기부처, 기부 금액, 이미 공제받은 금액, 남은 금액을 적고 영수증 보관 여부를 표시합니다.
+  공제 대상 여부와 이월 가능 기간, 한도는 세법 기준에 따라 달라지므로 이 서식은 내역을 정리하는 용도로만 쓰십시오.
+  제출 방식과 필요한 증빙은 회사 안내와 국세청 자료를 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 성명과 소속, 작성일을 적습니다.
+  - 지난 연도에서 넘어온 기부금을 연도별로 적습니다.
+  - 올해 낸 기부금을 기부처별로 적습니다.
+  - 영수증을 챙겨 회사 담당자에게 냅니다.
+faq:
+  - q: 지난해 공제받은 금액도 적어야 하나요?
+    a: 네. 연도별로 이미 공제받은 금액을 함께 적어야 남은 금액을 맞출 수 있습니다. 지난 정산 자료를 보며 적으십시오.
+  - q: 기부금 영수증이 없으면 어떻게 하나요?
+    a: 기부처에 발급을 요청하거나 국세청 연말정산 자료에서 조회됩니다. 조회되지 않는 항목은 영수증을 따로 받아 두십시오.
+  - q: 이월되는 기간과 한도는 이 서식에 나오나요?
+    a: 나오지 않습니다. 기준은 세법에 따라 달라지므로 국세청 안내나 회사 담당자에게 확인하십시오.
+related: [year-end-donation-submission, donation-receipt-request, year-end-donation-receipt-reissue-request, gov-donation-receipt]
+blocks:
+  - type: doc_title
+    text: 기부금 이월공제 내역서
+    spaced: false
+  - type: subtitle
+    text: 1. 작성자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["성명", "", "소속·부서", ""]
+      - ["연락처", "", "작성일", ""]
+    sample_rows:
+      - ["", "홍길동", "", "경영지원팀"]
+      - ["", "010-1234-5678", "", "2026-12-27"]
+  - type: subtitle
+    text: 2. 지난 연도에서 넘어온 기부금
+  - type: table
+    widths: [12, 28, 20, 20, 20]
+    header: ["기부 연도", "기부처", "기부 금액", "이미 공제받은 금액", "남은 금액"]
+    empty_rows: 4
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["2024", "한빛복지재단", "500,000", "300,000", "200,000"]
+      - ["2025", "새길나눔회", "300,000", "200,000", "100,000"]
+  - type: subtitle
+    text: 3. 올해 낸 기부금
+  - type: table
+    widths: [26, 28, 18, 14, 14]
+    header: ["기부처", "기부 종류", "기부 금액", "기부일", "영수증"]
+    empty_rows: 4
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["한빛복지재단", "정기 후원", "240,000", "연중", "있음"]
+      - ["새길나눔회", "일시 후원", "100,000", "2026-11-20", "있음"]
+  - type: subtitle
+    text: 4. 확인 사항
+  - type: textbox
+    hint: "영수증이 없거나 금액이 다른 항목, 담당자에게 알릴 내용을 적으십시오."
+    height_mm: 24
+    sample_text: "새길나눔회 영수증은 이메일로 받았으며 출력본을 함께 냅니다. 한빛복지재단 금액은 연간 합계입니다."
+  - type: date_line
+    sample_text: 2026 년   12 월   27 일
+  - type: sign_line
+    labels: ["작성자"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 공제 대상과 한도, 이월 기간은 세법 기준에 따르므로 국세청 안내와 회사 담당자 확인이 필요합니다.

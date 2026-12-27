@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T12:00:23+09:00",
-  "count": 684,
+  "generated_at": "2026-12-27T11:25:32+09:00",
+  "count": 689,
   "forms": [
     {
       "id": "abandoned-vehicle-report",
@@ -7599,6 +7599,108 @@
       "downloads": 0
     },
     {
+      "id": "business-premises-lease-fact-confirmation",
+      "title": "영업장 임대차 사실 확인서",
+      "category": "public",
+      "subcategory": "permit",
+      "tags": [
+        "영업장임대차",
+        "임대차사실확인",
+        "영업신고",
+        "임대인확인",
+        "사업장확인"
+      ],
+      "summary": "영업신고나 허가를 위해 영업장을 빌려 쓰고 있다는 사실을 임대인과 임차인이 함께 확인하는 영업장 임대차 사실 확인서 양식입니다.",
+      "usage": "영업신고나 허가 신청 때 영업장의 임대차 사실을 확인해 달라는 요구가 있을 때 임대인과 임차인이 함께 작성하는 서식입니다. 영업장 소재지와 임대차 기간, 보증금과 월세, 사용 용도를 적고 두 사람이 서명합니다. 이 서식은 사실 확인용이며 임대차계약서를 대신하지 않습니다. 제출처가 요구하는 별도 서류가 있는지는 관할 기관 안내를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 45883,
+        "docx": 38475,
+        "hwpx": 9450
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "임대인과 임차인의 이름과 연락처를 적습니다.",
+        "영업장 소재지와 사용 용도를 적습니다.",
+        "임대차 기간과 보증금, 월세를 적습니다.",
+        "날짜를 적고 두 사람이 서명합니다."
+      ],
+      "faq": [
+        {
+          "q": "임대차계약서가 있는데도 필요한가요?",
+          "a": "제출처가 계약서만 요구하면 필요 없습니다. 별도 확인서를 요구하는 경우에만 작성하십시오."
+        },
+        {
+          "q": "임대인이 서명을 거부하면 어떻게 하나요?",
+          "a": "이 서식은 두 사람의 확인이 있어야 의미가 있습니다. 제출처에 대체할 서류가 있는지 문의하십시오."
+        },
+        {
+          "q": "보증금과 월세는 꼭 적어야 하나요?",
+          "a": "제출처가 요구하지 않으면 생략해도 됩니다. 요구 여부는 관할 기관 안내를 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 당사자",
+          "items": [
+            "임대인 성명",
+            "연락처",
+            "임차인 성명"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 영업장과 임대차 내용",
+          "items": [
+            "소재지",
+            "사용 용도",
+            "임대차 기간",
+            "보증금",
+            "월세"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 확인 내용",
+          "items": [],
+          "note": "위 영업장을 임대차하고 있다는 사실과 제출 목적을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "commercial-lease-contract",
+        "business-relocation-confirmation",
+        "business-premises-area-change-confirmation",
+        "permit-application-poa"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-27T11:25:32+09:00",
+      "updated_at": "2026-12-27T11:25:32+09:00",
+      "downloads": 0
+    },
+    {
       "id": "business-premises-restoration-confirmation",
       "title": "영업장 원상복구 확인서",
       "category": "public",
@@ -13491,6 +13593,108 @@
         "repayment-plan"
       ],
       "seal": true
+    },
+    {
+      "id": "claim-change-application",
+      "title": "청구취지 및 청구원인 변경 신청서",
+      "category": "legal",
+      "subcategory": "litigation",
+      "tags": [
+        "청구취지변경",
+        "청구원인변경",
+        "소변경",
+        "변경신청서",
+        "소송서면"
+      ],
+      "summary": "소송 중에 청구하는 금액이나 내용, 그 이유가 달라질 때 법원에 내는 청구취지 및 청구원인 변경 신청서 양식입니다.",
+      "usage": "소송 진행 중에 청구 금액을 늘리거나 줄이거나, 청구의 이유를 바꾸고 싶을 때 법원에 내는 서면의 틀입니다. 사건번호와 당사자를 적고, 변경 전 청구취지와 변경 후 청구취지, 변경하는 이유를 나누어 씁니다. 변경이 허용되는지와 인지대 추가 여부는 사건마다 달라 법원이 판단하므로 이 서식은 서면의 형식만 제공합니다. 제출 전 재판부의 안내와 담당 법원 규정을 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 45237,
+        "docx": 38464,
+        "hwpx": 9408
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "법원 이름과 사건번호, 사건명을 적습니다.",
+        "원고와 피고의 이름을 적습니다.",
+        "변경 전과 변경 후 청구취지를 나란히 적습니다.",
+        "변경하는 이유를 적고 날짜와 서명을 합니다."
+      ],
+      "faq": [
+        {
+          "q": "변경 전 내용을 꼭 함께 적어야 하나요?",
+          "a": "무엇이 어떻게 바뀌는지 재판부가 바로 알 수 있도록 변경 전 내용을 함께 적는 것이 일반적입니다."
+        },
+        {
+          "q": "변경하면 비용이 더 드나요?",
+          "a": "청구 금액이 늘면 비용이 달라질 수 있습니다. 담당 법원에 문의해 확인하십시오."
+        },
+        {
+          "q": "이 서면을 내면 변경이 인정되나요?",
+          "a": "인정 여부는 재판부가 판단합니다. 이 서식은 변경 내용을 정리해 내는 틀일 뿐입니다."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 사건의 표시",
+          "items": [
+            "법원",
+            "사건번호",
+            "원고",
+            "피고",
+            "사건명"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 변경 전 청구취지",
+          "items": [],
+          "note": "소장에 적었던 청구취지를 그대로 옮겨 적으십시오."
+        },
+        {
+          "title": "3. 변경 후 청구취지",
+          "items": [],
+          "note": "바뀐 청구취지를 적으십시오."
+        },
+        {
+          "title": "4. 변경하는 이유",
+          "items": [],
+          "note": "청구 내용이 달라진 사정을 사실 위주로 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "small-claims-complaint",
+        "litigation-attorney-poa",
+        "litigation-cost-determination-application"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-27T11:25:23+09:00",
+      "updated_at": "2026-12-27T11:25:23+09:00",
+      "downloads": 0
     },
     {
       "id": "claim-offset-agreement",
@@ -42611,6 +42815,106 @@
       "seal": true
     },
     {
+      "id": "performance-assurance-letter",
+      "title": "계약 이행 확약서",
+      "category": "legal",
+      "subcategory": "contract",
+      "tags": [
+        "이행확약서",
+        "계약이행",
+        "확약서",
+        "납기확약",
+        "이행약속"
+      ],
+      "summary": "계약상 의무를 정해진 기한까지 이행하겠다고 상대방에게 약속하는 계약 이행 확약서 양식입니다.",
+      "usage": "납품이나 공사, 용역이 늦어지거나 조건이 바뀐 상황에서 계약 의무를 언제까지 어떻게 이행할지 서면으로 약속할 때 씁니다. 대상 계약과 이행할 내용, 이행 기한, 이행하지 못할 때의 조치를 적고 확약하는 사람이 서명합니다. 이 서식은 약속의 내용을 정리하는 틀이며 법적 효과나 손해배상의 범위는 계약 내용에 따라 달라집니다. 중요한 계약이라면 서명 전에 전문가의 검토를 받으십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 50683,
+        "docx": 38605,
+        "hwpx": 9740
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "계약명과 계약일, 상대방을 적습니다.",
+        "이행할 내용과 이행 기한을 구체적으로 적습니다.",
+        "이행하지 못할 때 어떻게 조치할지 적습니다.",
+        "날짜를 적고 서명해 상대방에게 줍니다."
+      ],
+      "faq": [
+        {
+          "q": "기한은 날짜로 적어야 하나요?",
+          "a": "네. 가능하면 \"2026-12-31까지\"처럼 날짜로 적어야 나중에 다툼이 적습니다."
+        },
+        {
+          "q": "확약서를 쓰면 원래 계약이 바뀌나요?",
+          "a": "이 서식은 기존 계약을 이행하겠다는 약속입니다. 계약 조건을 바꾸려면 별도의 변경 합의가 필요합니다."
+        },
+        {
+          "q": "이행 못 할 때의 조치는 꼭 적어야 하나요?",
+          "a": "필수는 아니지만 적어 두면 약속의 무게가 분명해집니다. 계약서에 정한 내용과 어긋나지 않게 쓰십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 대상 계약",
+          "items": [
+            "계약명",
+            "계약일",
+            "상대방",
+            "확약인",
+            "연락처"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 이행 내용과 기한",
+          "items": [
+            "이행할 내용",
+            "이행 기한"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 확약 내용",
+          "items": [],
+          "note": "위 내용을 이행하겠다는 약속과, 이행하지 못할 때의 조치를 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "contract-amendment-agreement",
+        "payment-pledge",
+        "written-pledge"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-27T11:25:26+09:00",
+      "updated_at": "2026-12-27T11:25:26+09:00",
+      "downloads": 0
+    },
+    {
       "id": "performance-evaluation",
       "title": "인사고과표",
       "category": "corp",
@@ -62967,6 +63271,114 @@
       "downloads": 0
     },
     {
+      "id": "welfare-facility-admission-consultation-record",
+      "title": "복지시설 입소 상담 기록지",
+      "category": "welfare",
+      "subcategory": "consent",
+      "tags": [
+        "입소상담",
+        "상담기록지",
+        "복지시설",
+        "입소안내",
+        "상담일지"
+      ],
+      "summary": "복지시설에서 입소를 문의한 사람과 상담한 내용과 안내한 사항, 후속 일정을 기록하는 입소 상담 기록지 양식입니다.",
+      "usage": "복지시설 담당자가 입소를 문의한 사람과 상담할 때 상담 일시, 방법, 문의 내용과 안내한 사항을 남기는 서식입니다. 입소를 희망하는 사람의 이름과 보호자 연락처, 희망 시기, 시설에서 안내한 내용과 서류, 다음 상담 일정을 적습니다. 건강 상태나 병력 같은 민감한 내용은 이 서식에 적지 않고 시설의 별도 절차에 따라 다루십시오. 기록은 시설 내부 규정에 따라 보관하고 외부에 알리지 마십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 52322,
+        "docx": 38594,
+        "hwpx": 9629
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "상담 일시와 방법, 상담자를 적습니다.",
+        "입소 희망자와 문의한 사람의 연락처를 적습니다.",
+        "문의 내용과 시설이 안내한 내용을 적습니다.",
+        "다음 상담 일정과 준비할 서류를 적습니다."
+      ],
+      "faq": [
+        {
+          "q": "건강 상태도 이 기록지에 적나요?",
+          "a": "적지 않습니다. 건강 관련 내용은 시설의 별도 절차와 동의를 거쳐 따로 다루십시오."
+        },
+        {
+          "q": "문의한 사람이 보호자가 아니어도 되나요?",
+          "a": "괜찮습니다. 문의한 사람과 입소 희망자의 관계를 적어 두면 이후 상담이 쉬워집니다."
+        },
+        {
+          "q": "상담 기록은 얼마나 보관하나요?",
+          "a": "시설 내부 규정과 관련 지침에 따릅니다. 기간은 시설 담당자에게 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 상담 개요",
+          "items": [
+            "상담 일시",
+            "상담 방법",
+            "상담자",
+            "시설명"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 문의한 사람과 입소 희망자",
+          "items": [
+            "문의자 성명",
+            "연락처",
+            "희망자 성명",
+            "문의자와의 관계",
+            "희망 입소 시기"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 문의 내용",
+          "items": [],
+          "note": "입소를 문의한 사유와 궁금해한 내용을 적으십시오. 건강·병력 내용은 적지 않습니다."
+        },
+        {
+          "title": "4. 안내한 내용과 후속 일정",
+          "items": [],
+          "note": "시설이 안내한 사항, 준비할 서류, 다음 상담 일정을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "welfare-facility-application",
+        "welfare-facility-visit-request",
+        "welfare-facility-belongings-list",
+        "guardian-consent"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-27T11:25:28+09:00",
+      "updated_at": "2026-12-27T11:25:28+09:00",
+      "downloads": 0
+    },
+    {
       "id": "welfare-facility-application",
       "title": "복지시설 이용 신청서",
       "category": "welfare",
@@ -67786,6 +68198,118 @@
       "warnings": [],
       "created_at": "2026-12-09T16:37:18+09:00",
       "updated_at": "2026-12-09T16:37:31+09:00",
+      "downloads": 0
+    },
+    {
+      "id": "year-end-donation-carryover-statement",
+      "title": "연말정산 기부금 이월공제 내역서",
+      "category": "public",
+      "subcategory": "consent",
+      "tags": [
+        "기부금이월",
+        "이월공제",
+        "연말정산",
+        "기부금내역",
+        "기부금공제"
+      ],
+      "summary": "연말정산을 앞두고 지난 연도에서 넘어온 기부금과 올해 기부금을 연도별로 정리해 회사나 세무 담당자에게 내는 기부금 이월공제 내역서 양식입니다.",
+      "usage": "연말정산 때 기부금 공제를 받으려는 근로자가 지난 연도에 공제받지 못하고 남은 기부금과 올해 낸 기부금을 한 장에 정리하는 서식입니다. 기부 연도별로 기부처, 기부 금액, 이미 공제받은 금액, 남은 금액을 적고 영수증 보관 여부를 표시합니다. 공제 대상 여부와 이월 가능 기간, 한도는 세법 기준에 따라 달라지므로 이 서식은 내역을 정리하는 용도로만 쓰십시오. 제출 방식과 필요한 증빙은 회사 안내와 국세청 자료를 확인하십시오.\n",
+      "formats": [
+        "pdf",
+        "docx",
+        "hwpx"
+      ],
+      "file_sizes": {
+        "pdf": 68448,
+        "docx": 38907,
+        "hwpx": 10409
+      },
+      "pages": 1,
+      "previews": [
+        "preview-1.webp"
+      ],
+      "sample_preview": true,
+      "series": "",
+      "series_name": "",
+      "variant": "",
+      "variant_rank": 99,
+      "variant_use": "",
+      "howto": [
+        "성명과 소속, 작성일을 적습니다.",
+        "지난 연도에서 넘어온 기부금을 연도별로 적습니다.",
+        "올해 낸 기부금을 기부처별로 적습니다.",
+        "영수증을 챙겨 회사 담당자에게 냅니다."
+      ],
+      "faq": [
+        {
+          "q": "지난해 공제받은 금액도 적어야 하나요?",
+          "a": "네. 연도별로 이미 공제받은 금액을 함께 적어야 남은 금액을 맞출 수 있습니다. 지난 정산 자료를 보며 적으십시오."
+        },
+        {
+          "q": "기부금 영수증이 없으면 어떻게 하나요?",
+          "a": "기부처에 발급을 요청하거나 국세청 연말정산 자료에서 조회됩니다. 조회되지 않는 항목은 영수증을 따로 받아 두십시오."
+        },
+        {
+          "q": "이월되는 기간과 한도는 이 서식에 나오나요?",
+          "a": "나오지 않습니다. 기준은 세법에 따라 달라지므로 국세청 안내나 회사 담당자에게 확인하십시오."
+        }
+      ],
+      "outline": [
+        {
+          "title": "1. 작성자",
+          "items": [
+            "성명",
+            "소속·부서",
+            "연락처",
+            "작성일"
+          ],
+          "note": ""
+        },
+        {
+          "title": "2. 지난 연도에서 넘어온 기부금",
+          "items": [
+            "기부 연도",
+            "기부처",
+            "기부 금액",
+            "이미 공제받은 금액",
+            "남은 금액"
+          ],
+          "note": ""
+        },
+        {
+          "title": "3. 올해 낸 기부금",
+          "items": [
+            "기부 종류",
+            "기부일",
+            "영수증"
+          ],
+          "note": ""
+        },
+        {
+          "title": "4. 확인 사항",
+          "items": [],
+          "note": "영수증이 없거나 금액이 다른 항목, 담당자에게 알릴 내용을 적으십시오."
+        }
+      ],
+      "seal": true,
+      "from_request": false,
+      "related": [
+        "year-end-donation-submission",
+        "donation-receipt-request",
+        "year-end-donation-receipt-reissue-request",
+        "gov-donation-receipt"
+      ],
+      "featured": false,
+      "featured_rank": 99,
+      "version": 1,
+      "source": "original",
+      "source_note": "",
+      "law_ref": {},
+      "created_by": "manual",
+      "status": "published",
+      "warnings": [],
+      "created_at": "2026-12-27T11:25:21+09:00",
+      "updated_at": "2026-12-27T11:25:21+09:00",
       "downloads": 0
     },
     {

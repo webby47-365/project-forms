@@ -1,0 +1,72 @@
+id: claim-change-application
+title: 청구취지 및 청구원인 변경 신청서
+category: legal
+subcategory: litigation
+tags: [청구취지변경, 청구원인변경, 소변경, 변경신청서, 소송서면]
+summary: 소송 중에 청구하는 금액이나 내용, 그 이유가 달라질 때 법원에 내는 청구취지 및 청구원인 변경 신청서 양식입니다.
+usage: >
+  소송 진행 중에 청구 금액을 늘리거나 줄이거나, 청구의 이유를 바꾸고 싶을 때 법원에 내는 서면의 틀입니다.
+  사건번호와 당사자를 적고, 변경 전 청구취지와 변경 후 청구취지, 변경하는 이유를 나누어 씁니다.
+  변경이 허용되는지와 인지대 추가 여부는 사건마다 달라 법원이 판단하므로 이 서식은 서면의 형식만 제공합니다.
+  제출 전 재판부의 안내와 담당 법원 규정을 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 법원 이름과 사건번호, 사건명을 적습니다.
+  - 원고와 피고의 이름을 적습니다.
+  - 변경 전과 변경 후 청구취지를 나란히 적습니다.
+  - 변경하는 이유를 적고 날짜와 서명을 합니다.
+faq:
+  - q: 변경 전 내용을 꼭 함께 적어야 하나요?
+    a: 무엇이 어떻게 바뀌는지 재판부가 바로 알 수 있도록 변경 전 내용을 함께 적는 것이 일반적입니다.
+  - q: 변경하면 비용이 더 드나요?
+    a: 청구 금액이 늘면 비용이 달라질 수 있습니다. 담당 법원에 문의해 확인하십시오.
+  - q: 이 서면을 내면 변경이 인정되나요?
+    a: 인정 여부는 재판부가 판단합니다. 이 서식은 변경 내용을 정리해 내는 틀일 뿐입니다.
+related: [small-claims-complaint, litigation-attorney-poa, litigation-cost-determination-application]
+blocks:
+  - type: doc_title
+    text: 청구취지 및 청구원인 변경 신청서
+    spaced: false
+  - type: subtitle
+    text: 1. 사건의 표시
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    merges:
+      - [2, 1, 2, 3]
+    rows:
+      - ["법원", "", "사건번호", ""]
+      - ["원고", "", "피고", ""]
+      - ["사건명", "", "", ""]
+    sample_rows:
+      - ["", "한빛지방법원", "", "2026가소00000"]
+      - ["", "홍길동", "", "김서연"]
+      - ["", "물품대금", "", ""]
+  - type: subtitle
+    text: 2. 변경 전 청구취지
+  - type: textbox
+    hint: "소장에 적었던 청구취지를 그대로 옮겨 적으십시오."
+    height_mm: 24
+    sample_text: "피고는 원고에게 금 3,000,000원 및 이에 대한 지연 손해금을 지급하라."
+  - type: subtitle
+    text: 3. 변경 후 청구취지
+  - type: textbox
+    hint: "바뀐 청구취지를 적으십시오."
+    height_mm: 24
+    sample_text: "피고는 원고에게 금 4,500,000원 및 이에 대한 지연 손해금을 지급하라."
+  - type: subtitle
+    text: 4. 변경하는 이유
+  - type: textbox
+    hint: "청구 내용이 달라진 사정을 사실 위주로 적으십시오."
+    height_mm: 34
+    sample_text: "소 제기 이후 추가 납품분 1,500,000원이 확인되어 청구 금액을 늘립니다. 관련 거래 내역서를 증거로 냅니다."
+  - type: date_line
+    sample_text: 2026 년   12 월   27 일
+  - type: sign_line
+    labels: ["신청인"]
+    sample_names: [홍길동]
+  - type: notice
+    text: 변경 허용 여부와 비용은 재판부가 정하므로 담당 법원 안내를 확인하십시오.

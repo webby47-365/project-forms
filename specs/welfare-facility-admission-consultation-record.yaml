@@ -1,0 +1,76 @@
+id: welfare-facility-admission-consultation-record
+title: 복지시설 입소 상담 기록지
+category: welfare
+subcategory: consent
+tags: [입소상담, 상담기록지, 복지시설, 입소안내, 상담일지]
+summary: 복지시설에서 입소를 문의한 사람과 상담한 내용과 안내한 사항, 후속 일정을 기록하는 입소 상담 기록지 양식입니다.
+usage: >
+  복지시설 담당자가 입소를 문의한 사람과 상담할 때 상담 일시, 방법, 문의 내용과 안내한 사항을 남기는 서식입니다.
+  입소를 희망하는 사람의 이름과 보호자 연락처, 희망 시기, 시설에서 안내한 내용과 서류, 다음 상담 일정을 적습니다.
+  건강 상태나 병력 같은 민감한 내용은 이 서식에 적지 않고 시설의 별도 절차에 따라 다루십시오.
+  기록은 시설 내부 규정에 따라 보관하고 외부에 알리지 마십시오.
+source: original
+featured: false
+target_pages: 1
+howto:
+  - 상담 일시와 방법, 상담자를 적습니다.
+  - 입소 희망자와 문의한 사람의 연락처를 적습니다.
+  - 문의 내용과 시설이 안내한 내용을 적습니다.
+  - 다음 상담 일정과 준비할 서류를 적습니다.
+faq:
+  - q: 건강 상태도 이 기록지에 적나요?
+    a: 적지 않습니다. 건강 관련 내용은 시설의 별도 절차와 동의를 거쳐 따로 다루십시오.
+  - q: 문의한 사람이 보호자가 아니어도 되나요?
+    a: 괜찮습니다. 문의한 사람과 입소 희망자의 관계를 적어 두면 이후 상담이 쉬워집니다.
+  - q: 상담 기록은 얼마나 보관하나요?
+    a: 시설 내부 규정과 관련 지침에 따릅니다. 기간은 시설 담당자에게 확인하십시오.
+related: [welfare-facility-application, welfare-facility-visit-request, welfare-facility-belongings-list, guardian-consent]
+blocks:
+  - type: doc_title
+    text: 복지시설 입소 상담 기록지
+    spaced: false
+  - type: subtitle
+    text: 1. 상담 개요
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["상담 일시", "", "상담 방법", ""]
+      - ["상담자", "", "시설명", ""]
+    sample_rows:
+      - ["", "2026-12-20 14:00", "", "방문 상담"]
+      - ["", "박민준", "", "한빛복지센터"]
+  - type: subtitle
+    text: 2. 문의한 사람과 입소 희망자
+  - type: grid
+    widths: [16, 34, 16, 34]
+    label_cols: [0, 2]
+    row_height_mm: 9
+    rows:
+      - ["문의자 성명", "", "연락처", ""]
+      - ["희망자 성명", "", "문의자와의 관계", ""]
+      - ["희망 입소 시기", "", "", ""]
+    sample_rows:
+      - ["", "김서연", "", "010-1234-5678"]
+      - ["", "홍길동", "", "자녀"]
+      - ["", "2027년 2월경", "", ""]
+  - type: subtitle
+    text: 3. 문의 내용
+  - type: textbox
+    hint: "입소를 문의한 사유와 궁금해한 내용을 적으십시오. 건강·병력 내용은 적지 않습니다."
+    height_mm: 26
+    sample_text: "주간 생활 지원이 필요해 입소 가능 여부와 비용, 방문 일정을 문의했습니다."
+  - type: subtitle
+    text: 4. 안내한 내용과 후속 일정
+  - type: textbox
+    hint: "시설이 안내한 사항, 준비할 서류, 다음 상담 일정을 적으십시오."
+    height_mm: 30
+    sample_text: "입소 절차와 비용 구조를 안내했고 신청서와 신분 확인 서류를 준비하도록 했습니다. 다음 상담은 2027-01-10입니다."
+  - type: date_line
+    sample_text: 2026 년   12 월   20 일
+  - type: sign_line
+    labels: ["상담자"]
+    sample_names: [박민준]
+  - type: notice
+    text: 상담 기록은 시설 내부 규정에 따라 보관하고 외부에 알리지 마십시오.
