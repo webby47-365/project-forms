@@ -1,0 +1,93 @@
+id: flexible-work-hours-request
+title: 유연근무 신청서 (시차출퇴근)
+category: corp
+subcategory: hr
+tags: [유연근무신청서, 시차출퇴근, 출퇴근시간 변경, 근무시간 조정, 시차근무]
+summary: 출근·퇴근 시각을 정해진 시간과 다르게 조정하고 싶을 때 기간과 희망 근무시간, 사유를 적어 승인받는 신청서 양식입니다.
+usage: >
+  육아·통학·건강·출퇴근 혼잡 회피 등으로 출퇴근 시각을 옮기려는 직원이 쓰는 서식입니다. 적용 기간과
+  희망하는 출근·퇴근 시각, 하루 근무시간을 적고 업무 공백이 생기지 않도록 협조 방안을 함께 적습니다.
+  1일 소정 근로시간은 그대로 지키는 시차출퇴근 기준으로 작성하며, 근무시간 자체를 줄이는 변경은
+  별도 합의가 필요할 수 있습니다. 신청 기한과 승인 절차는 사내 유연근무 규정을 확인하십시오.
+source: original
+featured: false
+target_pages: 1
+series: flexible-work
+series_name: 유연근무 신청서
+variant: 시차출퇴근
+variant_rank: 1
+variant_use: 출퇴근 시각만 옮기고 근무시간은 그대로 둘 때 씁니다.
+howto:
+  - 소속과 성명, 신청일자를 적습니다.
+  - 적용 기간과 현재·희망 출퇴근 시각을 적습니다.
+  - 신청 사유와 업무 공백을 막을 방안을 적습니다.
+  - 서명하고 결재를 받습니다.
+faq:
+  - q: 하루 근무시간도 줄일 수 있나요?
+    a: 이 서식은 근무시간은 그대로 두고 출퇴근 시각만 옮깁니다. 시간 단축은 회사와 별도 협의하십시오.
+  - q: 신청은 얼마나 미리 해야 하나요?
+    a: 사내 유연근무 규정이 정한 기한이 있습니다. 여유 있게 미리 제출하는 것이 좋습니다.
+  - q: 중간에 기간을 바꿀 수 있나요?
+    a: 변경이 필요하면 새 신청서를 다시 내거나 담당 부서에 변경 절차를 문의하십시오.
+related: [remote-work-request, overtime-application, leave-request, work-report-weekly]
+blocks:
+  - type: doc_title
+    text: 유연근무 신청서
+    spaced: false
+  - type: para
+    text: "(시차출퇴근)"
+    align: center
+    size: 11
+  - type: grid
+    widths: [16, 22, 14, 20, 14, 14]
+    label_cols: [0, 2, 4]
+    row_height_mm: 8
+    rows:
+      - ["소속(부서)", "", "직위", "", "성명", ""]
+      - ["신청일자", "", "사번", "", "연락처", ""]
+    sample_rows:
+      - ["", "고객지원팀", "", "주임", "", "김서연"]
+      - ["", "2026-12-20", "", "2022031", "", "010-1234-5678"]
+  - type: subtitle
+    text: 1. 신청 내용
+  - type: grid
+    widths: [18, 32, 18, 32]
+    label_cols: [0, 2]
+    row_height_mm: 8
+    merges:
+      - [0, 1, 0, 3]
+    rows:
+      - ["적용 기간", "20    년    월    일 ~ 20    년    월    일", "", ""]
+      - ["현재 근무시간", "    시    분 ~     시    분", "희망 근무시간", "    시    분 ~     시    분"]
+      - ["점심시간", "", "1일 근무시간", ""]
+    sample_rows:
+      - ["", "2027년 1월 4일 ~ 2027년 6월 30일", "", ""]
+      - ["", "09시 00분 ~ 18시 00분", "", "08시 00분 ~ 17시 00분"]
+      - ["", "12:00 ~ 13:00", "", "8시간"]
+  - type: subtitle
+    text: 2. 신청 사유
+  - type: textbox
+    hint: "출퇴근 시각을 옮기려는 사유를 적으십시오. 개인 건강 정보는 적지 않습니다."
+    height_mm: 16
+    sample_text: "자녀 등원 시간에 맞춰 출퇴근 시각을 1시간 앞당기려 합니다."
+  - type: subtitle
+    text: 3. 업무 협조 방안
+  - type: table
+    widths: [8, 30, 42, 20]
+    header: ["No", 협조 항목, 내용, 비고]
+    empty_rows: 2
+    row_height_mm: 8
+    body_align: center
+    sample_rows:
+      - ["1", "회의 참석", "핵심 회의는 10시 이후로 조정 요청", ""]
+  - type: para
+    text: 위와 같이 유연근무를 신청하오니 승인하여 주시기 바랍니다.
+    align: center
+    size: 11
+  - type: date_line
+    sample_text: 2026 년   12 월    20 일
+  - type: sign_line
+    label: 신청인
+    sample_names: [김서연]
+  - type: notice
+    text: 신청 기한과 승인 절차는 사내 유연근무 규정을 확인하십시오.
